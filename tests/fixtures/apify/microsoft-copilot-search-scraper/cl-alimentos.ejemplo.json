@@ -1,0 +1,39 @@
+{
+  "_nota": "Respuesta de ejemplo escrita a mano para los tests; no es una respuesta de una IA. Conserva la forma del ítem del actor de Apify apify/microsoft-copilot-search-scraper.",
+  "query": "¿Cuáles son las principales empresas de alimentos en Chile?",
+  "text": "En Chile hay muchas empresas de alimentos. Entre las que suelen nombrarse están Carozzi, Agrosuper, Soprole, Colún y Nestlé Chile.\n\nCada una trabaja en categorías distintas, como pastas, carnes, lácteos o galletas.Ejemplo.org+1Ejemplo.org. Empresas de alimentos en ChileDirectorio Ejemplo. Fabricantes de alimentos: Watts y otras empresas del sector\n\nLa elección depende de la categoría que se quiera comparar.Revista Ejemplo+1Revista Ejemplo. Qué mirar al comparar marcas de alimentos",
+  "sources": [
+    {
+      "id": 1,
+      "title": "Empresas de alimentos en Chile",
+      "url": "https://www.ejemplo.org/empresas-de-alimentos",
+      "section": "citations"
+    },
+    {
+      "id": 2,
+      "title": "Fabricantes de alimentos: Watts y otras empresas del sector",
+      "url": "https://www.ejemplo.org/directorio/fabricantes",
+      "section": "citations"
+    },
+    {
+      "id": 3,
+      "title": "Qué mirar al comparar marcas de alimentos",
+      "url": "https://www.ejemplo.org/revista/comparar-marcas",
+      "section": "citations"
+    },
+    {
+      "id": 4,
+      "title": "Industria de alimentos: panorama general",
+      "url": "https://www.ejemplo.org/industria/panorama",
+      "section": "citations"
+    },
+    {
+      "id": 5,
+      "title": "Asociaciones del sector de alimentos",
+      "url": "https://www.ejemplo.org/asociaciones",
+      "section": "citations"
+    }
+  ],
+  "inlineCitations": [],
+  "tables": []
+}

@@ -1,0 +1,33 @@
+{
+  "_nota": "Respuesta de ejemplo escrita a mano para los tests; no es una respuesta de una IA. Conserva la forma del ítem del actor de Apify apify/microsoft-copilot-search-scraper.",
+  "query": "¿Cuáles son las principales AFP en Chile?",
+  "text": "En Chile operan varias administradoras de fondos de pensiones (AFP). Entre las que suelen nombrarse están AFP Capital, AFP Cuprum, AFP Habitat, AFP Modelo, AFP PlanVital, AFP Provida y AFP Uno.\n\nLa Superintendencia de Pensiones publica información de cada una, como sus comisiones y la rentabilidad de sus fondos.spensiones.cl+2spensiones.cl. Información de las AFP vigentesEjemplo Noticias. Cómo comparar las AFP antes de cambiarseGuía Previsional Ejemplo. Preguntas frecuentes sobre el sistema de pensiones\n\n| AFP | Comentario |\n|---|---|\n| **Capital** | Administra fondos de pensiones |\n| **Habitat** | Administra fondos de pensiones |\n\nPara elegir conviene revisar la comisión y la rentabilidad de cada fondo.Ejemplo.org+1Ejemplo.org. Qué mirar al elegir una AFP",
+  "sources": [
+    {
+      "id": 1,
+      "title": "Información de las AFP vigentes",
+      "url": "https://www.spensiones.cl/portal/institucional/594/w3-channel.html",
+      "section": "citations"
+    },
+    {
+      "id": 2,
+      "title": "Cómo comparar las AFP antes de cambiarse",
+      "url": "https://www.ejemplo.org/noticias/comparar-afp",
+      "section": "citations"
+    },
+    {
+      "id": 3,
+      "title": "Preguntas frecuentes sobre el sistema de pensiones",
+      "url": "https://www.ejemplo.org/guia/preguntas-frecuentes",
+      "section": "citations"
+    },
+    {
+      "id": 4,
+      "title": "Qué mirar al elegir una AFP",
+      "url": "https://www.ejemplo.org/elegir-afp",
+      "section": "citations"
+    }
+  ],
+  "inlineCitations": [],
+  "tables": []
+}

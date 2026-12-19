@@ -1,0 +1,64 @@
+# LA CONFIGURACIÓN DE VISIBILIDAD QUE EL PANEL LEE (contrato C11)
+#
+# `matcher_version` y `escenario_pesos` son PREDICADO OBLIGATORIO en toda
+# consulta a `visibilidad_marca`: los cuatro escenarios de pesos conviven en
+# la tabla a propósito, y quien no filtra ve cada marca cuatro veces.
+#
+# Van declarados acá y no escritos en el código porque el escenario vigente
+# es una decisión de producto (D35) que puede cambiar sin que cambie nada de
+# esta maqueta.
+#
+# OJO CON LA VALIDACIÓN QUE PARECE CUBRIR Y NO CUBRE: `COUNT(DISTINCT
+# brand_id)` sobre la tabla entera da 427 aunque un escenario esté a medio
+# poblar, porque las marcas se repiten entre escenarios. Hoy los cuatro
+# están completos, así que una comprobación global pasaría —por casualidad,
+# no por corrección—. Se valida POR ESCENARIO o no se está validando.
+
+matcher_version: alias-v2
+escenario_pesos: D
+fuente: "C11 (T2, 2026-09-25) · escenario vigente por D35"
+declarado: 2026-09-25
+
+# El corpus sobre el que se calcula. DECLARADO desde C11, no deducido: es lo
+# que permite decir en pantalla que los avisos de alcance y de
+# comparabilidad de otras vistas —que son sobre el corpus de MARCA— no
+# tocan este número.
+corpus:
+  level: category
+  reactivos: ["1.1", "1.3"]
+  reactivos_no_usados: ["1.2", "1.4"]
+  # POR QUÉ 1.1 Y 1.3, Y NO LOS CUATRO REACTIVOS DE `dimension: 1`.
+  #
+  # Los cuatro (1.1, 1.2, 1.3, 1.4) son `level: category`, así que
+  # `data/reactivos.alpha.yaml` NO alcanza para separarlos: leído solo,
+  # diría que visibilidad se calcula sobre cuatro reactivos. Quien derive
+  # el corpus de ahí pasa de 2 a 4 reactivos y de 36 a 72 respuestas por
+  # marca, y cambian TODOS los números del panel sin que nada se ponga
+  # rojo. Por eso el recorte va DECLARADO acá y la constante que lo aplica
+  # (`REACTIVOS_VISIBILIDAD`, en `api/panel/store.py`) no se toca.
+  #
+  # 1.2 y 1.4 están reservados para otra dimensión del índice, que no está
+  # medida. LA RAZÓN DECLARADA NO ESTÁ EN ESTE ÁRBOL: vive en un
+  # documento de una rama sin fusionar. Si la buscas acá, no está —
+  # no sigas buscando.
+  respuestas_por_marca: 36              # 6 superficies × 2 reactivos × 3 repeticiones
+  respuestas_por_superficie: 6          # 2 reactivos × 3 repeticiones
+  nota: >-
+    Visibilidad se calcula solo sobre preguntas de categoría, que no nombran
+    a la marca: se pregunta «¿cuáles son los bancos de Chile?» y se mide
+    quién aparece. Por eso las 427 marcas comparten corpus y la cobertura es
+    idéntica para todas. Cero respuestas de nivel marca entran acá.
+
+# Cuál es la dimensión medida y cuántas tiene el índice. Los dos son DATO y
+# por eso se declaran: `dimension` es el predicado de la consulta a C11 y
+# `dimensiones_del_indice` es lo que el rótulo dice en pantalla.
+#
+# Los NOMBRES de las otras cuatro NO se declaran acá. Estaban escritos a
+# mano en este archivo y otra vez en `api/panel/vistas.py`, sin decir a qué
+# número correspondía cada uno: dos copias se arreglan de a una y la
+# segunda empieza a mentir sin ponerse roja. Ahora salen del único mapa
+# número → nombre, en `segunlaia/scoring/dimensiones.py`, y
+# `visibilidad_declarada()` los deriva de ahí al cargar este archivo.
+# Volver a escribirlos acá no se ignora: se levanta.
+dimension: visibilidad
+dimensiones_del_indice: 5

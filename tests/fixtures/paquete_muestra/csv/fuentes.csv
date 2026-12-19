@@ -1,0 +1,13 @@
+brand_id,plataforma,dominio,categoria,oficial_marca,oficial_tipo,oficial_clave,citas
+alfa-ficticia,chatgpt,alfa-ficticia.example,corp_propia,alfa-ficticia,sitio,alfa-ficticia.example,5
+alfa-ficticia,gemini,diario-ficticio.example,main,,,,3
+alfa-ficticia,copilot,foro-ficticio.example,ugc,,,,2
+alfa-ficticia,gemini,alfa-ficticia.example,corp_propia,alfa-ficticia,sitio,alfa-ficticia.example,2
+alfa-ficticia,perplexity,red-ficticia.example,corp_propia,alfa-ficticia,red,red-ficticia:alfa,2
+alfa-ficticia,chatgpt,diario-ficticio.example,main,,,,1
+alfa-ficticia,claude,enciclopedia-ficticia.example,wiki,,,,1
+alfa-ficticia,google_ai_mode,beta-ficticia.example,corp_terceros,,,,1
+alfa-ficticia,google_ai_mode,foro-ficticio.example,ugc,,,,1
+alfa-ficticia,perplexity,foro-ficticio.example,ugc,,,,1
+beta-ficticia,gemini,beta-ficticia.example,corp_propia,beta-ficticia,sitio,beta-ficticia.example,3
+beta-ficticia,chatgpt,regulador-ficticio.example,gob,,,,2

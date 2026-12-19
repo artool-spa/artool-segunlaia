@@ -1,0 +1,10 @@
+# El harvester corre en su PROPIO venv, no en el del proyecto:
+#   python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+# El venv del proyecto no lleva Pillow ni bs4 a proposito, y el test del
+# manifiesto (tests/test_brand_logos.py) esta escrito para no necesitarlos.
+# Versiones fijadas: con ellas se probaron la descarga y tinta_de_logo.py.
+pillow==13.0.0
+requests==2.34.2
+beautifulsoup4==4.15.0
+lxml==6.2.1
+pyyaml==6.0.5

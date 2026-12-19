@@ -1,0 +1,59 @@
+[project]
+name = "segunlaia"
+version = "0.1.0"
+description = "Según la IA: mide cómo las IA generativas describen y recomiendan marcas chilenas"
+requires-python = ">=3.12"
+dependencies = [
+    # Los SDK de los proveedores van fijados exacto: el SDK define el contrato
+    # con el proveedor (versión de la API y parámetros que acepta), así que
+    # una versión nueva puede cambiar lo que un modelo acepta, por ejemplo
+    # rechazar `temperature`. Son las versiones con que se hizo la medición
+    # de noviembre de 2026; se suben a propósito, con una prueba contra las
+    # APIs reales, no por arrastre.
+    "apify-client==3.5.1",
+    "anthropic==2.10.0",
+    "openai==3.54.0",
+    "google-genai==3.5.0",
+    "google-cloud-bigquery>=3.0",
+    "google-cloud-firestore>=2.0",
+    # El bucket de los pantallazos del botón de opinar. Va en las
+    # deps BASE y no en un extra: `despliegue/Dockerfile.panel` instala solo las base,
+    # y un extra que no instale degrada en silencio — el panel arrancaría
+    # igual y cada captura se perdería con un `imagen_fallo` que nadie mira.
+    "google-cloud-storage>=2.0",
+    # Perplexity (Agent API) y SerpApi van por HTTP crudo con httpx.
+    "httpx==0.28.1",
+    "pyyaml>=6.0",
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+    "google-auth>=2.0",
+    "google-cloud-run>=0.10",
+    # Lo importan `scripts/polaridad_piloto.py`, `scripts/juez_desambiguacion.py`
+    # y `scripts/descubrimiento_batch.py` para leer las llaves de los
+    # proveedores; el paquete `segunlaia/` no lo usa.
+    "google-cloud-secret-manager>=2.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "jsonschema>=4.21", "pytest-cov>=5.0", "pytest-xdist>=3.5"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["segunlaia*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# `pytest` a secas (sin `python -m`) no pone la raíz en el path: sin esto no
+# encuentra el paquete ni `tests` (los importa tests/conftest.py).
+pythonpath = ["."]
+# Lo que lee servicios reales (BigQuery, Firestore, GCS, Cloud Run, APIs de
+# proveedores) lleva `servicio_real` y queda fuera por defecto. Incluirlo:
+# `pytest -m ""` (todo) o `pytest -m servicio_real` (solo eso).
+addopts = "-m 'not servicio_real'"
+markers = [
+    "servicio_real: lee un servicio real (credenciales de Google Cloud o red); fuera por defecto",
+    "captura_real: lee una captura real de un proveedor; las capturas no se redistribuyen, así que estos tests no vienen en este repositorio",
+]

@@ -1,0 +1,22 @@
+# Cloud Run Job `captura`: la batería Alpha (`python -m segunlaia.alpha_job`).
+# Es la imagen de la captura vigente. La construye
+# `despliegue/cloudbuild.captura.yaml`, solo desde un commit que esté en origin.
+#
+# Runtime FIJADO a Python 3.12 (perfil de stack: en 3.13 la imagen base tuvo
+# SSLZeroReturnError contra *.googleapis.com). Los SDK de proveedores van
+# fijados exacto en pyproject.toml.
+FROM python:3.12-slim
+
+WORKDIR /app
+
+COPY pyproject.toml ./
+COPY segunlaia/ ./segunlaia/
+COPY data/ ./data/
+
+# Solo las dependencias base (sin extras dev).
+RUN pip install --no-cache-dir .
+
+# Sin buffer: el log de cada trozo tiene que llegar a Cloud Logging al momento.
+ENV PYTHONUNBUFFERED=1
+
+ENTRYPOINT ["python", "-m", "segunlaia.alpha_job"]

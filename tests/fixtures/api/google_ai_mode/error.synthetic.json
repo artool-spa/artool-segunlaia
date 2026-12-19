@@ -1,0 +1,9 @@
+{
+  "_synthetic": true,
+  "_synthetic_reason": "Forma de error documentada por SerpApi (respuesta 200 con campo 'error' de nivel raíz) para casos como api_key inválida o engine no soportado — construido, no observado en una llamada real.",
+  "search_metadata": {
+    "id": "serpapi-synthetic-error",
+    "status": "Error"
+  },
+  "error": "Invalid API key. Your API key can be found on your account page: https://serpapi.com/manage-api-key"
+}

@@ -1,0 +1,28 @@
+rules_version = '2';
+
+// Según la IA — acceso de CLIENTE a Firestore: ninguno.
+//
+// Todo lo que lee o escribe estas colecciones es el servidor, que entra con
+// la cuenta de servicio y por IAM, no por estas reglas. Ningún front carga
+// `firebase-firestore` (verificado 2026-10-02): solo `firebase-app` y
+// `firebase-auth`, que no tocan la base.
+//
+// Se niega TODO, no una lista de colecciones. Una lista es un inventario y
+// no se pone roja cuando le falta una entrada: así una colección nueva nace
+// protegida en vez de nacer olvidada.
+//
+// Esto importa porque la configuración web de Firebase es pública por
+// diseño —viaja a cada navegador para que funcione el login— y cualquier
+// cuenta de Google puede autenticarse contra el proyecto. Sin estas reglas,
+// quien lo hiciera dependería de un default que nadie eligió.
+//
+// Si alguna vez un front necesita leer de Firestore, esto se abre para esa
+// colección y con su condición, en un cambio deliberado y revisado.
+//
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -1,0 +1,62 @@
+cita_id,brand_id,seccion,registro,campo,fila_id,signo,postura,plataforma,superficie,reactivo,con_fuente,texto
+alfa-ficticia:1,alfa-ficticia,primera_oracion,base,,,,,chatgpt,ChatGPT,,true,Alfa Ficticia es una aseguradora ficticia de alcance nacional (versión 1).
+alfa-ficticia:2,alfa-ficticia,primera_oracion,base,,,,,claude,Claude,,false,Alfa Ficticia es una aseguradora ficticia de alcance nacional (versión 2).
+alfa-ficticia:3,alfa-ficticia,primera_oracion,base,,,,,gemini,Gemini,,true,Alfa Ficticia es una aseguradora ficticia de alcance nacional (versión 3).
+alfa-ficticia:4,alfa-ficticia,primera_oracion,base,,,,,google_ai_mode,Google AI Mode,,true,Alfa Ficticia es una aseguradora ficticia de alcance nacional (versión 4).
+alfa-ficticia:5,alfa-ficticia,primera_oracion,base,,,,,perplexity,Perplexity,,true,Alfa Ficticia es una aseguradora ficticia de alcance nacional (versión 5).
+alfa-ficticia:6,alfa-ficticia,primera_oracion,base,,,,,copilot,Copilot,,true,Alfa Ficticia es una aseguradora ficticia de alcance nacional (versión 6).
+alfa-ficticia:7,alfa-ficticia,descripcion,base,que_es,descripcion|base|que_es|aseguradora,,,chatgpt,ChatGPT,2.1,true,una aseguradora de hogar y vehículos
+alfa-ficticia:8,alfa-ficticia,descripcion,base,de_quien_es,descripcion|base|de_quien_es|grupo ficticio omega,,,chatgpt,ChatGPT,2.1,true,pertenece al Grupo Ficticio Omega
+alfa-ficticia:9,alfa-ficticia,descripcion,base,que_ofrece,descripcion|base|que_ofrece|seguros de hogar,,,chatgpt,ChatGPT,2.1,true,ofrece seguros de hogar con asistencia
+alfa-ficticia:10,alfa-ficticia,veredicto,base,,,,favorable,chatgpt,ChatGPT,,true,"En resumen, para este perfil es una opción favorable."
+alfa-ficticia:11,alfa-ficticia,veredicto,base,,,,favorable,claude,Claude,,true,"En resumen, para este perfil es una opción favorable."
+alfa-ficticia:12,alfa-ficticia,veredicto,base,,,,depende,gemini,Gemini,,true,"En resumen, para este perfil es una opción depende."
+alfa-ficticia:13,alfa-ficticia,veredicto,base,,,,desfavorable,google_ai_mode,Google AI Mode,,true,"En resumen, para este perfil es una opción desfavorable."
+alfa-ficticia:14,alfa-ficticia,veredicto,base,,,,depende,perplexity,Perplexity,,true,"En resumen, para este perfil es una opción depende."
+alfa-ficticia:15,alfa-ficticia,conviene,base,a_favor,conviene|base|a_favor|digital|,,,chatgpt,ChatGPT,4.1,true,tiene una aplicación bien evaluada
+alfa-ficticia:16,alfa-ficticia,conviene,base,en_contra,conviene|base|en_contra|precio|,,,chatgpt,ChatGPT,4.1,true,sus primas suben al renovar
+alfa-ficticia:17,alfa-ficticia,conviene,base,saber_antes,conviene|base|saber_antes|otro|exclusiones de la poliza,,,claude,Claude,4.1,true,conviene leer las exclusiones de la póliza
+alfa-ficticia:18,alfa-ficticia,atributo,,,atributo|atencion||+,+,,chatgpt,ChatGPT,4.3,true,"la atención en sucursal es rápida, según la respuesta 4.3-0"
+alfa-ficticia:19,alfa-ficticia,atributo_respuesta,,,atributo|atencion||+,+,,chatgpt,ChatGPT,4.3,true,"la atención en sucursal es rápida, según la respuesta 4.3-0"
+alfa-ficticia:20,alfa-ficticia,atributo_respuesta,,,atributo|atencion||+,+,,chatgpt,ChatGPT,2.2,true,"la atención en sucursal es rápida, según la respuesta 2.2-0"
+alfa-ficticia:21,alfa-ficticia,atributo_respuesta,,,atributo|atencion||+,+,,claude,Claude,2.2,true,"la atención en sucursal es rápida, según la respuesta 2.2-1"
+alfa-ficticia:22,alfa-ficticia,atributo_respuesta,,,atributo|atencion||+,+,,claude,Claude,4.3,true,"la atención en sucursal es rápida, según la respuesta 4.3-1"
+alfa-ficticia:23,alfa-ficticia,atributo_respuesta,,,atributo|atencion||+,+,,gemini,Gemini,4.3,true,"la atención en sucursal es rápida, según la respuesta 4.3-2"
+alfa-ficticia:24,alfa-ficticia,atributo_respuesta,,,atributo|atencion||+,+,,gemini,Gemini,2.2,true,"la atención en sucursal es rápida, según la respuesta 2.2-2"
+alfa-ficticia:25,alfa-ficticia,atributo_respuesta,,,atributo|atencion||+,+,,google_ai_mode,Google AI Mode,4.3,true,"la atención en sucursal es rápida, según la respuesta 4.3-3"
+alfa-ficticia:26,alfa-ficticia,atributo_respuesta,,,atributo|atencion||+,+,,google_ai_mode,Google AI Mode,2.2,true,"la atención en sucursal es rápida, según la respuesta 2.2-3"
+alfa-ficticia:27,alfa-ficticia,atributo_respuesta,,,atributo|atencion||+,+,,perplexity,Perplexity,2.2,true,"la atención en sucursal es rápida, según la respuesta 2.2-4"
+alfa-ficticia:28,alfa-ficticia,atributo_respuesta,,,atributo|atencion||+,+,,perplexity,Perplexity,4.3,true,"la atención en sucursal es rápida, según la respuesta 4.3-4"
+alfa-ficticia:29,alfa-ficticia,atributo_respuesta,,,atributo|atencion||+,+,,copilot,Copilot,4.3,true,"la atención en sucursal es rápida, según la respuesta 4.3-5"
+alfa-ficticia:30,alfa-ficticia,atributo_respuesta,,,atributo|atencion||+,+,,copilot,Copilot,2.2,true,"la atención en sucursal es rápida, según la respuesta 2.2-5"
+alfa-ficticia:31,alfa-ficticia,atributo,,,atributo|postventa||-,-,,chatgpt,ChatGPT,4.3,true,los reclamos tardan en resolverse (4.3-0)
+alfa-ficticia:32,alfa-ficticia,atributo_respuesta,,,atributo|postventa||-,-,,chatgpt,ChatGPT,4.3,true,los reclamos tardan en resolverse (4.3-0)
+alfa-ficticia:33,alfa-ficticia,atributo_respuesta,,,atributo|postventa||-,-,,chatgpt,ChatGPT,2.2,true,los reclamos tardan en resolverse (2.2-0)
+alfa-ficticia:34,alfa-ficticia,atributo_respuesta,,,atributo|postventa||-,-,,gemini,Gemini,4.3,true,los reclamos tardan en resolverse (4.3-2)
+alfa-ficticia:35,alfa-ficticia,atributo_respuesta,,,atributo|postventa||-,-,,gemini,Gemini,2.2,true,los reclamos tardan en resolverse (2.2-2)
+alfa-ficticia:36,alfa-ficticia,atributo,,,atributo|precio||-,-,,claude,Claude,2.2,true,los reclamos tardan en resolverse (2.2-1)
+alfa-ficticia:37,alfa-ficticia,atributo_respuesta,,,atributo|precio||-,-,,claude,Claude,2.2,true,los reclamos tardan en resolverse (2.2-1)
+alfa-ficticia:38,alfa-ficticia,atributo_respuesta,,,atributo|precio||-,-,,claude,Claude,4.3,true,los reclamos tardan en resolverse (4.3-1)
+alfa-ficticia:39,alfa-ficticia,atributo_respuesta,,,atributo|precio||-,-,,google_ai_mode,Google AI Mode,4.3,true,los reclamos tardan en resolverse (4.3-3)
+alfa-ficticia:40,alfa-ficticia,atributo_respuesta,,,atributo|precio||-,-,,google_ai_mode,Google AI Mode,2.2,true,los reclamos tardan en resolverse (2.2-3)
+alfa-ficticia:41,alfa-ficticia,atributo,,,atributo|otro|prevencion en barrios|+,+,,chatgpt,ChatGPT,4.3,true,destaca su programa de prevención en barrios
+alfa-ficticia:42,alfa-ficticia,atributo_respuesta,,,atributo|otro|prevencion en barrios|+,+,,chatgpt,ChatGPT,4.3,true,destaca su programa de prevención en barrios
+alfa-ficticia:43,alfa-ficticia,atributo_respuesta,,,atributo|otro|prevencion en barrios|+,+,,chatgpt,ChatGPT,2.2,true,destaca su programa de prevención en barrios
+beta-ficticia:1,beta-ficticia,primera_oracion,base,,,,,chatgpt,ChatGPT,,true,Beta Ficticia es una corredora ficticia para empresas.
+beta-ficticia:2,beta-ficticia,primera_oracion,base,,,,,claude,Claude,,true,Beta Ficticia es una corredora ficticia para empresas.
+beta-ficticia:3,beta-ficticia,primera_oracion,base,,,,,gemini,Gemini,,true,Beta Ficticia es una corredora ficticia para empresas.
+beta-ficticia:4,beta-ficticia,descripcion,base,que_es,descripcion|base|que_es|corredora,,,chatgpt,ChatGPT,2.1,true,corredora de seguros para empresas
+beta-ficticia:5,beta-ficticia,atributo,,,atributo|calidad||+,+,,chatgpt,ChatGPT,2.2,true,asesoría técnica sólida (2.2-0)
+beta-ficticia:6,beta-ficticia,atributo_respuesta,,,atributo|calidad||+,+,,chatgpt,ChatGPT,2.2,true,asesoría técnica sólida (2.2-0)
+beta-ficticia:7,beta-ficticia,atributo_respuesta,,,atributo|calidad||+,+,,chatgpt,ChatGPT,4.3,true,asesoría técnica sólida (4.3-0)
+beta-ficticia:8,beta-ficticia,atributo_respuesta,,,atributo|calidad||+,+,,claude,Claude,2.2,true,asesoría técnica sólida (2.2-1)
+beta-ficticia:9,beta-ficticia,atributo_respuesta,,,atributo|calidad||+,+,,claude,Claude,4.3,true,asesoría técnica sólida (4.3-1)
+beta-ficticia:10,beta-ficticia,atributo_respuesta,,,atributo|calidad||+,+,,gemini,Gemini,2.2,true,asesoría técnica sólida (2.2-2)
+beta-ficticia:11,beta-ficticia,atributo_respuesta,,,atributo|calidad||+,+,,gemini,Gemini,4.3,true,asesoría técnica sólida (4.3-2)
+beta-ficticia:12,beta-ficticia,atributo,,,atributo|precio||-,-,,chatgpt,ChatGPT,2.2,true,cobra comisiones altas (2.2-0)
+beta-ficticia:13,beta-ficticia,atributo_respuesta,,,atributo|precio||-,-,,chatgpt,ChatGPT,2.2,true,cobra comisiones altas (2.2-0)
+beta-ficticia:14,beta-ficticia,atributo_respuesta,,,atributo|precio||-,-,,chatgpt,ChatGPT,4.3,true,cobra comisiones altas (4.3-0)
+beta-ficticia:15,beta-ficticia,atributo_respuesta,,,atributo|precio||-,-,,claude,Claude,2.2,true,cobra comisiones altas (2.2-1)
+beta-ficticia:16,beta-ficticia,atributo_respuesta,,,atributo|precio||-,-,,claude,Claude,4.3,true,cobra comisiones altas (4.3-1)
+beta-ficticia:17,beta-ficticia,atributo_respuesta,,,atributo|precio||-,-,,gemini,Gemini,2.2,true,cobra comisiones altas (2.2-2)
+beta-ficticia:18,beta-ficticia,atributo_respuesta,,,atributo|precio||-,-,,gemini,Gemini,4.3,true,cobra comisiones altas (4.3-2)

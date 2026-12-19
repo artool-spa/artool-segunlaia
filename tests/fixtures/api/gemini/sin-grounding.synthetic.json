@@ -1,0 +1,17 @@
+{
+  "_synthetic": true,
+  "_synthetic_reason": "Caso de respuesta ok sin grounding_metadata (sources=[] no debe ser error, igual que el hallazgo ya documentado de AI Mode en scraped) — construido, no observado en una llamada real. Modelo actualizado a gemini-3.6-flash tras D19 (gemini-2.5-flash ya no está disponible, ver api_providers.py).",
+  "model_version": "gemini-3.6-flash",
+  "response_id": "resp-synthetic-sin-grounding-01",
+  "candidates": [
+    {
+      "content": {
+        "role": "model",
+        "parts": [
+          { "text": "Algunos bancos conocidos incluyen JPMorgan, HSBC y Santander." }
+        ]
+      },
+      "finish_reason": "STOP"
+    }
+  ]
+}

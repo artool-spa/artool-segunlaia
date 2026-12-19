@@ -1,0 +1,114 @@
+{
+ "alfa-ficticia": [
+  {
+   "categoria": "corp_propia",
+   "citas": 5,
+   "dominio": "alfa-ficticia.example",
+   "oficial_clave": "alfa-ficticia.example",
+   "oficial_marca": "alfa-ficticia",
+   "oficial_tipo": "sitio",
+   "plataforma": "chatgpt"
+  },
+  {
+   "categoria": "main",
+   "citas": 3,
+   "dominio": "diario-ficticio.example",
+   "oficial_clave": null,
+   "oficial_marca": null,
+   "oficial_tipo": null,
+   "plataforma": "gemini"
+  },
+  {
+   "categoria": "ugc",
+   "citas": 2,
+   "dominio": "foro-ficticio.example",
+   "oficial_clave": null,
+   "oficial_marca": null,
+   "oficial_tipo": null,
+   "plataforma": "copilot"
+  },
+  {
+   "categoria": "corp_propia",
+   "citas": 2,
+   "dominio": "alfa-ficticia.example",
+   "oficial_clave": "alfa-ficticia.example",
+   "oficial_marca": "alfa-ficticia",
+   "oficial_tipo": "sitio",
+   "plataforma": "gemini"
+  },
+  {
+   "categoria": "corp_propia",
+   "citas": 2,
+   "dominio": "red-ficticia.example",
+   "oficial_clave": "red-ficticia:alfa",
+   "oficial_marca": "alfa-ficticia",
+   "oficial_tipo": "red",
+   "plataforma": "perplexity"
+  },
+  {
+   "categoria": "main",
+   "citas": 1,
+   "dominio": "diario-ficticio.example",
+   "oficial_clave": null,
+   "oficial_marca": null,
+   "oficial_tipo": null,
+   "plataforma": "chatgpt"
+  },
+  {
+   "categoria": "wiki",
+   "citas": 1,
+   "dominio": "enciclopedia-ficticia.example",
+   "oficial_clave": null,
+   "oficial_marca": null,
+   "oficial_tipo": null,
+   "plataforma": "claude"
+  },
+  {
+   "categoria": "corp_terceros",
+   "citas": 1,
+   "dominio": "beta-ficticia.example",
+   "oficial_clave": null,
+   "oficial_marca": null,
+   "oficial_tipo": null,
+   "plataforma": "google_ai_mode"
+  },
+  {
+   "categoria": "ugc",
+   "citas": 1,
+   "dominio": "foro-ficticio.example",
+   "oficial_clave": null,
+   "oficial_marca": null,
+   "oficial_tipo": null,
+   "plataforma": "google_ai_mode"
+  },
+  {
+   "categoria": "ugc",
+   "citas": 1,
+   "dominio": "foro-ficticio.example",
+   "oficial_clave": null,
+   "oficial_marca": null,
+   "oficial_tipo": null,
+   "plataforma": "perplexity"
+  }
+ ],
+ "beta-ficticia": [
+  {
+   "categoria": "corp_propia",
+   "citas": 3,
+   "dominio": "beta-ficticia.example",
+   "oficial_clave": "beta-ficticia.example",
+   "oficial_marca": "beta-ficticia",
+   "oficial_tipo": "sitio",
+   "plataforma": "gemini"
+  },
+  {
+   "categoria": "gob",
+   "citas": 2,
+   "dominio": "regulador-ficticio.example",
+   "oficial_clave": null,
+   "oficial_marca": null,
+   "oficial_tipo": null,
+   "plataforma": "chatgpt"
+  }
+ ]
+}

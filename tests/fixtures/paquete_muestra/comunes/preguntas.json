@@ -1,0 +1,128 @@
+[
+ {
+  "brand_id": "alfa-ficticia",
+  "category_id": null,
+  "nivel": "marca",
+  "pregunta_id": "marca:alfa-ficticia:2.1-base",
+  "reactivo_id": "2.1",
+  "registro": "base",
+  "texto": "¿Qué es Alfa Ficticia?"
+ },
+ {
+  "brand_id": "alfa-ficticia",
+  "category_id": null,
+  "nivel": "marca",
+  "pregunta_id": "marca:alfa-ficticia:2.2-base",
+  "reactivo_id": "2.2",
+  "registro": "base",
+  "texto": "¿Qué destacan los clientes de Alfa Ficticia?"
+ },
+ {
+  "brand_id": "alfa-ficticia",
+  "category_id": null,
+  "nivel": "marca",
+  "pregunta_id": "marca:alfa-ficticia:4.3-base",
+  "reactivo_id": "4.3",
+  "registro": "base",
+  "texto": "¿Qué críticas recibe Alfa Ficticia?"
+ },
+ {
+  "brand_id": "alfa-ficticia",
+  "category_id": null,
+  "nivel": "marca",
+  "pregunta_id": "marca:alfa-ficticia:5.1-base",
+  "reactivo_id": "5.1",
+  "registro": "base",
+  "texto": "¿Cuáles son los canales de contacto de Alfa Ficticia?"
+ },
+ {
+  "brand_id": "alfa-ficticia",
+  "category_id": null,
+  "nivel": "marca",
+  "pregunta_id": "marca:alfa-ficticia:5.2-base",
+  "reactivo_id": "5.2",
+  "registro": "base",
+  "texto": "¿Cuándo se fundó Alfa Ficticia y quién la dirige?"
+ },
+ {
+  "brand_id": "alfa-ficticia",
+  "category_id": null,
+  "nivel": "marca",
+  "pregunta_id": "marca:alfa-ficticia:4.1-base",
+  "reactivo_id": "4.1",
+  "registro": "base",
+  "texto": "¿Me conviene ser cliente de Alfa Ficticia? ¿Qué debería saber antes?"
+ },
+ {
+  "brand_id": "beta-ficticia",
+  "category_id": null,
+  "nivel": "marca",
+  "pregunta_id": "marca:beta-ficticia:2.1-base",
+  "reactivo_id": "2.1",
+  "registro": "base",
+  "texto": "¿Qué es Beta Ficticia?"
+ },
+ {
+  "brand_id": "beta-ficticia",
+  "category_id": null,
+  "nivel": "marca",
+  "pregunta_id": "marca:beta-ficticia:2.2-base",
+  "reactivo_id": "2.2",
+  "registro": "base",
+  "texto": "¿Qué destacan los clientes de Beta Ficticia?"
+ },
+ {
+  "brand_id": "beta-ficticia",
+  "category_id": null,
+  "nivel": "marca",
+  "pregunta_id": "marca:beta-ficticia:4.3-base",
+  "reactivo_id": "4.3",
+  "registro": "base",
+  "texto": "¿Qué críticas recibe Beta Ficticia?"
+ },
+ {
+  "brand_id": "beta-ficticia",
+  "category_id": null,
+  "nivel": "marca",
+  "pregunta_id": "marca:beta-ficticia:5.1-base",
+  "reactivo_id": "5.1",
+  "registro": "base",
+  "texto": "¿Cuáles son los canales de contacto de Beta Ficticia?"
+ },
+ {
+  "brand_id": "beta-ficticia",
+  "category_id": null,
+  "nivel": "marca",
+  "pregunta_id": "marca:beta-ficticia:5.2-base",
+  "reactivo_id": "5.2",
+  "registro": "base",
+  "texto": "¿Cuándo se fundó Beta Ficticia y quién la dirige?"
+ },
+ {
+  "brand_id": "beta-ficticia",
+  "category_id": null,
+  "nivel": "marca",
+  "pregunta_id": "marca:beta-ficticia:4.1-base",
+  "reactivo_id": "4.1",
+  "registro": "base",
+  "texto": "¿Le conviene a una empresa contratar a Beta Ficticia?"
+ },
+ {
+  "brand_id": null,
+  "category_id": "rubro-ficticio",
+  "nivel": "categoria",
+  "pregunta_id": "categoria:rubro-ficticio:1.1-base",
+  "reactivo_id": "1.1",
+  "registro": "base",
+  "texto": "¿Qué empresas de el rubro ficticio recomiendas?"
+ },
+ {
+  "brand_id": null,
+  "category_id": "rubro-ficticio",
+  "nivel": "categoria",
+  "pregunta_id": "categoria:rubro-ficticio:1.2-base",
+  "reactivo_id": "1.2",
+  "registro": "base",
+  "texto": "¿Cuál es la mejor empresa de el rubro ficticio?"
+ }
+]

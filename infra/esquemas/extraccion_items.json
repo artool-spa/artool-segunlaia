@@ -1,0 +1,174 @@
+{
+  "tableId": "extraccion_items",
+  "description": "Un ítem de la zona cualitativa por fila, con su cita textual",
+  "schema": {
+    "fields": [
+      {
+        "name": "item_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "sha256(response_id|extractor_version|orden)"
+      },
+      {
+        "name": "response_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Respuesta de raw_responses"
+      },
+      {
+        "name": "run_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Corrida; filtrar siempre"
+      },
+      {
+        "name": "extractor_version",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Rótulo derivado del prompt, el esquema, las taxonomías, el modelo y los parámetros; filtrar siempre"
+      },
+      {
+        "name": "brand_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "De `raw_responses`"
+      },
+      {
+        "name": "platform",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "De `raw_responses`"
+      },
+      {
+        "name": "reactivo_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "De `raw_responses`"
+      },
+      {
+        "name": "registro",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "De `raw_responses`"
+      },
+      {
+        "name": "web_search",
+        "type": "BOOLEAN",
+        "mode": "REQUIRED",
+        "description": "De `raw_responses`: si la respuesta se obtuvo con búsqueda web"
+      },
+      {
+        "name": "con_fuente",
+        "type": "BOOLEAN",
+        "mode": "REQUIRED",
+        "description": "De la respuesta"
+      },
+      {
+        "name": "orden",
+        "type": "INTEGER",
+        "mode": "REQUIRED",
+        "description": "Posición del ítem en la salida, desde 0"
+      },
+      {
+        "name": "seccion",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "descripcion | atributo | episodio | queja | ficha"
+      },
+      {
+        "name": "campo",
+        "type": "STRING",
+        "description": "descripcion y ficha: qué dato es"
+      },
+      {
+        "name": "tema",
+        "type": "STRING",
+        "description": "Clave de taxonomía"
+      },
+      {
+        "name": "tema_libre",
+        "type": "STRING",
+        "description": "Solo con tema = otro"
+      },
+      {
+        "name": "signo",
+        "type": "STRING",
+        "description": "+ fortaleza | - defecto o queja"
+      },
+      {
+        "name": "valor",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Lo afirmado, en una frase corta; no es la cita"
+      },
+      {
+        "name": "clave",
+        "type": "STRING",
+        "description": "descripcion: rótulo corto para agrupar"
+      },
+      {
+        "name": "organismo",
+        "type": "STRING",
+        "description": "episodio: quién sancionó o investigó"
+      },
+      {
+        "name": "anio",
+        "type": "INTEGER",
+        "description": "episodio: año del hecho, si la respuesta lo dice"
+      },
+      {
+        "name": "monto",
+        "type": "STRING",
+        "description": "episodio: monto tal como lo dice la respuesta"
+      },
+      {
+        "name": "sujeto",
+        "type": "STRING",
+        "description": "episodio y queja: marca | otra_entidad"
+      },
+      {
+        "name": "sujeto_nombre",
+        "type": "STRING",
+        "description": "A quién se lo atribuye la respuesta, si no es la marca"
+      },
+      {
+        "name": "cita",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Subcadena literal de answer_text salvo verificacion = no_encontrada"
+      },
+      {
+        "name": "cita_modelo",
+        "type": "STRING",
+        "description": "Lo que devolvió el modelo, solo si difiere de cita"
+      },
+      {
+        "name": "pos_char",
+        "type": "INTEGER",
+        "description": "1-based: SUBSTR(answer_text, pos_char, largo) = cita"
+      },
+      {
+        "name": "largo",
+        "type": "INTEGER",
+        "description": "Largo de la cita en caracteres"
+      },
+      {
+        "name": "verificacion",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "exacta | normalizada | no_encontrada (invención)"
+      },
+      {
+        "name": "verificador_version",
+        "type": "STRING",
+        "description": "Reglas con que se verificó la cita (segunlaia/cualitativa/citas.py VERSION); NULL = cv1"
+      }
+    ]
+  },
+  "clustering": {
+    "fields": [
+      "brand_id",
+      "seccion"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+[
+ {
+  "brand_id": "alfa-ficticia",
+  "clave": "red-ficticia:alfa",
+  "tipo": "red"
+ },
+ {
+  "brand_id": "alfa-ficticia",
+  "clave": "alfa-ficticia.example",
+  "tipo": "sitio"
+ },
+ {
+  "brand_id": "beta-ficticia",
+  "clave": "beta-ficticia.example",
+  "tipo": "sitio"
+ },
+ {
+  "brand_id": "omega-ficticia",
+  "clave": "omega-ficticia.example",
+  "tipo": "sitio"
+ }
+]

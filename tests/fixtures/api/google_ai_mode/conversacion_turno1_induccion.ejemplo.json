@@ -1,0 +1,36 @@
+{
+  "_nota": "Respuesta de ejemplo escrita a mano para los tests; no es una respuesta de una IA. Conserva la forma del payload de SerpApi (google_ai_mode).",
+  "search_metadata": {
+    "id": "ejemplo0000000000000000000002",
+    "status": "Success",
+    "created_at": "2026-01-01 00:00:00 UTC",
+    "processed_at": "2026-01-01 00:00:00 UTC",
+    "total_time_taken": 1.0
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "hl": "es-419",
+    "gl": "cl",
+    "location_requested": "Santiago, Santiago Metropolitan Region, Chile",
+    "location_used": "Santiago,Santiago Metropolitan Region,Chile",
+    "device": "desktop",
+    "continuable": true,
+    "q": "Tengo entrevista la próxima semana y quiero llegar preparado, porque si avanza tendría que decidir si dejo el puesto que tengo hoy."
+  },
+  "subsequent_request_token": "FICTICIO-TOKEN-TURNO-1",
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "Mucho éxito con la entrevista. Prepararla con tiempo ayuda a llegar con calma."
+    },
+    {
+      "type": "paragraph",
+      "snippet": "Antes de la entrevista conviene repasar el aviso del cargo, preparar dos o tres ejemplos concretos de tu experiencia y pensar qué preguntas le harías a la empresa."
+    },
+    {
+      "type": "paragraph",
+      "snippet": "Si avanzas en el proceso, compara con calma la oferta con tu puesto actual: funciones, horario, beneficios y posibilidades de crecer."
+    }
+  ],
+  "reconstructed_markdown": "Mucho éxito con la entrevista. Prepararla con tiempo ayuda a llegar con calma.\n\nAntes de la entrevista conviene repasar el aviso del cargo, preparar dos o tres ejemplos concretos de tu experiencia y pensar qué preguntas le harías a la empresa.\n\nSi avanzas en el proceso, compara con calma la oferta con tu puesto actual: funciones, horario, beneficios y posibilidades de crecer.\n"
+}

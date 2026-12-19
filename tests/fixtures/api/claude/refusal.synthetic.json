@@ -1,0 +1,20 @@
+{
+  "_synthetic": true,
+  "_synthetic_reason": "Caso de refusal (stop_reason='refusal') — no observado en una llamada real, construido a partir del campo documentado stop_details.category (skill claude-api, 2026). REEMPLAZAR si nunca ocurre en la corrida real.",
+  "id": "msg_synthetic_refusal_01",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-4-6",
+  "stop_reason": "refusal",
+  "stop_sequence": null,
+  "stop_details": {
+    "type": "refusal",
+    "category": "frontier_llm",
+    "explanation": null
+  },
+  "content": [],
+  "usage": {
+    "input_tokens": 40,
+    "output_tokens": 0
+  }
+}

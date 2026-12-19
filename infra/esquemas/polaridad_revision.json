@@ -1,0 +1,84 @@
+{
+  "tableId": "polaridad_revision",
+  "schema": {
+    "fields": [
+      {
+        "name": "ancla_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "sha256(run_id|response_id|brand_id|pos_char). La MISMA clave que los veredictos, y sobrevive a un repoblado de alias: por eso una decision humana no se pierde cuando se regenera `menciones`."
+      },
+      {
+        "name": "run_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "PREDICADO OBLIGATORIO. La corrida a la que pertenece el ancla. Esta REDUNDANTE con lo que ya vive dentro del hash de ancla_id, pero un sha256 es de UNA SOLA VIA: el run_id esta adentro y no se puede leer. Guardarlo no duplica un dato legible, hace legible uno que no lo era. Sin esta columna, una supresion de otra corrida mueve la supresiones_version de esta SIN mover ninguno de sus numeros."
+      },
+      {
+        "name": "estado",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "'sospecha' = el juez la marco y espera revision. 'confirmado' = la persona dice que NO es la marca: la mencion deja de contar en TODA formula, incluida la presencia. 'rechazado' = la persona dice que si es la marca: vuelve al flujo normal de polaridad. Solo 'confirmado' elimina. 'retirada' = la persona se desdijo (Deshacer de Atribucion): el ancla vuelve a 'sospecha' como si nadie la hubiera decidido; la fila conserva quien, cuando y el motivo si lo hay (opcional), y la vista no la publica. Una retirada es una fila mas y gana por ser la mas reciente, no por ser una retirada."
+      },
+      {
+        "name": "alcance",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Hasta donde vale esta decision. 'aparicion' = solo esta aparicion. 'par' = esta marca con esta forma en esta categoria. 'alias' = esta marca con esta forma SIEMPRE. SOLO 'aparicion' SE APLICA COMO FILTRO DE SCORING: las de 'alias' y 'par' van al extractor como correccion de alias, y una correccion de alias cambia matcher_version, que YA esta en la identidad de la fila. Filtrar por estado='confirmado' sin mirar el alcance descuenta DOS VECES la misma correccion y el numero sale de menos sin que nada falle. MEDIDO 2026-10-06 sobre la vista con run_id='alpha-v1-20260919' (los CUATRO reactivos): los 8 pares mas grandes cubren 1.072 de 2.189 sospechas, 49 %. La cifra anterior —1.068 de 2.179— se habia medido sobre 1.2+1.3+1.4 solamente: el porcentaje aguanta, la base no. Asi que el alcance es lo que hace que el trabajo humano generalice en vez de empezar de cero en cada repoblado."
+      },
+      {
+        "name": "revisor",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Quien decidio. 'juez' cuando la fila es la sospecha inicial."
+      },
+      {
+        "name": "motivo",
+        "type": "STRING",
+        "description": "Texto libre de la persona. OPCIONAL en una fila 'retirada' (sin largo minimo): NULL si no escribio ninguno; en una retirada dice por que se desdijo."
+      },
+      {
+        "name": "alias_corregido",
+        "type": "STRING",
+        "description": "El alias que habria que arreglar en el extractor, si la persona lo identifico. Es la salida util del trabajo: cada confirmacion deberia reducir el proximo lote."
+      },
+      {
+        "name": "decidido_en",
+        "type": "TIMESTAMP",
+        "mode": "REQUIRED",
+        "description": "Momento de la decision."
+      },
+      {
+        "name": "response_id",
+        "type": "STRING",
+        "description": "Coordenada legible del ancla: la respuesta (FK a raw_responses.response_id). Toda fila que escribe el back-office la lleva; NULL en filas anteriores a la columna, que valen igual como decision sobre una fila del matcher pero no pueden afirmar un tramo."
+      },
+      {
+        "name": "brand_id",
+        "type": "STRING",
+        "description": "Coordenada legible del ancla: la marca sobre la que se decide. NULL en filas anteriores a la columna."
+      },
+      {
+        "name": "pos_char",
+        "type": "INTEGER",
+        "description": "Coordenada legible del ancla: offset 1-based de la aparicion sobre answer_text. NULL en filas anteriores a la columna."
+      },
+      {
+        "name": "largo",
+        "type": "INTEGER",
+        "description": "No nulo SOLO en una fila 'rechazado' que AFIRMA el tramo para brand_id ('Es otra marca'): la mencion existe aunque el matcher no tenga fila en esa ancla, con texto SUBSTR(answer_text, pos_char, largo). Es la unica forma de crear una mencion. Una retirada vigente la deshace. En cualquier otra fila va NULL y no se lee."
+      },
+      {
+        "name": "ancla_par",
+        "type": "STRING",
+        "description": "La otra ancla que escribio la MISMA accion: la hermana en una eleccion entre dos marcas, o el otro lado de 'Es otra marca'. NULL en una decision de una sola fila y en filas anteriores a la columna. Deshacer lee el par de aqui."
+      }
+    ]
+  },
+  "clustering": {
+    "fields": [
+      "estado",
+      "ancla_id"
+    ]
+  }
+}

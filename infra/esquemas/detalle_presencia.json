@@ -1,0 +1,50 @@
+{
+  "tableId": "detalle_presencia",
+  "description": "GRANO: una fila por fila de dimension_marca, unida por dimension_id. SE NOMBRA POR LA ANATOMIA Y NO POR LA DIMENSION: presencia efectiva y prominencia son lo que produce CUALQUIER dimension medida por quien aparece y en que parte del texto aparece. Hoy conviven aca D1 Visibilidad (1.1) y D2 Confiabilidad (1.3), que comparten maquinaria y por lo tanto anatomia; dimension_id ya las distingue, asi que clonar la tabla por dimension habria sido dos esquemas identicos. Una dimension con OTRA anatomia tendra su propia tabla de detalle.",
+  "schema": {
+    "fields": [
+      {
+        "name": "dimension_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "FK a dimension_marca.dimension_id, 1 a 1. Misma identidad: las dos tablas se unen por esta columna y nada más. LLEVA LA DIMENSIÓN ADENTRO, así que varias dimensiones conviven en esta tabla sin mezclarse: para filtrar por una, el predicado va en la comparable."
+      },
+      {
+        "name": "presencia_efectiva",
+        "type": "FLOAT",
+        "mode": "REQUIRED",
+        "description": "0–100. Porcentaje de respuestas donde la marca aparece Y ESA APARICIÓN CUENTA. NO es 'porcentaje donde aparece': con la tabla de tramos de D49, una mención más allá de los mil caracteres suma 20 puntos de visibilidad y CERO de presencia. El nombre viejo ('presencia') afirmaba algo falso."
+      },
+      {
+        "name": "prominencia",
+        "type": "FLOAT",
+        "description": "Qué tan arriba sale cuando sale. DERIVADA: puntaje / presencia_efectiva × 100, así que presencia_efectiva × prominencia / 100 = puntaje exacto. ⚠️ NO ESTÁ ACOTADA A 100: una marca que aparece dentro de los mil caracteres en pocas respuestas y más allá en muchas tiene puntaje > presencia_efectiva. Es consecuencia aritmética de D49 + D27. NULL cuando presencia_efectiva = 0. En las dimensiones con signo (Confiabilidad conf-f2) lleva el signo del puntaje, porque presencia_efectiva no lo lleva."
+      },
+      {
+        "name": "superficies",
+        "type": "RECORD",
+        "mode": "REPEATED",
+        "fields": [
+          {
+            "name": "plataforma",
+            "type": "STRING",
+            "mode": "REQUIRED",
+            "description": "Una de las seis superficies medidas."
+          },
+          {
+            "name": "presencia_efectiva",
+            "type": "FLOAT",
+            "mode": "NULLABLE",
+            "description": "Presencia efectiva sobre las respuestas de esta superficie. Con el corpus de un solo reactivo y 3 repeticiones solo toma 4 VALORES POSIBLES (0, 33,3, 66,7, 100) contra los 7 de antes, salvo donde la regla de empate por lista promedia dentro de un grupo y produce valores intermedios. Dos marcas separadas por una sola respuesta quedan al DOBLE de distancia que antes. NULL cuando el puntaje de la superficie es NULL (sin observaciones que cuenten)."
+          },
+          {
+            "name": "prominencia",
+            "type": "FLOAT",
+            "description": "Qué tan arriba sale en esta superficie cuando sale. NULL si no aparece en ninguna."
+          }
+        ],
+        "description": "Presencia y prominencia por superficie. El puntaje por superficie está en la tabla comparable; acá va solo lo propio de esta anatomía."
+      }
+    ]
+  }
+}

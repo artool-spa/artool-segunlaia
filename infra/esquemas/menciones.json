@@ -1,0 +1,87 @@
+{
+  "tableId": "menciones",
+  "schema": {
+    "fields": [
+      {
+        "name": "mencion_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Identidad de la fila: sha256(response_id|brand_id|mencion|matcher_version). Único en la tabla. matcher_version esta ADENTRO del hash, asi que cambiar un rotulo no es un UPDATE: es reescribir todos los ids. Por eso las versiones conviven en vez de pisarse."
+      },
+      {
+        "name": "response_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "FK a raw_responses.response_id. La respuesta donde apareció la mención."
+      },
+      {
+        "name": "run_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "PREDICADO OBLIGATORIO en cualquier agregación, junto con matcher_version. La tabla cubre 9 corridas (conteo al 2026-10-06; es un inventario que crece) y no todas admiten métricas: hay 3 corridas técnicas (ensayo-gemini-2, lente-smoke-20260912-1903, sonda-scraped-20260922) que son pruebas de infraestructura. Ver segunlaia/scoring/corridas.py."
+      },
+      {
+        "name": "matcher_version",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "PREDICADO OBLIGATORIO en cualquier agregación. Varias versiones del matcher conviven en la tabla A PROPÓSITO, para poder compararlas. Quien no filtre cuenta cada mención tantas veces como versiones haya. Formato COMPUESTO '<config>+<universo>', por ejemplo 'alias-v4+u-0123456789ab': la primera mitad dice que CODIGO corrio (alias-v4 = R1 refinada, un tramo se rechaza solo si tiene letras y ninguna es mayuscula) y la segunda es la huella del inventario de alias que produjo la fila. Un rotulo SIN sufijo '+u-' es anterior a la huella y corresponde al universo pre-D33 (427 marcas, 592 alias): no es un bug ni se reetiqueto, porque matcher_version esta dentro de mencion_id. alias-v1, alias-v2 y alias-v3 se conservan para medir el delta. Un rotulo que empieza con 'exp:' es una corrida de ablacion con reglas apagadas y NO entra en ninguna metrica."
+      },
+      {
+        "name": "brand_id",
+        "type": "STRING",
+        "description": "Marca del universo Alpha. NULL cuando la entidad no está en el universo, lo que implica metodo='descubrimiento'. La inversa NO vale: un extractor puede devolver una entidad que sí está, y esa fila lleva su brand_id."
+      },
+      {
+        "name": "mencion",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "La forma exacta que hizo match, tal cual aparece en answer_text: caja original Y marcas de formato adentro. Desde alias-v3 puede traer el escape o el énfasis que partía el nombre (Coca\\-Cola, AFP **Uno), y por eso es MÁS LARGA que el nombre de la marca. NO usar este campo como nombre: para eso está brand_id. SUBSTR(answer_text, pos_char, LENGTH(mencion)) devuelve exactamente este valor — eso vale en todas las versiones."
+      },
+      {
+        "name": "orden",
+        "type": "INTEGER",
+        "mode": "REQUIRED",
+        "description": "Rank 1-based por pos_char sobre TODAS las entidades detectadas en la respuesta. OJO: el indicador de Visibilidad NO usa este campo — re-rankea restringido a las marcas de la categoría. Usar `orden` para una métrica intra-categoría castiga a las marcas del fondo por menciones de marcas que no compiten."
+      },
+      {
+        "name": "pos_char",
+        "type": "INTEGER",
+        "mode": "REQUIRED",
+        "description": "Offset 1-based del primer carácter de la primera ocurrencia, válido sobre answer_text. El orden sale de este offset, NO de que la IA haya numerado su lista."
+      },
+      {
+        "name": "veces",
+        "type": "INTEGER",
+        "mode": "REQUIRED",
+        "description": "Ocurrencias no solapadas de esa entidad en esa respuesta. DATO DESCRIPTIVO: ninguna métrica vigente lo usa. Se persiste porque es gratis de calcular y caro de reconstruir."
+      },
+      {
+        "name": "metodo",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "'alias' = matcher determinista sobre el universo de 427 marcas. 'descubrimiento' = extractor LLM sobre respuestas de nivel categoría. En descubrimiento el modelo devuelve NOMBRES y las posiciones se calculan acá, nunca se le creen al modelo."
+      },
+      {
+        "name": "confianza",
+        "type": "STRING",
+        "description": "Hereda riesgo_matching del YAML del universo: 'alto' | 'medio' | 'bajo'. NULL en metodo='descubrimiento'. 'alto' marca nombres que son palabras corrientes del español (Líder, Red, Claro, Metro) y cuyas menciones hay que mirar con reserva fuera de su categoría."
+      },
+      {
+        "name": "dudosa_por",
+        "type": "STRING",
+        "description": "DOBLE NOMBRAMIENTO. brand_id de la marca de nombre MAS LARGO que contiene a esta en la misma respuesta ('Clinica Bupa' para la marca Bupa), cuando esta marca ADEMAS aparece suelta. NULL en toda otra fila: en alias-v4 y alias-v5 siempre, y en alias-v6 salvo ese caso. ES UNA DUDA, NO UNA RESOLUCION: la fila existe y cuenta hasta que el ciclo de revision decida si la aparicion suelta nombra a esta marca o a la larga. NO entra en mencion_id. Con varias contenedoras gana la de tramo mas largo, y a igual largo la de brand_id menor. ALIAS COMPARTIDO (alias-v6): cuando un alias nombra a varias marcas ('Penta', 'Consorcio') y la categoria de la respuesta no decide (ninguna de esas marcas es de esa categoria, o lo son varias), cada una de las filas queda dudosa con dudosa_por = la otra marca del alias (la de brand_id menor si son mas de dos)."
+      },
+      {
+        "name": "dudosa_tipo",
+        "type": "STRING",
+        "description": "CLASE DE DUDA de dudosa_por. 'nombre_largo' = doble nombramiento: dudosa_por es la marca larga que contiene a esta en la respuesta. 'alias_compartido' = un alias que nombra a varias marcas ('Penta') y la categoria de la respuesta no decide: dudosa_por es la otra marca del alias. NULL si y solo si dudosa_por es NULL; tambien en toda fila escrita antes de esta columna (alias-v4, alias-v5 y las v6 previas), que hay que leer como 'tipo desconocido'. Si una fila cae en las dos, gana 'nombre_largo'. FILA HERMANA de un 'alias_compartido': la fila de la misma respuesta (run_id, response_id, matcher_version) con brand_id = esta dudosa_por, dudosa_tipo = 'alias_compartido', el mismo pos_char y dudosa_por = esta brand_id; solo es inequivoca cuando exactamente dos marcas comparten el tramo. NO entra en mencion_id."
+      }
+    ]
+  },
+  "clustering": {
+    "fields": [
+      "run_id",
+      "brand_id"
+    ]
+  }
+}

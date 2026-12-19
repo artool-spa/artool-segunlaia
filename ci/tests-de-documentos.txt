@@ -1,0 +1,8 @@
+# Los tests que leen documentos (`.md`) del repo: es lo único que corre en
+# Actions cuando el cambio es solo documentación. Un archivo por línea.
+# `tests/ci/test_atajo_documentacion.py` exige que esta lista esté completa.
+tests/api/panel/test_migracion_a_dimension.py
+tests/ci/test_atajo_documentacion.py
+tests/test_arquitectura_universo.py
+tests/paquete_de_datos/test_exportar.py
+tests/paquete_de_datos/test_paquete_esquema.py

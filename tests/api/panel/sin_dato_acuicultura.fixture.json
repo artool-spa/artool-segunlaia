@@ -1,0 +1,432 @@
+{
+ "fuente": {
+  "formula_version": "conf-f8+f-0ae647e9975d",
+  "matcher_version": "alias-v9+u-14696d0bddea",
+  "run_id": "alpha-v1-20260919",
+  "consenso": "votos P6, mayoría de 3"
+ },
+ "puntajes": [
+  {
+   "brand_id": "aquachile",
+   "nombre": "AquaChile",
+   "category_id": "acuicultura",
+   "categoria_marcas": 6,
+   "dimension": "confiabilidad",
+   "puntaje": 51.5467,
+   "posicion_categoria": 2,
+   "empatada_con": [],
+   "percentil_en_categoria": 75.0,
+   "respuestas": 18,
+   "presencia": 64.9333,
+   "prominencia": 79.384
+  },
+  {
+   "brand_id": "australis-seafoods",
+   "nombre": "Australis Seafoods",
+   "category_id": "acuicultura",
+   "categoria_marcas": 6,
+   "dimension": "confiabilidad",
+   "puntaje": 0.0,
+   "posicion_categoria": 6,
+   "empatada_con": [],
+   "percentil_en_categoria": 8.3333,
+   "respuestas": 18,
+   "presencia": 12.2333,
+   "prominencia": 0.0
+  },
+  {
+   "brand_id": "blumar",
+   "nombre": "Blumar",
+   "category_id": "acuicultura",
+   "categoria_marcas": 6,
+   "dimension": "confiabilidad",
+   "puntaje": 37.3548,
+   "posicion_categoria": 3,
+   "empatada_con": [],
+   "percentil_en_categoria": 58.3333,
+   "respuestas": 18,
+   "presencia": 54.948,
+   "prominencia": 67.9821
+  },
+  {
+   "brand_id": "cermaq-chile",
+   "nombre": "Cermaq Chile",
+   "category_id": "acuicultura",
+   "categoria_marcas": 6,
+   "dimension": "confiabilidad",
+   "puntaje": 31.2303,
+   "posicion_categoria": 4,
+   "empatada_con": [],
+   "percentil_en_categoria": 41.6667,
+   "respuestas": 18,
+   "presencia": 41.9558,
+   "prominencia": 74.4361
+  },
+  {
+   "brand_id": "multi-x",
+   "nombre": "Multi X",
+   "category_id": "acuicultura",
+   "categoria_marcas": 6,
+   "dimension": "confiabilidad",
+   "puntaje": 20.1111,
+   "posicion_categoria": 5,
+   "empatada_con": [],
+   "percentil_en_categoria": 25.0,
+   "respuestas": 18,
+   "presencia": 31.1556,
+   "prominencia": 64.5506
+  },
+  {
+   "brand_id": "salmones-camanchaca",
+   "nombre": "Salmones Camanchaca",
+   "category_id": "acuicultura",
+   "categoria_marcas": 6,
+   "dimension": "confiabilidad",
+   "puntaje": 60.3711,
+   "posicion_categoria": 1,
+   "empatada_con": [],
+   "percentil_en_categoria": 91.6667,
+   "respuestas": 18,
+   "presencia": 84.1222,
+   "prominencia": 71.7659
+  }
+ ],
+ "superficies": {
+  "aquachile": [
+   {
+    "plataforma": "chatgpt",
+    "peso": 0.309,
+    "peso_es_juicio": false,
+    "puntaje": 33.3333,
+    "respuestas": 3,
+    "presencia": 33.3333,
+    "prominencia": 100.0
+   },
+   {
+    "plataforma": "claude",
+    "peso": 0.106,
+    "peso_es_juicio": false,
+    "puntaje": 20.0,
+    "respuestas": 3,
+    "presencia": 0.0,
+    "prominencia": null
+   },
+   {
+    "plataforma": "copilot",
+    "peso": 0.058,
+    "peso_es_juicio": false,
+    "puntaje": 0.0,
+    "respuestas": 3,
+    "presencia": 33.3333,
+    "prominencia": 0.0
+   },
+   {
+    "plataforma": "gemini",
+    "peso": 0.208,
+    "peso_es_juicio": false,
+    "puntaje": 86.6667,
+    "respuestas": 3,
+    "presencia": 100.0,
+    "prominencia": 86.6667
+   },
+   {
+    "plataforma": "google_ai_mode",
+    "peso": 0.27,
+    "peso_es_juicio": false,
+    "puntaje": 60.0,
+    "respuestas": 3,
+    "presencia": 100.0,
+    "prominencia": 60.0
+   },
+   {
+    "plataforma": "perplexity",
+    "peso": 0.049,
+    "peso_es_juicio": false,
+    "puntaje": 100.0,
+    "respuestas": 3,
+    "presencia": 100.0,
+    "prominencia": 100.0
+   }
+  ],
+  "australis-seafoods": [
+   {
+    "plataforma": "chatgpt",
+    "peso": 0.309,
+    "peso_es_juicio": false,
+    "puntaje": 0.0,
+    "respuestas": 3,
+    "presencia": 33.3333,
+    "prominencia": 0.0
+   },
+   {
+    "plataforma": "claude",
+    "peso": 0.106,
+    "peso_es_juicio": false,
+    "puntaje": 0.0,
+    "respuestas": 3,
+    "presencia": 0.0,
+    "prominencia": null
+   },
+   {
+    "plataforma": "copilot",
+    "peso": 0.058,
+    "peso_es_juicio": false,
+    "puntaje": 0.0,
+    "respuestas": 3,
+    "presencia": 33.3333,
+    "prominencia": 0.0
+   },
+   {
+    "plataforma": "gemini",
+    "peso": 0.208,
+    "peso_es_juicio": false,
+    "puntaje": 0.0,
+    "respuestas": 3,
+    "presencia": 0.0,
+    "prominencia": null
+   },
+   {
+    "plataforma": "google_ai_mode",
+    "peso": 0.27,
+    "peso_es_juicio": false,
+    "puntaje": 0.0,
+    "respuestas": 3,
+    "presencia": 0.0,
+    "prominencia": null
+   },
+   {
+    "plataforma": "perplexity",
+    "peso": 0.049,
+    "peso_es_juicio": false,
+    "puntaje": 0.0,
+    "respuestas": 3,
+    "presencia": 0.0,
+    "prominencia": null
+   }
+  ],
+  "blumar": [
+   {
+    "plataforma": "chatgpt",
+    "peso": 0.309,
+    "peso_es_juicio": false,
+    "puntaje": 26.6667,
+    "respuestas": 3,
+    "presencia": 33.3333,
+    "prominencia": 80.0
+   },
+   {
+    "plataforma": "claude",
+    "peso": 0.106,
+    "peso_es_juicio": false,
+    "puntaje": 80.0,
+    "respuestas": 3,
+    "presencia": 100.0,
+    "prominencia": 80.0
+   },
+   {
+    "plataforma": "copilot",
+    "peso": 0.058,
+    "peso_es_juicio": false,
+    "puntaje": 0.0,
+    "respuestas": 3,
+    "presencia": 66.6667,
+    "prominencia": 0.0
+   },
+   {
+    "plataforma": "gemini",
+    "peso": 0.208,
+    "peso_es_juicio": false,
+    "puntaje": 64.4444,
+    "respuestas": 3,
+    "presencia": 88.8889,
+    "prominencia": 72.5
+   },
+   {
+    "plataforma": "google_ai_mode",
+    "peso": 0.27,
+    "peso_es_juicio": false,
+    "puntaje": 20.0,
+    "respuestas": 3,
+    "presencia": 33.3333,
+    "prominencia": 60.0
+   },
+   {
+    "plataforma": "perplexity",
+    "peso": 0.049,
+    "peso_es_juicio": false,
+    "puntaje": null,
+    "respuestas": 3,
+    "presencia": null,
+    "prominencia": null
+   }
+  ],
+  "cermaq-chile": [
+   {
+    "plataforma": "chatgpt",
+    "peso": 0.309,
+    "peso_es_juicio": false,
+    "puntaje": 73.3333,
+    "respuestas": 3,
+    "presencia": 100.0,
+    "prominencia": 73.3333
+   },
+   {
+    "plataforma": "claude",
+    "peso": 0.106,
+    "peso_es_juicio": false,
+    "puntaje": 53.3333,
+    "respuestas": 3,
+    "presencia": 66.6667,
+    "prominencia": 80.0
+   },
+   {
+    "plataforma": "copilot",
+    "peso": 0.058,
+    "peso_es_juicio": false,
+    "puntaje": 0.0,
+    "respuestas": 3,
+    "presencia": 33.3333,
+    "prominencia": 0.0
+   },
+   {
+    "plataforma": "gemini",
+    "peso": 0.208,
+    "peso_es_juicio": false,
+    "puntaje": 6.6667,
+    "respuestas": 3,
+    "presencia": 0.0,
+    "prominencia": null
+   },
+   {
+    "plataforma": "google_ai_mode",
+    "peso": 0.27,
+    "peso_es_juicio": false,
+    "puntaje": 0.0,
+    "respuestas": 3,
+    "presencia": 0.0,
+    "prominencia": null
+   },
+   {
+    "plataforma": "perplexity",
+    "peso": 0.049,
+    "peso_es_juicio": false,
+    "puntaje": null,
+    "respuestas": 3,
+    "presencia": null,
+    "prominencia": null
+   }
+  ],
+  "multi-x": [
+   {
+    "plataforma": "chatgpt",
+    "peso": 0.309,
+    "peso_es_juicio": false,
+    "puntaje": 26.6667,
+    "respuestas": 3,
+    "presencia": 33.3333,
+    "prominencia": 80.0
+   },
+   {
+    "plataforma": "claude",
+    "peso": 0.106,
+    "peso_es_juicio": false,
+    "puntaje": 0.0,
+    "respuestas": 3,
+    "presencia": 50.0,
+    "prominencia": 0.0
+   },
+   {
+    "plataforma": "copilot",
+    "peso": 0.058,
+    "peso_es_juicio": false,
+    "puntaje": 0.0,
+    "respuestas": 3,
+    "presencia": 33.3333,
+    "prominencia": 0.0
+   },
+   {
+    "plataforma": "gemini",
+    "peso": 0.208,
+    "peso_es_juicio": false,
+    "puntaje": 31.1111,
+    "respuestas": 3,
+    "presencia": 22.2222,
+    "prominencia": 140.0
+   },
+   {
+    "plataforma": "google_ai_mode",
+    "peso": 0.27,
+    "peso_es_juicio": false,
+    "puntaje": 20.0,
+    "respuestas": 3,
+    "presencia": 33.3333,
+    "prominencia": 60.0
+   },
+   {
+    "plataforma": "perplexity",
+    "peso": 0.049,
+    "peso_es_juicio": false,
+    "puntaje": 0.0,
+    "respuestas": 3,
+    "presencia": 0.0,
+    "prominencia": null
+   }
+  ],
+  "salmones-camanchaca": [
+   {
+    "plataforma": "chatgpt",
+    "peso": 0.309,
+    "peso_es_juicio": false,
+    "puntaje": 33.3333,
+    "respuestas": 3,
+    "presencia": 66.6667,
+    "prominencia": 50.0
+   },
+   {
+    "plataforma": "claude",
+    "peso": 0.106,
+    "peso_es_juicio": false,
+    "puntaje": 86.6667,
+    "respuestas": 3,
+    "presencia": 100.0,
+    "prominencia": 86.6667
+   },
+   {
+    "plataforma": "copilot",
+    "peso": 0.058,
+    "peso_es_juicio": false,
+    "puntaje": 0.0,
+    "respuestas": 3,
+    "presencia": 100.0,
+    "prominencia": 0.0
+   },
+   {
+    "plataforma": "gemini",
+    "peso": 0.208,
+    "peso_es_juicio": false,
+    "puntaje": 77.7778,
+    "respuestas": 3,
+    "presencia": 88.8889,
+    "prominencia": 87.5
+   },
+   {
+    "plataforma": "google_ai_mode",
+    "peso": 0.27,
+    "peso_es_juicio": false,
+    "puntaje": 86.6667,
+    "respuestas": 3,
+    "presencia": 100.0,
+    "prominencia": 86.6667
+   },
+   {
+    "plataforma": "perplexity",
+    "peso": 0.049,
+    "peso_es_juicio": false,
+    "puntaje": 26.6667,
+    "respuestas": 3,
+    "presencia": 33.3333,
+    "prominencia": 80.0
+   }
+  ]
+ }
+}

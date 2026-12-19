@@ -1,0 +1,8 @@
+{
+  "_nota": "Respuesta de ejemplo escrita a mano para los tests; no es una respuesta de una IA. Conserva la forma del ítem del actor de Apify apify/microsoft-copilot-search-scraper.",
+  "query": "¿Cuáles son las principales aerolíneas en Chile?",
+  "text": "Entre las aerolíneas que operan vuelos nacionales en Chile suelen nombrarse LATAM, Sky Airline y JetSMART.\n\nPara elegir una conviene comparar:\n\n- **Rutas y frecuencias**: qué ciudades conecta cada una y cuántos vuelos ofrece.\n- **Tarifa y equipaje**: qué incluye el pasaje y cuánto cuesta agregar maletas.\n- **Cambios y devoluciones**: las condiciones para modificar o anular un vuelo.\n\nRevisar estos puntos antes de comprar ayuda a escoger la opción que mejor se ajusta a cada viaje.",
+  "sources": [],
+  "inlineCitations": [],
+  "tables": []
+}

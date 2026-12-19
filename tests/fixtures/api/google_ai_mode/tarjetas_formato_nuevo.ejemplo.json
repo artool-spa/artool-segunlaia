@@ -1,0 +1,106 @@
+{
+  "_nota": "Respuesta de ejemplo escrita a mano para los tests; no es una respuesta de una IA. Conserva la forma del payload de SerpApi (google_ai_mode). Formato de noviembre de 2026: cada tarjeta llega como `text_blocks[i].list[j].local_result`. La calificación, las reseñas y las direcciones son de relleno, iguales para todas las tarjetas: no describen a ningún lugar.",
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "En Santiago hay varias clínicas privadas. Algunas de las que se nombran con frecuencia son:"
+    },
+    {
+      "type": "heading",
+      "snippet": "Clínicas privadas"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "local_result": {
+            "title": "Clínica Alemana de Santiago",
+            "rating": 4.0,
+            "reviews": 10,
+            "type": "Centro médico",
+            "address": "Av. Manquehue Nte. 100",
+            "open_state": "Abierto"
+          },
+          "snippet_links": [
+            {
+              "text": "Cómo llegar",
+              "link": "https://www.google.com/maps/dir//Av.+Manquehue+Nte.+100/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x9662ced513235f8f:0xb555d18f0071c68c?entry=s&ictx=111"
+            },
+            {
+              "text": "Sitio web",
+              "link": "https://www.google.com/goto?url=EJEMPLO-GOTO-NUEVO-0"
+            }
+          ],
+          "snippet": "Atiende consultas, urgencias y hospitalización."
+        },
+        {
+          "local_result": {
+            "title": "Red UC Christus",
+            "rating": 4.0,
+            "reviews": 10,
+            "type": "Hospital universitario",
+            "address": "Marcoleta 100",
+            "open_state": "Abierto"
+          },
+          "snippet_links": [
+            {
+              "text": "Cómo llegar",
+              "link": "https://www.google.com/maps/dir//Marcoleta+100/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x9662c59e70b34caf:0x975bce90b363c3b8?entry=s&ictx=111"
+            },
+            {
+              "text": "Sitio web",
+              "link": "https://www.google.com/goto?url=EJEMPLO-GOTO-NUEVO-1"
+            }
+          ],
+          "snippet": "Red de salud asociada a la Pontificia Universidad Católica."
+        },
+        {
+          "local_result": {
+            "title": "Clínica San Carlos de Apoquindo (UC Christus)",
+            "rating": 4.0,
+            "reviews": 10,
+            "type": "Hospital",
+            "address": "Cam. El Alba 100"
+          },
+          "snippet_links": [
+            {
+              "text": "Cómo llegar",
+              "link": "https://www.google.com/maps/dir//Cam.+El+Alba+100/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x9662cf0000000001:0x0000000000000001?entry=s&ictx=111"
+            },
+            {
+              "text": "Sitio web",
+              "link": "https://www.google.com/goto?url=EJEMPLO-GOTO-NUEVO-2"
+            }
+          ]
+        },
+        {
+          "local_result": {
+            "title": "Clínica MEDS",
+            "rating": 4.0,
+            "reviews": 10,
+            "type": "Centro médico",
+            "address": "Isabel La Católica 100",
+            "open_state": "Abierto"
+          },
+          "snippet_links": [
+            {
+              "text": "Cómo llegar",
+              "link": "https://www.google.com/maps/dir//Isabel+La+Católica+100/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x9662cf0f55c7c313:0xc4c7bffd89741e70?entry=s&ictx=111"
+            },
+            {
+              "text": "Sitio web",
+              "link": "https://www.google.com/goto?url=EJEMPLO-GOTO-NUEVO-3"
+            }
+          ],
+          "snippet": "Atiende medicina deportiva y traumatología."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "¿Buscas una clínica para alguna especialidad en particular?"
+    }
+  ],
+  "references": [],
+  "reconstructed_markdown": "En Santiago hay varias clínicas privadas. Algunas de las que se nombran con frecuencia son:\n\n### Clínicas privadas\n\n- Clínica Alemana de Santiago — 4.0★ \\(10 reviews\\) — Centro médico — Av. Manquehue Nte. 100 — Abierto — Atiende consultas, urgencias y hospitalización.\n- Red UC Christus — 4.0★ \\(10 reviews\\) — Hospital universitario — Marcoleta 100 — Abierto — Red de salud asociada a la Pontificia Universidad Católica.\n- Clínica San Carlos de Apoquindo \\(UC Christus\\) — 4.0★ \\(10 reviews\\) — Hospital — Cam. El Alba 100\n- Clínica MEDS — 4.0★ \\(10 reviews\\) — Centro médico — Isabel La Católica 100 — Abierto — Atiende medicina deportiva y traumatología.\n\n¿Buscas una clínica para alguna especialidad en particular?\n"
+}

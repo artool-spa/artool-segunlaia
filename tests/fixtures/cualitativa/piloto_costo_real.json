@@ -1,0 +1,19 @@
+{
+ "_procedencia": "Totales REALES del piloto: alpha-v1-20260919, xc1-2bc42aaf102f, banca y universidades, estado ok, leídos de extraccion_respuestas (usage de la API) el 2026-10-19. caracteres_mensaje = largo del mensaje de usuario que se envió (prompt.mensaje_usuario). caracteres_respuesta = largo de answer_text de esas 1.863 respuestas (raw_responses, leído el 2026-12-15; sus tokens de salida suman lo mismo que tokens_salida). Los tokens del conteo son los que midió el modo seco con la API de conteo el 2026-10-18.",
+ "piloto": {
+  "respuestas": 1863,
+  "caracteres_mensaje": 7110031,
+  "caracteres_respuesta": 6578931,
+  "tokens_entrada": 3004835,
+  "tokens_cache_lectura": 6329261,
+  "tokens_cache_escritura": 6802,
+  "tokens_salida": 2288908,
+  "costo_usd": 15.090804,
+  "con_lectura_de_cache": 1861
+ },
+ "conteo_api": {
+  "prefijo_sistema": 2061,
+  "esquema_y_envoltura": 1347,
+  "caracteres_por_token": 2.33
+ }
+}

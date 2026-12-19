@@ -1,0 +1,14 @@
+brand_id,seccion,registro,campo,fila_id,tema,tema_libre,tema_nombre,signo,valor,n,m,n_ia,m_ia,superficies,publicable,atenuado,una_ia_sin_fuente,n_mas,n_menos
+alfa-ficticia,descripcion,base,que_es,descripcion|base|que_es|aseguradora,,,,,Aseguradora de hogar y vehículos,6,6,6,6,chatgpt;claude;gemini;google_ai_mode;perplexity;copilot,true,false,,,
+alfa-ficticia,descripcion,base,de_quien_es,descripcion|base|de_quien_es|grupo ficticio omega,,,,,Grupo Ficticio Omega,3,6,3,6,chatgpt;claude;gemini,true,false,,,
+alfa-ficticia,descripcion,base,que_ofrece,descripcion|base|que_ofrece|seguros de hogar,,,,,Seguros de hogar,3,6,3,6,chatgpt;gemini;perplexity,true,false,,,
+alfa-ficticia,conviene,base,a_favor,conviene|base|a_favor|digital|,digital,,Canales digitales,,Aplicación bien evaluada,6,6,6,6,chatgpt;claude;gemini;google_ai_mode;perplexity;copilot,true,false,false,,
+alfa-ficticia,conviene,base,en_contra,conviene|base|en_contra|precio|,precio,,Precio y costos,,Primas que suben al renovar,4,6,4,6,chatgpt;claude;gemini;google_ai_mode,true,false,false,,
+alfa-ficticia,conviene,base,saber_antes,conviene|base|saber_antes|otro|exclusiones de la poliza,otro,Exclusiones de la póliza,Exclusiones de la póliza,,Leer las exclusiones,3,6,3,6,claude;google_ai_mode;copilot,true,false,false,,
+alfa-ficticia,atributo,,,atributo|atencion||+,atencion,,Atención al cliente,+,,12,12,6,6,chatgpt;claude;gemini;google_ai_mode;perplexity;copilot,true,false,false,12,0
+alfa-ficticia,atributo,,,atributo|postventa||-,postventa,,Postventa,-,,4,12,2,6,chatgpt;gemini,true,false,false,0,4
+alfa-ficticia,atributo,,,atributo|precio||-,precio,,Precio,-,,4,12,2,6,claude;google_ai_mode,true,false,false,0,4
+alfa-ficticia,atributo,,,atributo|otro|prevencion en barrios|+,otro,Prevención en barrios,Prevención en barrios,+,,2,12,1,6,chatgpt,false,true,false,2,0
+beta-ficticia,descripcion,base,que_es,descripcion|base|que_es|corredora,,,,,Corredora de seguros para empresas,3,3,3,3,chatgpt;claude;gemini,true,false,,,
+beta-ficticia,atributo,,,atributo|calidad||+,calidad,,Calidad,+,,6,6,3,3,chatgpt;claude;gemini,true,false,false,6,0
+beta-ficticia,atributo,,,atributo|precio||-,precio,,Precio,-,,6,6,3,3,chatgpt;claude;gemini,true,false,false,0,6

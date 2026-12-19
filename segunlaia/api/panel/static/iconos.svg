@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute">
+  <!-- Íconos de proveedor, locales: no se piden a ningún servidor externo.
+       Se usan con <use href="/static/iconos.svg#anthropic"> y miden 16 px.
+       OpenAI, Perplexity y el genérico usan currentColor: el color lo pone la
+       hoja de estilos, para que también se vean en modo oscuro.
+       Ningún símbolo referencia un `url(#...)` (degradado, máscara): desde un
+       `<use>` a un archivo externo esa referencia no siempre se resuelve y el
+       ícono desaparece. -->
+  <symbol id="anthropic" viewBox="0 0 16 16"><g stroke="#D97757" stroke-width="2.1" stroke-linecap="round" fill="none"><path d="M8 1.5v4M8 10.5v4M1.5 8h4M10.5 8h4M3.4 3.4l2.8 2.8M9.8 9.8l2.8 2.8M12.6 3.4L9.8 6.2M6.2 9.8l-2.8 2.8"/></g></symbol>
+  <symbol id="gemini" viewBox="0 0 16 16"><path fill="#4C8DF6" d="M8 .5C8 4.6 11.4 8 15.5 8 11.4 8 8 11.4 8 15.5 8 11.4 4.6 8 .5 8 4.6 8 8 4.6 8 .5Z"/></symbol>
+  <symbol id="openai" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="8" cy="8" rx="6.3" ry="2.9"/><ellipse cx="8" cy="8" rx="6.3" ry="2.9" transform="rotate(60 8 8)"/><ellipse cx="8" cy="8" rx="6.3" ry="2.9" transform="rotate(120 8 8)"/></g></symbol>
+  <symbol id="google" viewBox="0 0 16 16"><g fill="none" stroke-width="2.6"><path stroke="#EA4335" d="M12.6 4.1A6 6 0 0 0 3.4 4.4"/><path stroke="#FBBC05" d="M3.4 4.4a6 6 0 0 0 0 7.2"/><path stroke="#34A853" d="M3.4 11.6a6 6 0 0 0 8.8.6"/><path stroke="#4285F4" d="M12.2 12.2A6 6 0 0 0 14 8H8.2"/></g></symbol>
+  <symbol id="copilot" viewBox="0 0 16 16"><rect x="1" y="3" width="8.5" height="10" rx="3.2" fill="#2B88D8" transform="skewX(-12) translate(1.5 0)"/><rect x="6.5" y="3" width="8.5" height="10" rx="3.2" fill="#2BB673" opacity=".9" transform="skewX(-12) translate(1.5 0)"/></symbol>
+  <symbol id="perplexity" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><path d="M8 1v14M3 3.5 8 7l5-3.5v5L8 6 3 8.5v-5ZM3 8.5V13l5-3.5 5 3.5V8.5"/></g></symbol>
+  <symbol id="generico" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3.5" y="3.5" width="9" height="9" rx="2"/><path d="M6 1.5v2M10 1.5v2M6 12.5v2M10 12.5v2M1.5 6h2M1.5 10h2M12.5 6h2M12.5 10h2"/></g></symbol>
+</svg>

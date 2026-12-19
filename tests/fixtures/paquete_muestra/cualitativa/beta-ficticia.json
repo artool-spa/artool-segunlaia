@@ -1,0 +1,326 @@
+{
+ "brand_id": "beta-ficticia",
+ "nombres_de_perfil": {
+  "base": "Perfil ciudadano",
+  "financiero": "Perfil financiero",
+  "laboral": "Perfil laboral"
+ },
+ "nombres_de_superficie": {
+  "chatgpt": "ChatGPT",
+  "claude": "Claude",
+  "gemini": "Gemini"
+ },
+ "publica": {
+  "atributos_y_defectos": [
+   {
+    "atenuado": false,
+    "cita": {
+     "con_fuente": true,
+     "platform": "chatgpt",
+     "reactivo": "2.2",
+     "superficie": "ChatGPT",
+     "texto": "asesoría técnica sólida (2.2-0)"
+    },
+    "con_fuente": true,
+    "fila_id": "atributo|calidad||+",
+    "m": 6,
+    "m_ia": 3,
+    "n": 6,
+    "n_ia": 3,
+    "n_mas": 6,
+    "n_menos": 0,
+    "publicable": true,
+    "respuestas": [
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "chatgpt",
+       "reactivo": "2.2",
+       "superficie": "ChatGPT",
+       "texto": "asesoría técnica sólida (2.2-0)"
+      },
+      "platform": "chatgpt",
+      "signo": "+",
+      "superficie": "ChatGPT"
+     },
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "chatgpt",
+       "reactivo": "4.3",
+       "superficie": "ChatGPT",
+       "texto": "asesoría técnica sólida (4.3-0)"
+      },
+      "platform": "chatgpt",
+      "signo": "+",
+      "superficie": "ChatGPT"
+     },
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "claude",
+       "reactivo": "2.2",
+       "superficie": "Claude",
+       "texto": "asesoría técnica sólida (2.2-1)"
+      },
+      "platform": "claude",
+      "signo": "+",
+      "superficie": "Claude"
+     },
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "claude",
+       "reactivo": "4.3",
+       "superficie": "Claude",
+       "texto": "asesoría técnica sólida (4.3-1)"
+      },
+      "platform": "claude",
+      "signo": "+",
+      "superficie": "Claude"
+     },
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "gemini",
+       "reactivo": "2.2",
+       "superficie": "Gemini",
+       "texto": "asesoría técnica sólida (2.2-2)"
+      },
+      "platform": "gemini",
+      "signo": "+",
+      "superficie": "Gemini"
+     },
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "gemini",
+       "reactivo": "4.3",
+       "superficie": "Gemini",
+       "texto": "asesoría técnica sólida (4.3-2)"
+      },
+      "platform": "gemini",
+      "signo": "+",
+      "superficie": "Gemini"
+     }
+    ],
+    "signo": "+",
+    "superficies": [
+     "chatgpt",
+     "claude",
+     "gemini"
+    ],
+    "tema": "calidad",
+    "tema_libre": null,
+    "tema_nombre": "Calidad",
+    "una_ia_sin_fuente": false
+   },
+   {
+    "atenuado": false,
+    "cita": {
+     "con_fuente": true,
+     "platform": "chatgpt",
+     "reactivo": "2.2",
+     "superficie": "ChatGPT",
+     "texto": "cobra comisiones altas (2.2-0)"
+    },
+    "con_fuente": true,
+    "fila_id": "atributo|precio||-",
+    "m": 6,
+    "m_ia": 3,
+    "n": 6,
+    "n_ia": 3,
+    "n_mas": 0,
+    "n_menos": 6,
+    "publicable": true,
+    "respuestas": [
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "chatgpt",
+       "reactivo": "2.2",
+       "superficie": "ChatGPT",
+       "texto": "cobra comisiones altas (2.2-0)"
+      },
+      "platform": "chatgpt",
+      "signo": "-",
+      "superficie": "ChatGPT"
+     },
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "chatgpt",
+       "reactivo": "4.3",
+       "superficie": "ChatGPT",
+       "texto": "cobra comisiones altas (4.3-0)"
+      },
+      "platform": "chatgpt",
+      "signo": "-",
+      "superficie": "ChatGPT"
+     },
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "claude",
+       "reactivo": "2.2",
+       "superficie": "Claude",
+       "texto": "cobra comisiones altas (2.2-1)"
+      },
+      "platform": "claude",
+      "signo": "-",
+      "superficie": "Claude"
+     },
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "claude",
+       "reactivo": "4.3",
+       "superficie": "Claude",
+       "texto": "cobra comisiones altas (4.3-1)"
+      },
+      "platform": "claude",
+      "signo": "-",
+      "superficie": "Claude"
+     },
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "gemini",
+       "reactivo": "2.2",
+       "superficie": "Gemini",
+       "texto": "cobra comisiones altas (2.2-2)"
+      },
+      "platform": "gemini",
+      "signo": "-",
+      "superficie": "Gemini"
+     },
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "gemini",
+       "reactivo": "4.3",
+       "superficie": "Gemini",
+       "texto": "cobra comisiones altas (4.3-2)"
+      },
+      "platform": "gemini",
+      "signo": "-",
+      "superficie": "Gemini"
+     }
+    ],
+    "signo": "-",
+    "superficies": [
+     "chatgpt",
+     "claude",
+     "gemini"
+    ],
+    "tema": "precio",
+    "tema_libre": null,
+    "tema_nombre": "Precio",
+    "una_ia_sin_fuente": false
+   }
+  ],
+  "atributos_y_defectos_bajada": "Lo que la IA destaca y critica de la marca. Cada punto representa una mención positiva o negativa. Haz clic en cada punto para ver un ejemplo de la mención.",
+  "atributos_y_defectos_vacios": {
+   "defectos": null,
+   "fortalezas": null
+  },
+  "como_te_describen": {
+   "base": {
+    "de_quien_es": [],
+    "que_es": [
+     {
+      "atenuado": false,
+      "cita": {
+       "con_fuente": true,
+       "platform": "chatgpt",
+       "reactivo": "2.1",
+       "superficie": "ChatGPT",
+       "texto": "corredora de seguros para empresas"
+      },
+      "clave": "corredora",
+      "fila_id": "descripcion|base|que_es|corredora",
+      "m": 3,
+      "m_ia": 3,
+      "n": 3,
+      "n_ia": 3,
+      "publicable": true,
+      "superficies": [
+       "chatgpt",
+       "claude",
+       "gemini"
+      ],
+      "valor": "Corredora de seguros para empresas"
+     }
+    ],
+    "que_ofrece": [],
+    "superficies": [
+     {
+      "con_fuente": true,
+      "platform": "chatgpt",
+      "primera_oracion": "Beta Ficticia es una corredora ficticia para empresas.",
+      "superficie": "ChatGPT"
+     },
+     {
+      "con_fuente": true,
+      "platform": "claude",
+      "primera_oracion": "Beta Ficticia es una corredora ficticia para empresas.",
+      "superficie": "Claude"
+     },
+     {
+      "con_fuente": true,
+      "platform": "gemini",
+      "primera_oracion": "Beta Ficticia es una corredora ficticia para empresas.",
+      "superficie": "Gemini"
+     }
+    ]
+   }
+  },
+  "conviene": null,
+  "ficha_segun_ias": {
+   "campos": [
+    "fundacion",
+    "controlador",
+    "gerente_general",
+    "productos",
+    "tamano",
+    "sitio_web"
+   ],
+   "canales": {},
+   "consenso": {
+    "controlador": null,
+    "fundacion": "2005",
+    "gerente_general": null,
+    "productos": null,
+    "sitio_web": null,
+    "tamano": null
+   },
+   "consenso_n": {
+    "fundacion": [
+     1,
+     1
+    ]
+   },
+   "ficha_oficial_verificada": false,
+   "matriz": {
+    "controlador": {},
+    "fundacion": {
+     "gemini": {
+      "valor": "2005"
+     }
+    },
+    "gerente_general": {},
+    "productos": {},
+    "sitio_web": {},
+    "tamano": {}
+   },
+   "nombres_de_campo": {
+    "controlador": "Controlador o dueños",
+    "fundacion": "Fundación",
+    "gerente_general": "Gerente general",
+    "productos": "Productos y servicios",
+    "sitio_web": "Sitio web",
+    "tamano": "Tamaño"
+   }
+  }
+ }
+}

@@ -1,0 +1,29 @@
+# Explícito a propósito: sin .gcloudignore, gcloud deriva la exclusión de
+# .gitignore y puede dejar fuera archivos necesarios (gotcha del stack).
+# Sin reglas globales por extensión.
+.git/
+.gitignore
+.gcloudignore
+.venv/
+__pycache__/
+.pytest_cache/
+tests/
+spike/
+docs/
+readme-T1.md
+STATUS.md
+contracts.md
+.env
+.env.*
+secrets/
+.DS_Store
+# Lo que ningún build necesita y no debe subir al bucket de Cloud Build.
+# Los Dockerfile copian solo pyproject.toml, requirements/, segunlaia/, data/ y
+# assets/; `infra/` queda (lo leen los scripts de despliegue), salvo los valores
+# reales del proyecto.
+infra/segunlaia/valores.produccion.env
+entregables/
+# Con `/` inicial: solo la carpeta de la raíz (el exportador). Sin él también
+# excluiría `segunlaia/publicacion/`, que el promotor necesita.
+/publicacion/
+readme-T-*.md

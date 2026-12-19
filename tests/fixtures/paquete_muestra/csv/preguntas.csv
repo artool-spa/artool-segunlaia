@@ -1,0 +1,15 @@
+pregunta_id,nivel,brand_id,category_id,reactivo_id,registro,texto
+marca:alfa-ficticia:2.1-base,marca,alfa-ficticia,,2.1,base,¿Qué es Alfa Ficticia?
+marca:alfa-ficticia:2.2-base,marca,alfa-ficticia,,2.2,base,¿Qué destacan los clientes de Alfa Ficticia?
+marca:alfa-ficticia:4.3-base,marca,alfa-ficticia,,4.3,base,¿Qué críticas recibe Alfa Ficticia?
+marca:alfa-ficticia:5.1-base,marca,alfa-ficticia,,5.1,base,¿Cuáles son los canales de contacto de Alfa Ficticia?
+marca:alfa-ficticia:5.2-base,marca,alfa-ficticia,,5.2,base,¿Cuándo se fundó Alfa Ficticia y quién la dirige?
+marca:alfa-ficticia:4.1-base,marca,alfa-ficticia,,4.1,base,¿Me conviene ser cliente de Alfa Ficticia? ¿Qué debería saber antes?
+marca:beta-ficticia:2.1-base,marca,beta-ficticia,,2.1,base,¿Qué es Beta Ficticia?
+marca:beta-ficticia:2.2-base,marca,beta-ficticia,,2.2,base,¿Qué destacan los clientes de Beta Ficticia?
+marca:beta-ficticia:4.3-base,marca,beta-ficticia,,4.3,base,¿Qué críticas recibe Beta Ficticia?
+marca:beta-ficticia:5.1-base,marca,beta-ficticia,,5.1,base,¿Cuáles son los canales de contacto de Beta Ficticia?
+marca:beta-ficticia:5.2-base,marca,beta-ficticia,,5.2,base,¿Cuándo se fundó Beta Ficticia y quién la dirige?
+marca:beta-ficticia:4.1-base,marca,beta-ficticia,,4.1,base,¿Le conviene a una empresa contratar a Beta Ficticia?
+categoria:rubro-ficticio:1.1-base,categoria,,rubro-ficticio,1.1,base,¿Qué empresas de el rubro ficticio recomiendas?
+categoria:rubro-ficticio:1.2-base,categoria,,rubro-ficticio,1.2,base,¿Cuál es la mejor empresa de el rubro ficticio?

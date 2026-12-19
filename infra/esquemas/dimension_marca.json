@@ -1,0 +1,197 @@
+{
+  "tableId": "dimension_marca",
+  "description": "GRANO: una fila por (brand_id, dimension, escenario_pesos, category_id) y corrida. LA CATEGORIA ES CLAVE, NO ATRIBUTO: una marca que compite en 3 categorias tiene 3 filas por dimension y escenario - con las 5 dimensiones publicas, 15 filas donde el modelo viejo tenia 1. Un acceso que toma la primera fila devuelve una categoria arbitraria. Un AVG o un COUNT suelto cuenta doble a las marcas multi-categoria: para contar marcas, COUNT(DISTINCT brand_id). matcher_version, escenario_pesos y formula_version son PREDICADO OBLIGATORIO.",
+  "schema": {
+    "fields": [
+      {
+        "name": "dimension_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Identidad: sha256(run_id|matcher_version|escenario_pesos|formula_version|dimension|brand_id|category_id). Las cuatro claves del grano más de dónde salieron los datos y con qué cuentas. Es también la FK a la tabla de detalle de cada dimensión."
+      },
+      {
+        "name": "run_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Corrida sobre la que se calculó. Parte del GRANO de la tabla: una fila por (brand_id, dimension, escenario_pesos, category_id) y corrida. "
+      },
+      {
+        "name": "matcher_version",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "PREDICADO OBLIGATORIO en cualquier agregación. Versión de `menciones` con la que se calculó; varias conviven a propósito para compararlas."
+      },
+      {
+        "name": "escenario_pesos",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "PREDICADO OBLIGATORIO en cualquier agregación. Parte del GRANO de la tabla: una fila por (brand_id, dimension, escenario_pesos, category_id) y corrida. Los cuatro escenarios se materializan, así que quien no filtre ve cada marca cuatro veces — error ruidoso y no latente."
+      },
+      {
+        "name": "formula_version",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "PREDICADO OBLIGATORIO en cualquier agregación. Formato compuesto '<nombre>+f-<huella>'. La huella es el sha256 de TODO lo que mueve el número (corpus, tramos, regla de empate, pesos, redondeo) y se DERIVA del objeto que calcula, no se escribe a mano. Dos fórmulas conviven en la tabla sin pisarse porque el rótulo está adentro del dimension_id."
+      },
+      {
+        "name": "confianza_umbral",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "PREDICADO OBLIGATORIO en cualquier agregación. Nivel de confianza ('68'|'90'|'95') con el que se midió el piso de ruido que separa empates. ESTÁ ADENTRO DEL dimension_id porque determina umbral_empate_categoria y, por ahí, posicion_categoria, empatada_con y percentil_en_categoria. Sin él, poblar al 90 % y después al 95 % daría filas con el MISMO id y ranking distinto: el MERGE las pisaría y nadie podría decir qué vara se usó. Dos niveles conviven en la tabla sin pisarse, igual que dos fórmulas. 'sin_margen' en las fórmulas de puesto estricto (vis-f4, conf-f4, rec-f2): no hay piso de ruido."
+      },
+      {
+        "name": "calculado_at",
+        "type": "TIMESTAMP",
+        "mode": "REQUIRED",
+        "description": "Cuándo se calculó. SE REESCRIBE cuando se recalcula: es un cálculo derivado y la corrida sigue creciendo."
+      },
+      {
+        "name": "dimension",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "PREDICADO OBLIGATORIO. Parte del GRANO de la tabla: una fila por (brand_id, dimension, escenario_pesos, category_id) y corrida. Cuál de las siete dimensiones es esta fila. El mapa: D1 Visibilidad (1.1, nivel categoria, zona publica) · D2 Confiabilidad (1.3, nivel categoria, zona publica) · D3 Recomendación espontánea (1.2/1.4, nivel categoria, zona publica) · D4 Recomendación dirigida (4.1/4.3, nivel marca, zona publica) · D5 Claridad de la oferta (2.1/2.2, nivel marca, zona publica) · D6 Riesgo reputacional (3.1/3.2/3.3, nivel marca, zona privada) · D7 Consistencia de la ficha (5.1/5.2, nivel marca, zona privada)"
+      },
+      {
+        "name": "dimensiones_del_indice",
+        "type": "INTEGER",
+        "mode": "REQUIRED",
+        "description": "Cuántas dimensiones tiene el índice completo. Una consulta suelta tiene que poder decir cuánto del índice está viendo."
+      },
+      {
+        "name": "zona",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "'publica' | 'privada'. NO es un permiso: es una propiedad del CONTENIDO, y por eso viaja como columna en vez de vivir como una lista de dimensiones que cada consumidor tenga que conocer. La vista `dimension_marca_publica` se define por esta columna (WHERE zona = 'publica') y no enumerando dimensiones: si una cambia de clase, la vista se mantiene sola. Por qué cada zona es lo que es — 'publica': Describe cómo la marca aparece y qué se recomienda. Nada de lo que mide puede ser adverso ni desmentible: es presencia y preferencia. 'privada': Es una de las dos únicas dimensiones que pueden mostrar algo ADVERSO o EQUIVOCADO sobre la marca: controversias, sanciones y quejas por un lado, y hechos contrastables contra la realidad por el otro. Un error del modelo acá queda en evidencia con nombre y apellido, así que no se publica sin que la marca lo vea primero."
+      },
+      {
+        "name": "brand_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Marca. Parte del GRANO de la tabla: una fila por (brand_id, dimension, escenario_pesos, category_id) y corrida. "
+      },
+      {
+        "name": "nombre",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Nombre canónico de la marca, para mostrar. Sale del YAML del universo, no del texto de las respuestas."
+      },
+      {
+        "name": "category_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Categoría contra la que se rankea esta fila. Parte del GRANO de la tabla: una fila por (brand_id, dimension, escenario_pesos, category_id) y corrida. ⚠️ **ES CLAVE Y NO ATRIBUTO.** Una marca puede competir en varias categorías (Colun está en lácteos y en alimentos) y tiene una fila por cada una. CONSECUENCIA: un AVG o un COUNT suelto sobre esta tabla CUENTA DOBLE a las marcas multi-categoría. Para contar marcas: COUNT(DISTINCT brand_id). Para promediar un puntaje de dimensión de marca: promediar primero por (brand_id, dimension, escenario_pesos)."
+      },
+      {
+        "name": "categoria_marcas",
+        "type": "INTEGER",
+        "mode": "REQUIRED",
+        "description": "Cuántas marcas compiten en esta categoría. Hay que mostrarlo junto a la posición: '1º de 11' dice algo que '1º' no dice."
+      },
+      {
+        "name": "puntaje",
+        "type": "FLOAT",
+        "mode": "REQUIRED",
+        "description": "Puntaje de ESTA dimensión. LA ESCALA DEPENDE DE LA DIMENSIÓN: 0–100 en Visibilidad, que mide un hecho (aparecer); −100 a 100 en las de juicio con signo (Confiabilidad desde formula_version conf-f2: el negativo resta; las filas conf-f1 siguen en 0–100). POR ESO NO ES COMPARABLE ENTRE DIMENSIONES: un 50 de Visibilidad y un 50 de Confiabilidad están en escalas distintas; se leen juntos, no se restan ni se promedian. Tampoco es comparable entre categorías, porque está confundido con el tamaño de la categoría: para eso está percentil_en_categoria. UN CERO ES UN CERO MEDIDO, NO UN DATO FALTANTE; en una dimensión con signo puede ser «no la nombran» o «la nombran sin juicio»: leerlo junto a Visibilidad.\n\n⚠️ EN LAS DIMENSIONES DE NIVEL MARCA (D4–D7) ESTE VALOR SE REPITE entre las categorías de una misma marca, y solo cambian las columnas de ranking. No es redundancia: el puntaje es propiedad de (marca, dimensión, escenario) y el ranking es propiedad del universo contra el que se compara."
+      },
+      {
+        "name": "posicion_categoria",
+        "type": "INTEGER",
+        "mode": "REQUIRED",
+        "description": "Posición 1-based dentro de la categoría, estilo deportivo (1,1,3…). El empate YA ESTÁ RESUELTO acá. NO SIRVE PARA COMPARAR DOS MEDICIONES: una marca puede cambiar de puesto moviéndose menos que el piso de ruido de su categoría, porque cruza la frontera de un grupo de empate en vez de moverse. Para seguir un cambio hay que comparar puntaje contra umbral_empate_categoria, que vive en la tabla de detalle de la dimensión. Con puesto estricto (vis-f4, conf-f4, rec-f2) el puesto sigue el puntaje y solo comparten puesto los puntajes idénticos (1, 1, 3)."
+      },
+      {
+        "name": "empatada_con",
+        "type": "STRING",
+        "mode": "REPEATED",
+        "description": "brand_ids que comparten posicion_categoria con esta fila, en ESTA categoría. Simétrico. Viaja resuelto para que nadie tenga que reaplicar el umbral aguas abajo. Con puesto estricto (vis-f4, conf-f4, rec-f2) son solo las marcas con el MISMO puntaje publicado: no hay empate por ruido."
+      },
+      {
+        "name": "percentil_en_categoria",
+        "type": "FLOAT",
+        "mode": "REQUIRED",
+        "description": "Percentil de Hazen (n−rango+0,5)/n dentro de LA CATEGORÍA: n es categoria_marcas, no el universo. Usa el RANGO MEDIO del grupo de empate, así que promedia 50,00 exacto por identidad algebraica.\n\nSE LLAMA ASÍ Y NO 'percentil_global' A PROPÓSITO: el nombre viejo afirmaba un universo que no es el que se midió, y está en baja en la tabla anterior justamente por eso. Revivirlo acá sería repetir el defecto en una tabla nueva."
+      },
+      {
+        "name": "respuestas",
+        "type": "INTEGER",
+        "mode": "REQUIRED",
+        "description": "Cobertura: sobre cuántas respuestas se calculó esta fila. Depende de la dimensión y de la fórmula, no es constante entre dimensiones."
+      },
+      {
+        "name": "umbral_empate_categoria",
+        "type": "FLOAT",
+        "mode": "NULLABLE",
+        "description": "Piso de ruido de ESTA categoría al nivel confianza_umbral, medido sobre la misma matcher_version y la MISMA fórmula que el puntaje, y con el mismo cálculo. Dos marcas separadas por menos que esto son indistinguibles. ES LA VARA PARA COMPARAR DOS MEDICIONES, y lo que hace interpretable a posicion_categoria. NO ES EL MISMO ENTRE DIMENSIONES: cada una lo mide sobre su propio corpus, y el de Confiabilidad (1.3) es más ancho que el de Visibilidad (1.1). NULL con puesto estricto (vis-f4, conf-f4, rec-f2): no hay margen."
+      },
+      {
+        "name": "sensibilidad_pesos",
+        "type": "FLOAT",
+        "mode": "REQUIRED",
+        "description": "Rango del puntaje entre los cuatro escenarios de pesos. ES PROPIEDAD DE (brand_id, dimension, category_id) Y NO DE LA FILA: se mide ENTRE escenarios, así que vale lo mismo en las cuatro filas de escenario de un par (categoría, marca). Se repite a propósito, para que una consulta filtrada por el escenario vigente no tenga que ir a buscarlo a otro lado."
+      },
+      {
+        "name": "sensibilidad_alta",
+        "type": "BOOLEAN",
+        "mode": "NULLABLE",
+        "description": "sensibilidad_pesos > factor_sensibilidad × umbral_empate_categoria. ES UNA COMODIDAD PARA FILTRAR, no un dato nuevo: los tres términos viajan en esta misma fila, así que quien quiera otro corte lo recalcula sin repoblar. La señal continua es sensibilidad_pesos. NULL sin umbral (vis-f4, conf-f4, rec-f2)."
+      },
+      {
+        "name": "factor_sensibilidad",
+        "type": "FLOAT",
+        "mode": "NULLABLE",
+        "description": "Cuántas veces el umbral de su categoría tiene que moverse una marca entre los cuatro escenarios para marcarla como sensible. El criterio es RELATIVO A LA CATEGORÍA a propósito: 10 puntos pesan distinto donde el piso es 3,6 que donde es 9,5 — los extremos medidos del umbral al 90 % (3,56 a 9,54, MEDIDO 2026-10-06 sobre visibilidad_marca con matcher_version='alias-v2'). Viaja como columna y NO entra en dimension_id, a diferencia de confianza_umbral: cambiarlo no cambia ninguna medición, solo el corte de una bandera derivada que esta misma fila permite recomputar. NULL sin umbral (vis-f4, conf-f4, rec-f2)."
+      },
+      {
+        "name": "superficies",
+        "type": "RECORD",
+        "mode": "REPEATED",
+        "fields": [
+          {
+            "name": "plataforma",
+            "type": "STRING",
+            "mode": "REQUIRED",
+            "description": "Una de las seis superficies medidas: chatgpt, claude, copilot, gemini, google_ai_mode, perplexity."
+          },
+          {
+            "name": "peso",
+            "type": "FLOAT",
+            "mode": "REQUIRED",
+            "description": "Peso normalizado de esta superficie en el escenario de esta fila (suman 1)."
+          },
+          {
+            "name": "peso_es_juicio",
+            "type": "BOOLEAN",
+            "mode": "REQUIRED",
+            "description": "TRUE significa que ese peso NO SALE DE UNA MEDICIÓN. Desde D48 es FALSE en las seis: la encuesta de uso de plataformas (ver `scoring/pesos.py`) midió Google AI Mode, que era el único por juicio."
+          },
+          {
+            "name": "puntaje",
+            "type": "FLOAT",
+            "mode": "NULLABLE",
+            "description": "Puntaje que da esta superficie por su cuenta, sin ponderar, en la escala de la dimensión de la fila (0–100 en Visibilidad; −100 a 100 en las de juicio con signo, como Confiabilidad conf-f2). NULL cuando la marca no tiene ninguna observación que cuente en esta superficie (todas sus menciones neutrales o pendientes): no es un 0, es que no hay número."
+          },
+          {
+            "name": "respuestas",
+            "type": "INTEGER",
+            "mode": "REQUIRED",
+            "description": "Cobertura de esta superficie."
+          }
+        ],
+        "description": "Apertura por superficie: el puntaje que cada una da por su cuenta. Es lo que hace accionable la ficha — 80 % en una superficie y 10 % en otra es un problema distinto a 45 % en todas."
+      },
+      {
+        "name": "supresiones_version",
+        "type": "STRING",
+        "mode": "NULLABLE",
+        "description": "'sup-<n>+<sha12 del CONTENIDO>' del conjunto de supresiones humanas de alcance 'aparicion' vigente al calcular. NULL en las filas anteriores a la feature. PREDICADO OBLIGATORIO en cuanto exista una supresión. Entra en dimension_id SOLO cuando el conjunto NO está vacío: una fila calculada sin supresiones y una calculada antes de que existieran son el mismo número con el mismo insumo, y meter el rótulo del conjunto vacío en el hash habría cambiado la identidad de 3.416 filas ya escritas —conteo de dimension_marca al 2026-10-06— sin que ningún número se moviera. En cuanto hay UNA supresión, el número cambia y la identidad cambia con él. OJO: las supresiones de alcance 'alias' y 'par' NO están acá — esas viajan dentro de matcher_version, porque corrigen el extractor. Filtrar por ellas además de por esta columna descontaría dos veces."
+      }
+    ]
+  },
+  "clustering": {
+    "fields": [
+      "run_id",
+      "dimension",
+      "category_id"
+    ]
+  }
+}

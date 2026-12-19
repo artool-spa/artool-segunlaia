@@ -1,0 +1,155 @@
+{
+ "archivos": {
+  "LEAME.md": {
+   "bytes": 782,
+   "sha256": "b81329e599067a38e578dece7b2d07e26dfd67d921ddcebd25d85d518e796719"
+  },
+  "LICENCIA.md": {
+   "bytes": 628,
+   "sha256": "992c3eb2ac53e97db8bfed74a60347365656b18bbdfe648441fa22b33fd3c084"
+  },
+  "comunes/fuentes.json": {
+   "bytes": 2532,
+   "sha256": "bd6f4cd7a1cf8f3f50aea628d896e60b863b6ba8b7566b24b070c100fea1f356"
+  },
+  "comunes/grupos.json": {
+   "bytes": 410,
+   "sha256": "59f55b4930e64aed67eb30363ed469cd47a9e3166da612b351be4271d89c3dad"
+  },
+  "comunes/oficiales.json": {
+   "bytes": 367,
+   "sha256": "a65c2770791c4ed8f2ed68572d5502b7bac69c2b2cc7aba3a78faac36e0befbe"
+  },
+  "comunes/preguntas.json": {
+   "bytes": 3339,
+   "sha256": "1e2cdec7eb21dfdb4d9b904f42e222ca5d1e8a43b8a7875a430727db51f3b6e6"
+  },
+  "comunes/preguntas_conviene.json": {
+   "bytes": 221,
+   "sha256": "90a1317ff69f5dc33dc5d7e0cac5de5f950d7599dbbe606eaf5e431074b72a2d"
+  },
+  "comunes/redirecciones.json": {
+   "bytes": 40,
+   "sha256": "3b761ddf1c2c8732e983f6c6e824488a1ee4ae2f4b6622b29e736e179d89f425"
+  },
+  "confiabilidad.json": {
+   "bytes": 3397,
+   "sha256": "f1696c1fbbb1f9c7f921456911b80196acd365fbbc5baede23f3d145b0d9d047"
+  },
+  "csv/apertura.csv": {
+   "bytes": 1179,
+   "sha256": "35600dac77144c00da19f730f2f8b8009b681f89338504e596537e0b7ae66b53"
+  },
+  "csv/citas.csv": {
+   "bytes": 9155,
+   "sha256": "aff64dae12fa9ebff45f2a498ab594fc782a185b2d5234cea3f5f502340cd422"
+  },
+  "csv/conteos.csv": {
+   "bytes": 309,
+   "sha256": "7ebf540a66f98801261b2678895f15b217ce3fa1afbc92e8201c20c1a86e52b3"
+  },
+  "csv/ficha.csv": {
+   "bytes": 1516,
+   "sha256": "443c14a9806481d0ef43f7b06a7eae0dc6ec352c54144fd8c03fa7d0fb6f405f"
+  },
+  "csv/fuentes.csv": {
+   "bytes": 948,
+   "sha256": "004b996e1f618d0e34cb4338974dfe4c32e8f0e0c0a83bafa6858c9119cac1d9"
+  },
+  "csv/fuentes_detalle.csv": {
+   "bytes": 5350,
+   "sha256": "d536cd75c87b94d3582f0cc43fe0dff8014bb7769e6a9aa4fb9f95b0c07de623"
+  },
+  "csv/oficiales.csv": {
+   "bytes": 184,
+   "sha256": "7c4a2a19565d8750f3bb0d93f763565bd1df6603c8d9791b25d9413066444bf4"
+  },
+  "csv/preguntas.csv": {
+   "bytes": 1582,
+   "sha256": "bc4776218663cd8ea170a3667dc5775fef1aaf60640fd2be554d32025b734bf9"
+  },
+  "csv/preguntas_conviene.csv": {
+   "bytes": 190,
+   "sha256": "9d9cf2829b4eb2d9636748cacfa5ed340249cb330999d96e4dee80b8d51393bc"
+  },
+  "csv/puntajes.csv": {
+   "bytes": 874,
+   "sha256": "1f625d8c47e438519d5d92fd2eb49885d20d420a609209fa21218ebd233ef337"
+  },
+  "csv/sin_menciones.csv": {
+   "bytes": 85,
+   "sha256": "f2378ff2f9743fe92c0af950b9b754b0e692a89d689f896c5771bba8c97e3c79"
+  },
+  "csv/superficies.csv": {
+   "bytes": 3017,
+   "sha256": "de89977d47eb2c68e274149233db3ef9329ab585800072d3cb65e24499460ff6"
+  },
+  "csv/temas.csv": {
+   "bytes": 2226,
+   "sha256": "d8f753b05efdacaf5b8ee3f49b8b23d2da8eebdb786c7cf3ae6cd29d2950d3a0"
+  },
+  "cualitativa/alfa-ficticia.json": {
+   "bytes": 20467,
+   "sha256": "6911e2bf37a1d806e52c175909e1c7ff25df72378bde5da1e7ce98735f12c53f"
+  },
+  "cualitativa/beta-ficticia.json": {
+   "bytes": 7321,
+   "sha256": "16ea771a81a870d2f79509d15ac81fc98dfa3e6550b5ceacf24547afa76eade6"
+  },
+  "medicion.json": {
+   "bytes": 846,
+   "sha256": "1010e9146222392a42b92229f525f01e0ce1e9953e34ed899b1c1a8f69369a79"
+  },
+  "recomendacion.json": {
+   "bytes": 3463,
+   "sha256": "f44c2f6507e06b064e5ca2b22eabc790b2cdd31b26305ba2e14cfc8b83277a8f"
+  },
+  "visibilidad.json": {
+   "bytes": 5847,
+   "sha256": "6de93a44d7067f843eca5074277cbd511f8d703a423f6d5af4d97f50bdf73c84"
+  }
+ },
+ "con_respuestas": false,
+ "dimensiones": [
+  "visibilidad",
+  "confiabilidad",
+  "recomendacion"
+ ],
+ "esquema_version": "1.0",
+ "generado_at": "2026-01-20T09:00:00+00:00",
+ "guardia_cobertura": {
+  "maximo": 0.7807,
+  "p95": 0.1534,
+  "promedio": 0.0812,
+  "respuestas_medidas": 58,
+  "respuestas_sobre_75": 1,
+  "respuestas_sobre_umbral": 0,
+  "resultado": "ok",
+  "umbral_bloqueo": 1.0
+ },
+ "moderacion": {
+  "decisiones": true,
+  "oficiales": true
+ },
+ "pin": {
+  "confianza_umbral": "sin_margen",
+  "escenario_pesos": "E",
+  "extractor_version": "xc-muestra",
+  "matcher_version": "alias-muestra",
+  "run_id": "muestra-v1-20260101",
+  "supresiones_version": "sup-muestra"
+ },
+ "rubros": [
+  {
+   "category_id": "rubro-ficticio",
+   "marcas_en_cero": 0,
+   "nombre": "Rubro ficticio",
+   "puntaje_max": 62.5,
+   "puntaje_medio": 46.9
+  }
+ ],
+ "universo": {
+  "marcas": 4,
+  "rubros": 3
+ }
+}

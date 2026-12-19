@@ -1,0 +1,301 @@
+{
+ "apertura": {
+  "alfa-ficticia|rubro-ficticio": [
+   {
+    "apariciones": 3,
+    "plataforma": "chatgpt",
+    "reactivo_id": "1.1",
+    "respuestas": 3
+   },
+   {
+    "apariciones": 2,
+    "plataforma": "chatgpt",
+    "reactivo_id": "1.2",
+    "respuestas": 3
+   },
+   {
+    "apariciones": 3,
+    "plataforma": "claude",
+    "reactivo_id": "1.1",
+    "respuestas": 3
+   },
+   {
+    "apariciones": 2,
+    "plataforma": "claude",
+    "reactivo_id": "1.2",
+    "respuestas": 3
+   },
+   {
+    "apariciones": 3,
+    "plataforma": "gemini",
+    "reactivo_id": "1.1",
+    "respuestas": 3
+   },
+   {
+    "apariciones": 2,
+    "plataforma": "gemini",
+    "reactivo_id": "1.2",
+    "respuestas": 3
+   },
+   {
+    "apariciones": 3,
+    "plataforma": "google_ai_mode",
+    "reactivo_id": "1.1",
+    "respuestas": 3
+   },
+   {
+    "apariciones": 2,
+    "plataforma": "google_ai_mode",
+    "reactivo_id": "1.2",
+    "respuestas": 3
+   },
+   {
+    "apariciones": 3,
+    "plataforma": "perplexity",
+    "reactivo_id": "1.1",
+    "respuestas": 3
+   },
+   {
+    "apariciones": 2,
+    "plataforma": "perplexity",
+    "reactivo_id": "1.2",
+    "respuestas": 3
+   },
+   {
+    "apariciones": 3,
+    "plataforma": "copilot",
+    "reactivo_id": "1.1",
+    "respuestas": 3
+   },
+   {
+    "apariciones": 2,
+    "plataforma": "copilot",
+    "reactivo_id": "1.2",
+    "respuestas": 3
+   }
+  ],
+  "beta-ficticia|rubro-ficticio": [
+   {
+    "apariciones": 1,
+    "plataforma": "chatgpt",
+    "reactivo_id": "1.1",
+    "respuestas": 3
+   },
+   {
+    "apariciones": 0,
+    "plataforma": "chatgpt",
+    "reactivo_id": "1.2",
+    "respuestas": 3
+   },
+   {
+    "apariciones": 1,
+    "plataforma": "claude",
+    "reactivo_id": "1.1",
+    "respuestas": 3
+   },
+   {
+    "apariciones": 0,
+    "plataforma": "claude",
+    "reactivo_id": "1.2",
+    "respuestas": 3
+   },
+   {
+    "apariciones": 1,
+    "plataforma": "gemini",
+    "reactivo_id": "1.1",
+    "respuestas": 3
+   },
+   {
+    "apariciones": 0,
+    "plataforma": "gemini",
+    "reactivo_id": "1.2",
+    "respuestas": 3
+   },
+   {
+    "apariciones": 1,
+    "plataforma": "google_ai_mode",
+    "reactivo_id": "1.1",
+    "respuestas": 3
+   },
+   {
+    "apariciones": 0,
+    "plataforma": "google_ai_mode",
+    "reactivo_id": "1.2",
+    "respuestas": 3
+   },
+   {
+    "apariciones": 1,
+    "plataforma": "perplexity",
+    "reactivo_id": "1.1",
+    "respuestas": 3
+   },
+   {
+    "apariciones": 0,
+    "plataforma": "perplexity",
+    "reactivo_id": "1.2",
+    "respuestas": 3
+   },
+   {
+    "apariciones": 1,
+    "plataforma": "copilot",
+    "reactivo_id": "1.1",
+    "respuestas": 3
+   },
+   {
+    "apariciones": 0,
+    "plataforma": "copilot",
+    "reactivo_id": "1.2",
+    "respuestas": 3
+   }
+  ]
+ },
+ "puntajes": [
+  {
+   "brand_id": "alfa-ficticia",
+   "calculado_at": "2026-01-15T12:00:00+00:00",
+   "categoria_marcas": 2,
+   "category_id": "rubro-ficticio",
+   "dimension": "visibilidad",
+   "dimensiones_del_indice": 7,
+   "empatada_con": [],
+   "nombre": "Alfa Ficticia",
+   "percentil_en_categoria": 75.0,
+   "posicion_categoria": 1,
+   "presencia": 50.0,
+   "prominencia": 125.0,
+   "puntaje": 62.5,
+   "respuestas": 36
+  },
+  {
+   "brand_id": "beta-ficticia",
+   "calculado_at": "2026-01-15T12:00:00+00:00",
+   "categoria_marcas": 2,
+   "category_id": "rubro-ficticio",
+   "dimension": "visibilidad",
+   "dimensiones_del_indice": 7,
+   "empatada_con": [],
+   "nombre": "Beta Ficticia",
+   "percentil_en_categoria": 25.0,
+   "posicion_categoria": 2,
+   "presencia": 50.0,
+   "prominencia": 62.5,
+   "puntaje": 31.25,
+   "respuestas": 36
+  }
+ ],
+ "sin_menciones": [],
+ "superficies": {
+  "alfa-ficticia|rubro-ficticio": [
+   {
+    "peso": 0.3,
+    "peso_es_juicio": false,
+    "plataforma": "chatgpt",
+    "presencia": 67.5,
+    "prominencia": 62.5,
+    "puntaje": 62.5,
+    "respuestas": 6
+   },
+   {
+    "peso": 0.2,
+    "peso_es_juicio": false,
+    "plataforma": "google_ai_mode",
+    "presencia": 48.75,
+    "prominencia": 43.75,
+    "puntaje": 43.75,
+    "respuestas": 6
+   },
+   {
+    "peso": 0.15,
+    "peso_es_juicio": false,
+    "plataforma": "copilot",
+    "presencia": 36.25,
+    "prominencia": 31.25,
+    "puntaje": 31.25,
+    "respuestas": 6
+   },
+   {
+    "peso": 0.15,
+    "peso_es_juicio": false,
+    "plataforma": "gemini",
+    "presencia": 55.0,
+    "prominencia": 50.0,
+    "puntaje": 50.0,
+    "respuestas": 6
+   },
+   {
+    "peso": 0.1,
+    "peso_es_juicio": false,
+    "plataforma": "claude",
+    "presencia": 61.25,
+    "prominencia": 56.25,
+    "puntaje": 56.25,
+    "respuestas": 6
+   },
+   {
+    "peso": 0.1,
+    "peso_es_juicio": false,
+    "plataforma": "perplexity",
+    "presencia": 42.5,
+    "prominencia": 37.5,
+    "puntaje": 37.5,
+    "respuestas": 6
+   }
+  ],
+  "beta-ficticia|rubro-ficticio": [
+   {
+    "peso": 0.3,
+    "peso_es_juicio": false,
+    "plataforma": "chatgpt",
+    "presencia": 36.25,
+    "prominencia": 31.25,
+    "puntaje": 31.25,
+    "respuestas": 6
+   },
+   {
+    "peso": 0.2,
+    "peso_es_juicio": false,
+    "plataforma": "google_ai_mode",
+    "presencia": 26.875,
+    "prominencia": 21.875,
+    "puntaje": 21.875,
+    "respuestas": 6
+   },
+   {
+    "peso": 0.15,
+    "peso_es_juicio": false,
+    "plataforma": "copilot",
+    "presencia": null,
+    "prominencia": null,
+    "puntaje": null,
+    "respuestas": 6
+   },
+   {
+    "peso": 0.15,
+    "peso_es_juicio": false,
+    "plataforma": "gemini",
+    "presencia": 30.0,
+    "prominencia": 25.0,
+    "puntaje": 25.0,
+    "respuestas": 6
+   },
+   {
+    "peso": 0.1,
+    "peso_es_juicio": false,
+    "plataforma": "claude",
+    "presencia": 33.125,
+    "prominencia": 28.125,
+    "puntaje": 28.125,
+    "respuestas": 6
+   },
+   {
+    "peso": 0.1,
+    "peso_es_juicio": false,
+    "plataforma": "perplexity",
+    "presencia": 23.75,
+    "prominencia": 18.75,
+    "puntaje": 18.75,
+    "respuestas": 6
+   }
+  ]
+ }
+}

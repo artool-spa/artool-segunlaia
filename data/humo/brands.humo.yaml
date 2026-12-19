@@ -1,0 +1,14 @@
+# Subconjunto para la EJECUCIÓN DE HUMO de la captura (no es universo de medición):
+# copia de la entrada de afp-habitat en data/brands.alpha.yaml. Se usa con
+# BRANDS_PATH/CATEGORIES_PATH (alpha_job). tests/test_humo_subconjunto.py exige que
+# siga siendo idéntica a la del universo.
+brands:
+- brand_id: afp-habitat
+  name: AFP Habitat
+  category_id: afp
+  aliases:
+  - Habitat
+  segmento: B2C
+  tipo_entidad: empresa
+  grupo: ILC / Prudential
+  riesgo_matching: bajo

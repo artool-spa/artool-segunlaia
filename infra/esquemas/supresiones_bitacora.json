@@ -1,0 +1,65 @@
+{
+  "tableId": "supresiones_bitacora",
+  "schema": {
+    "fields": [
+      {
+        "name": "supresiones_version",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "'sup-<n>+<sha12 del contenido>'. El sha es del CONTENIDO y no del tamano: dos conjuntos distintos del mismo tamano colisionarian. Este es el valor que viaja en la identidad de la fila del indice, junto a matcher_version y formula_version."
+      },
+      {
+        "name": "run_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "PREDICADO OBLIGATORIO."
+      },
+      {
+        "name": "n_anclas",
+        "type": "INTEGER",
+        "mode": "REQUIRED",
+        "description": "Cuantas supresiones de alcance 'aparicion' habia vigentes."
+      },
+      {
+        "name": "entraron",
+        "type": "INTEGER",
+        "mode": "REQUIRED",
+        "description": "Anclas que no estaban en la corrida anterior."
+      },
+      {
+        "name": "salieron",
+        "type": "INTEGER",
+        "mode": "REQUIRED",
+        "description": "Anclas que estaban y ya no: una decision 'rechazado' posterior LEVANTA una supresion. Por eso la huella tiene que poder achicarse y no puede ser un contador que solo sube."
+      },
+      {
+        "name": "estables",
+        "type": "INTEGER",
+        "mode": "REQUIRED",
+        "description": "Anclas que estaban antes y siguen."
+      },
+      {
+        "name": "tasa_rotacion",
+        "type": "FLOAT",
+        "mode": "REQUIRED",
+        "description": "entraron / (entraron + estables). LA METRICA QUE DICE CUANDO ARREGLAR DE RAIZ: si sube corrida a corrida, se esta haciendo a mano lo que deberia hacer el matcher."
+      },
+      {
+        "name": "version_anterior",
+        "type": "STRING",
+        "description": "Contra que version se comparo. NULL en la primera."
+      },
+      {
+        "name": "leido_en",
+        "type": "TIMESTAMP",
+        "mode": "REQUIRED",
+        "description": "Cuando se leyo el conjunto. El conjunto se lee UNA vez y se congela: la huella y el filtro usan la misma lista."
+      }
+    ]
+  },
+  "clustering": {
+    "fields": [
+      "run_id"
+    ]
+  }
+}

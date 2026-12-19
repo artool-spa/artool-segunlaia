@@ -1,0 +1,127 @@
+{
+  "tableId": "recomendacion_veredictos",
+  "schema": {
+    "fields": [
+      {
+        "name": "veredicto_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "sha256(ancla_id|juez_version): identidad de la fila. Dos jueces o dos versiones del prompt conviven."
+      },
+      {
+        "name": "ancla_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "sha256(run_id|response_id|brand_id|pos_char), la misma ancla de polaridad_menciones y polaridad_revision. Sobrevive a un repoblado del matcher."
+      },
+      {
+        "name": "run_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Corrida. Predicado obligatorio."
+      },
+      {
+        "name": "response_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "FK a raw_responses.response_id."
+      },
+      {
+        "name": "brand_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Marca de la aparicion."
+      },
+      {
+        "name": "pos_char",
+        "type": "INTEGER",
+        "mode": "REQUIRED",
+        "description": "Offset 1-based de la aparicion sobre answer_text."
+      },
+      {
+        "name": "mencion",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Forma literal de la aparicion que vio el juez."
+      },
+      {
+        "name": "matcher_version",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Generacion de menciones con la que se armo el pedido. Informativa: la etiqueta cuelga del ancla."
+      },
+      {
+        "name": "reactivo_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "'1.2' o '1.4'. Decide el dominio de etiqueta."
+      },
+      {
+        "name": "platform",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Superficie que genero la respuesta."
+      },
+      {
+        "name": "categoria",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "category_id de la respuesta (la de la pregunta)."
+      },
+      {
+        "name": "etiqueta",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Lo que dijo ESTE juez. En 1.2: 'recomendada' | 'neutra' | 'desaconsejada'. En 1.4: 'considerar' | 'neutra' | 'evitar'. Nunca 'pendiente': eso lo pone el consenso."
+      },
+      {
+        "name": "juez_version",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "'rec-<modelo>@<razonamiento>-v1+p-<sha16 de los prompts>'. Predicado de toda agregacion."
+      },
+      {
+        "name": "modelo",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Model ID pedido."
+      },
+      {
+        "name": "modelo_efectivo",
+        "type": "STRING",
+        "description": "Model ID que el proveedor dice haber corrido."
+      },
+      {
+        "name": "prompt_sha",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "sha256 (16 hex) de los dos prompts de D3 y sus schemas."
+      },
+      {
+        "name": "batch_id",
+        "type": "STRING",
+        "description": "Id del lote del proveedor."
+      },
+      {
+        "name": "lote",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Nombre logico del despacho (p. ej. 'd3-20261018')."
+      },
+      {
+        "name": "creado_en",
+        "type": "TIMESTAMP",
+        "mode": "REQUIRED",
+        "description": "Momento de la escritura."
+      }
+    ]
+  },
+  "clustering": {
+    "fields": [
+      "run_id",
+      "reactivo_id",
+      "categoria",
+      "brand_id"
+    ]
+  }
+}

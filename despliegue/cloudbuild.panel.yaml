@@ -1,0 +1,20 @@
+# Build del PANEL DE PRODUCTO (rankings y fichas; publica en
+# `segunlaia.mi-dominio.example`).
+#
+# Construye `despliegue/Dockerfile.panel`: el repositorio tiene una imagen por
+# servicio (`despliegue/Dockerfile.panel`, `despliegue/Dockerfile.captura`) y ninguna en la raíz.
+#
+# El contexto es el root del repo y respeta `.gcloudignore`.
+steps:
+  - name: gcr.io/cloud-builders/docker
+    args:
+      - build
+      - --file=despliegue/Dockerfile.panel
+      - --tag=southamerica-west1-docker.pkg.dev/mi-proyecto/segunlaia/panel:$_TAG
+      - .
+images:
+  - southamerica-west1-docker.pkg.dev/mi-proyecto/segunlaia/panel:$_TAG
+substitutions:
+  _TAG: dev
+options:
+  logging: CLOUD_LOGGING_ONLY

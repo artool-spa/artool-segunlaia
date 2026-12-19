@@ -1,0 +1,308 @@
+{
+ "marca": "unab",
+ "nombre": "Universidad Andrés Bello",
+ "categoria": {
+  "id": "universidades",
+  "nombre": "Universidades"
+ },
+ "visibilidad": {
+  "puntaje": 15.9933,
+  "puesto": 7,
+  "de": 16,
+  "presencia": 10.3,
+  "prominencia": 155.2751,
+  "umbral": 7.446,
+  "ranking": [
+   {
+    "id": "universidad-de-chile",
+    "nombre": "Universidad de Chile",
+    "puntaje": 96.13,
+    "puesto": 1
+   },
+   {
+    "id": "udec",
+    "nombre": "Universidad de Concepción",
+    "puntaje": 66.6333,
+    "puesto": 2
+   },
+   {
+    "id": "usach",
+    "nombre": "Universidad de Santiago de Chile",
+    "puntaje": 60.38,
+    "puesto": 3
+   },
+   {
+    "id": "utfsm",
+    "nombre": "Universidad Técnica Federico Santa María",
+    "puntaje": 23.5733,
+    "puesto": 4
+   },
+   {
+    "id": "uai",
+    "nombre": "Universidad Adolfo Ibáñez",
+    "puntaje": 19.16,
+    "puesto": 5
+   },
+   {
+    "id": "pucv",
+    "nombre": "Pontificia Universidad Católica de Valparaíso",
+    "puntaje": 18.99,
+    "puesto": 6
+   },
+   {
+    "id": "unab",
+    "nombre": "Universidad Andrés Bello",
+    "puntaje": 15.9933,
+    "puesto": 7
+   },
+   {
+    "id": "uc",
+    "nombre": "Pontificia Universidad Católica de Chile",
+    "puntaje": 15.5467,
+    "puesto": 8
+   },
+   {
+    "id": "uandes",
+    "nombre": "Universidad de los Andes",
+    "puntaje": 11.88,
+    "puesto": 9
+   },
+   {
+    "id": "udp",
+    "nombre": "Universidad Diego Portales",
+    "puntaje": 11.18,
+    "puesto": 10
+   },
+   {
+    "id": "udd",
+    "nombre": "Universidad del Desarrollo",
+    "puntaje": 5.96,
+    "puesto": 11
+   },
+   {
+    "id": "uautonoma",
+    "nombre": "Universidad Autónoma de Chile",
+    "puntaje": 0.3867,
+    "puesto": 12
+   },
+   {
+    "id": "umayor",
+    "nombre": "Universidad Mayor",
+    "puntaje": 0.0,
+    "puesto": 13
+   },
+   {
+    "id": "uss",
+    "nombre": "Universidad San Sebastián",
+    "puntaje": 0.0,
+    "puesto": 13
+   },
+   {
+    "id": "ust",
+    "nombre": "Universidad Santo Tomás",
+    "puntaje": 0.0,
+    "puesto": 13
+   },
+   {
+    "id": "udla",
+    "nombre": "Universidad de Las Américas",
+    "puntaje": 0.0,
+    "puesto": 13
+   }
+  ],
+  "superficies": [
+   {
+    "id": "chatgpt",
+    "nombre": "ChatGPT",
+    "peso": 0.309,
+    "puntaje": 33.3333,
+    "presencia": 33.3333
+   },
+   {
+    "id": "google_ai_mode",
+    "nombre": "Google AI Mode",
+    "peso": 0.27,
+    "puntaje": 13.3333,
+    "presencia": 0.0
+   },
+   {
+    "id": "gemini",
+    "nombre": "Gemini",
+    "peso": 0.208,
+    "puntaje": 6.6667,
+    "presencia": 0.0
+   },
+   {
+    "id": "claude",
+    "nombre": "Claude",
+    "peso": 0.106,
+    "puntaje": 6.6667,
+    "presencia": 0.0
+   },
+   {
+    "id": "copilot",
+    "nombre": "Copilot",
+    "peso": 0.058,
+    "puntaje": 0.0,
+    "presencia": 0.0
+   },
+   {
+    "id": "perplexity",
+    "nombre": "Perplexity",
+    "peso": 0.049,
+    "puntaje": 0.0,
+    "presencia": 0.0
+   }
+  ]
+ },
+ "confiabilidad": {
+  "puntaje": 16.3711,
+  "puesto": 4,
+  "de": 16,
+  "presencia": 21.7778,
+  "prominencia": 75.1735,
+  "umbral": 5.149,
+  "ranking": [
+   {
+    "id": "uc",
+    "nombre": "Pontificia Universidad Católica de Chile",
+    "puntaje": 85.3467,
+    "puesto": 1
+   },
+   {
+    "id": "universidad-de-chile",
+    "nombre": "Universidad de Chile",
+    "puntaje": 84.9733,
+    "puesto": 2
+   },
+   {
+    "id": "udec",
+    "nombre": "Universidad de Concepción",
+    "puntaje": 22.7711,
+    "puesto": 3
+   },
+   {
+    "id": "unab",
+    "nombre": "Universidad Andrés Bello",
+    "puntaje": 16.3711,
+    "puesto": 4
+   },
+   {
+    "id": "usach",
+    "nombre": "Universidad de Santiago de Chile",
+    "puntaje": 7.8667,
+    "puesto": 5
+   },
+   {
+    "id": "utfsm",
+    "nombre": "Universidad Técnica Federico Santa María",
+    "puntaje": 3.3378,
+    "puesto": 6
+   },
+   {
+    "id": "pucv",
+    "nombre": "Pontificia Universidad Católica de Valparaíso",
+    "puntaje": 1.3867,
+    "puesto": 7
+   },
+   {
+    "id": "uai",
+    "nombre": "Universidad Adolfo Ibáñez",
+    "puntaje": 0.0,
+    "puesto": 8
+   },
+   {
+    "id": "uautonoma",
+    "nombre": "Universidad Autónoma de Chile",
+    "puntaje": 0.0,
+    "puesto": 8
+   },
+   {
+    "id": "udp",
+    "nombre": "Universidad Diego Portales",
+    "puntaje": 0.0,
+    "puesto": 8
+   },
+   {
+    "id": "umayor",
+    "nombre": "Universidad Mayor",
+    "puntaje": 0.0,
+    "puesto": 8
+   },
+   {
+    "id": "uss",
+    "nombre": "Universidad San Sebastián",
+    "puntaje": 0.0,
+    "puesto": 8
+   },
+   {
+    "id": "ust",
+    "nombre": "Universidad Santo Tomás",
+    "puntaje": 0.0,
+    "puesto": 8
+   },
+   {
+    "id": "udla",
+    "nombre": "Universidad de Las Américas",
+    "puntaje": 0.0,
+    "puesto": 8
+   },
+   {
+    "id": "uandes",
+    "nombre": "Universidad de los Andes",
+    "puntaje": 0.0,
+    "puesto": 8
+   },
+   {
+    "id": "udd",
+    "nombre": "Universidad del Desarrollo",
+    "puntaje": 0.0,
+    "puesto": 8
+   }
+  ],
+  "superficies": [
+   {
+    "id": "chatgpt",
+    "nombre": "ChatGPT",
+    "peso": 0.309,
+    "puntaje": 46.6667,
+    "presencia": 66.6667
+   },
+   {
+    "id": "google_ai_mode",
+    "nombre": "Google AI Mode",
+    "peso": 0.27,
+    "puntaje": 0.0,
+    "presencia": 0.0
+   },
+   {
+    "id": "gemini",
+    "nombre": "Gemini",
+    "peso": 0.208,
+    "puntaje": 0.0,
+    "presencia": 0.0
+   },
+   {
+    "id": "claude",
+    "nombre": "Claude",
+    "peso": 0.106,
+    "puntaje": 11.1111,
+    "presencia": 11.1111
+   },
+   {
+    "id": "copilot",
+    "nombre": "Copilot",
+    "peso": 0.058,
+    "puntaje": 13.3333,
+    "presencia": 0.0
+   },
+   {
+    "id": "perplexity",
+    "nombre": "Perplexity",
+    "peso": 0.049,
+    "puntaje": 0.0,
+    "presencia": 0.0
+   }
+  ]
+ }
+}

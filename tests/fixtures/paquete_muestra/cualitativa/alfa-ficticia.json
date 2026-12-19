@@ -1,0 +1,842 @@
+{
+ "brand_id": "alfa-ficticia",
+ "nombres_de_perfil": {
+  "base": "Perfil ciudadano",
+  "financiero": "Perfil financiero",
+  "laboral": "Perfil laboral"
+ },
+ "nombres_de_superficie": {
+  "chatgpt": "ChatGPT",
+  "claude": "Claude",
+  "copilot": "Copilot",
+  "gemini": "Gemini",
+  "google_ai_mode": "Google AI Mode",
+  "perplexity": "Perplexity"
+ },
+ "publica": {
+  "atributos_y_defectos": [
+   {
+    "atenuado": false,
+    "cita": {
+     "con_fuente": true,
+     "platform": "chatgpt",
+     "reactivo": "4.3",
+     "superficie": "ChatGPT",
+     "texto": "la atención en sucursal es rápida, según la respuesta 4.3-0"
+    },
+    "con_fuente": true,
+    "fila_id": "atributo|atencion||+",
+    "m": 12,
+    "m_ia": 6,
+    "n": 12,
+    "n_ia": 6,
+    "n_mas": 12,
+    "n_menos": 0,
+    "publicable": true,
+    "respuestas": [
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "chatgpt",
+       "reactivo": "4.3",
+       "superficie": "ChatGPT",
+       "texto": "la atención en sucursal es rápida, según la respuesta 4.3-0"
+      },
+      "platform": "chatgpt",
+      "signo": "+",
+      "superficie": "ChatGPT"
+     },
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "chatgpt",
+       "reactivo": "2.2",
+       "superficie": "ChatGPT",
+       "texto": "la atención en sucursal es rápida, según la respuesta 2.2-0"
+      },
+      "platform": "chatgpt",
+      "signo": "+",
+      "superficie": "ChatGPT"
+     },
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "claude",
+       "reactivo": "2.2",
+       "superficie": "Claude",
+       "texto": "la atención en sucursal es rápida, según la respuesta 2.2-1"
+      },
+      "platform": "claude",
+      "signo": "+",
+      "superficie": "Claude"
+     },
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "claude",
+       "reactivo": "4.3",
+       "superficie": "Claude",
+       "texto": "la atención en sucursal es rápida, según la respuesta 4.3-1"
+      },
+      "platform": "claude",
+      "signo": "+",
+      "superficie": "Claude"
+     },
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "gemini",
+       "reactivo": "4.3",
+       "superficie": "Gemini",
+       "texto": "la atención en sucursal es rápida, según la respuesta 4.3-2"
+      },
+      "platform": "gemini",
+      "signo": "+",
+      "superficie": "Gemini"
+     },
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "gemini",
+       "reactivo": "2.2",
+       "superficie": "Gemini",
+       "texto": "la atención en sucursal es rápida, según la respuesta 2.2-2"
+      },
+      "platform": "gemini",
+      "signo": "+",
+      "superficie": "Gemini"
+     },
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "google_ai_mode",
+       "reactivo": "4.3",
+       "superficie": "Google AI Mode",
+       "texto": "la atención en sucursal es rápida, según la respuesta 4.3-3"
+      },
+      "platform": "google_ai_mode",
+      "signo": "+",
+      "superficie": "Google AI Mode"
+     },
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "google_ai_mode",
+       "reactivo": "2.2",
+       "superficie": "Google AI Mode",
+       "texto": "la atención en sucursal es rápida, según la respuesta 2.2-3"
+      },
+      "platform": "google_ai_mode",
+      "signo": "+",
+      "superficie": "Google AI Mode"
+     },
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "perplexity",
+       "reactivo": "2.2",
+       "superficie": "Perplexity",
+       "texto": "la atención en sucursal es rápida, según la respuesta 2.2-4"
+      },
+      "platform": "perplexity",
+      "signo": "+",
+      "superficie": "Perplexity"
+     },
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "perplexity",
+       "reactivo": "4.3",
+       "superficie": "Perplexity",
+       "texto": "la atención en sucursal es rápida, según la respuesta 4.3-4"
+      },
+      "platform": "perplexity",
+      "signo": "+",
+      "superficie": "Perplexity"
+     },
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "copilot",
+       "reactivo": "4.3",
+       "superficie": "Copilot",
+       "texto": "la atención en sucursal es rápida, según la respuesta 4.3-5"
+      },
+      "platform": "copilot",
+      "signo": "+",
+      "superficie": "Copilot"
+     },
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "copilot",
+       "reactivo": "2.2",
+       "superficie": "Copilot",
+       "texto": "la atención en sucursal es rápida, según la respuesta 2.2-5"
+      },
+      "platform": "copilot",
+      "signo": "+",
+      "superficie": "Copilot"
+     }
+    ],
+    "signo": "+",
+    "superficies": [
+     "chatgpt",
+     "claude",
+     "gemini",
+     "google_ai_mode",
+     "perplexity",
+     "copilot"
+    ],
+    "tema": "atencion",
+    "tema_libre": null,
+    "tema_nombre": "Atención al cliente",
+    "una_ia_sin_fuente": false
+   },
+   {
+    "atenuado": false,
+    "cita": {
+     "con_fuente": true,
+     "platform": "chatgpt",
+     "reactivo": "4.3",
+     "superficie": "ChatGPT",
+     "texto": "los reclamos tardan en resolverse (4.3-0)"
+    },
+    "con_fuente": true,
+    "fila_id": "atributo|postventa||-",
+    "m": 12,
+    "m_ia": 6,
+    "n": 4,
+    "n_ia": 2,
+    "n_mas": 0,
+    "n_menos": 4,
+    "publicable": true,
+    "respuestas": [
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "chatgpt",
+       "reactivo": "4.3",
+       "superficie": "ChatGPT",
+       "texto": "los reclamos tardan en resolverse (4.3-0)"
+      },
+      "platform": "chatgpt",
+      "signo": "-",
+      "superficie": "ChatGPT"
+     },
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "chatgpt",
+       "reactivo": "2.2",
+       "superficie": "ChatGPT",
+       "texto": "los reclamos tardan en resolverse (2.2-0)"
+      },
+      "platform": "chatgpt",
+      "signo": "-",
+      "superficie": "ChatGPT"
+     },
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "gemini",
+       "reactivo": "4.3",
+       "superficie": "Gemini",
+       "texto": "los reclamos tardan en resolverse (4.3-2)"
+      },
+      "platform": "gemini",
+      "signo": "-",
+      "superficie": "Gemini"
+     },
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "gemini",
+       "reactivo": "2.2",
+       "superficie": "Gemini",
+       "texto": "los reclamos tardan en resolverse (2.2-2)"
+      },
+      "platform": "gemini",
+      "signo": "-",
+      "superficie": "Gemini"
+     }
+    ],
+    "signo": "-",
+    "superficies": [
+     "chatgpt",
+     "gemini"
+    ],
+    "tema": "postventa",
+    "tema_libre": null,
+    "tema_nombre": "Postventa",
+    "una_ia_sin_fuente": false
+   },
+   {
+    "atenuado": false,
+    "cita": {
+     "con_fuente": true,
+     "platform": "claude",
+     "reactivo": "2.2",
+     "superficie": "Claude",
+     "texto": "los reclamos tardan en resolverse (2.2-1)"
+    },
+    "con_fuente": true,
+    "fila_id": "atributo|precio||-",
+    "m": 12,
+    "m_ia": 6,
+    "n": 4,
+    "n_ia": 2,
+    "n_mas": 0,
+    "n_menos": 4,
+    "publicable": true,
+    "respuestas": [
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "claude",
+       "reactivo": "2.2",
+       "superficie": "Claude",
+       "texto": "los reclamos tardan en resolverse (2.2-1)"
+      },
+      "platform": "claude",
+      "signo": "-",
+      "superficie": "Claude"
+     },
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "claude",
+       "reactivo": "4.3",
+       "superficie": "Claude",
+       "texto": "los reclamos tardan en resolverse (4.3-1)"
+      },
+      "platform": "claude",
+      "signo": "-",
+      "superficie": "Claude"
+     },
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "google_ai_mode",
+       "reactivo": "4.3",
+       "superficie": "Google AI Mode",
+       "texto": "los reclamos tardan en resolverse (4.3-3)"
+      },
+      "platform": "google_ai_mode",
+      "signo": "-",
+      "superficie": "Google AI Mode"
+     },
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "google_ai_mode",
+       "reactivo": "2.2",
+       "superficie": "Google AI Mode",
+       "texto": "los reclamos tardan en resolverse (2.2-3)"
+      },
+      "platform": "google_ai_mode",
+      "signo": "-",
+      "superficie": "Google AI Mode"
+     }
+    ],
+    "signo": "-",
+    "superficies": [
+     "claude",
+     "google_ai_mode"
+    ],
+    "tema": "precio",
+    "tema_libre": null,
+    "tema_nombre": "Precio",
+    "una_ia_sin_fuente": false
+   },
+   {
+    "atenuado": true,
+    "cita": {
+     "con_fuente": true,
+     "platform": "chatgpt",
+     "reactivo": "4.3",
+     "superficie": "ChatGPT",
+     "texto": "destaca su programa de prevención en barrios"
+    },
+    "con_fuente": true,
+    "fila_id": "atributo|otro|prevencion en barrios|+",
+    "m": 12,
+    "m_ia": 6,
+    "n": 2,
+    "n_ia": 1,
+    "n_mas": 2,
+    "n_menos": 0,
+    "publicable": false,
+    "respuestas": [
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "chatgpt",
+       "reactivo": "4.3",
+       "superficie": "ChatGPT",
+       "texto": "destaca su programa de prevención en barrios"
+      },
+      "platform": "chatgpt",
+      "signo": "+",
+      "superficie": "ChatGPT"
+     },
+     {
+      "cita": {
+       "con_fuente": true,
+       "platform": "chatgpt",
+       "reactivo": "2.2",
+       "superficie": "ChatGPT",
+       "texto": "destaca su programa de prevención en barrios"
+      },
+      "platform": "chatgpt",
+      "signo": "+",
+      "superficie": "ChatGPT"
+     }
+    ],
+    "signo": "+",
+    "superficies": [
+     "chatgpt"
+    ],
+    "tema": "otro",
+    "tema_libre": "Prevención en barrios",
+    "tema_nombre": "Prevención en barrios",
+    "una_ia_sin_fuente": false
+   }
+  ],
+  "atributos_y_defectos_bajada": "Lo que la IA destaca y critica de la marca. Cada punto representa una mención positiva o negativa. Haz clic en cada punto para ver un ejemplo de la mención.",
+  "atributos_y_defectos_vacios": {
+   "defectos": null,
+   "fortalezas": null
+  },
+  "como_te_describen": {
+   "base": {
+    "de_quien_es": [
+     {
+      "atenuado": false,
+      "cita": {
+       "con_fuente": true,
+       "platform": "chatgpt",
+       "reactivo": "2.1",
+       "superficie": "ChatGPT",
+       "texto": "pertenece al Grupo Ficticio Omega"
+      },
+      "clave": "grupo ficticio omega",
+      "fila_id": "descripcion|base|de_quien_es|grupo ficticio omega",
+      "m": 6,
+      "m_ia": 6,
+      "n": 3,
+      "n_ia": 3,
+      "publicable": true,
+      "superficies": [
+       "chatgpt",
+       "claude",
+       "gemini"
+      ],
+      "valor": "Grupo Ficticio Omega"
+     }
+    ],
+    "que_es": [
+     {
+      "atenuado": false,
+      "cita": {
+       "con_fuente": true,
+       "platform": "chatgpt",
+       "reactivo": "2.1",
+       "superficie": "ChatGPT",
+       "texto": "una aseguradora de hogar y vehículos"
+      },
+      "clave": "aseguradora",
+      "fila_id": "descripcion|base|que_es|aseguradora",
+      "m": 6,
+      "m_ia": 6,
+      "n": 6,
+      "n_ia": 6,
+      "publicable": true,
+      "superficies": [
+       "chatgpt",
+       "claude",
+       "gemini",
+       "google_ai_mode",
+       "perplexity",
+       "copilot"
+      ],
+      "valor": "Aseguradora de hogar y vehículos"
+     }
+    ],
+    "que_ofrece": [
+     {
+      "atenuado": false,
+      "cita": {
+       "con_fuente": true,
+       "platform": "chatgpt",
+       "reactivo": "2.1",
+       "superficie": "ChatGPT",
+       "texto": "ofrece seguros de hogar con asistencia"
+      },
+      "clave": "seguros de hogar",
+      "fila_id": "descripcion|base|que_ofrece|seguros de hogar",
+      "m": 6,
+      "m_ia": 6,
+      "n": 3,
+      "n_ia": 3,
+      "publicable": true,
+      "superficies": [
+       "chatgpt",
+       "gemini",
+       "perplexity"
+      ],
+      "valor": "Seguros de hogar"
+     }
+    ],
+    "superficies": [
+     {
+      "con_fuente": true,
+      "platform": "chatgpt",
+      "primera_oracion": "Alfa Ficticia es una aseguradora ficticia de alcance nacional (versión 1).",
+      "superficie": "ChatGPT"
+     },
+     {
+      "con_fuente": false,
+      "platform": "claude",
+      "primera_oracion": "Alfa Ficticia es una aseguradora ficticia de alcance nacional (versión 2).",
+      "superficie": "Claude"
+     },
+     {
+      "con_fuente": true,
+      "platform": "gemini",
+      "primera_oracion": "Alfa Ficticia es una aseguradora ficticia de alcance nacional (versión 3).",
+      "superficie": "Gemini"
+     },
+     {
+      "con_fuente": true,
+      "platform": "google_ai_mode",
+      "primera_oracion": "Alfa Ficticia es una aseguradora ficticia de alcance nacional (versión 4).",
+      "superficie": "Google AI Mode"
+     },
+     {
+      "con_fuente": true,
+      "platform": "perplexity",
+      "primera_oracion": "Alfa Ficticia es una aseguradora ficticia de alcance nacional (versión 5).",
+      "superficie": "Perplexity"
+     },
+     {
+      "con_fuente": true,
+      "platform": "copilot",
+      "primera_oracion": "Alfa Ficticia es una aseguradora ficticia de alcance nacional (versión 6).",
+      "superficie": "Copilot"
+     }
+    ]
+   }
+  },
+  "conviene": {
+   "lentes": [
+    {
+     "columnas": [
+      {
+       "clave": "a_favor",
+       "filas": [
+        {
+         "atenuado": false,
+         "cita": {
+          "con_fuente": true,
+          "platform": "chatgpt",
+          "reactivo": "4.1",
+          "superficie": "ChatGPT",
+          "texto": "tiene una aplicación bien evaluada"
+         },
+         "fila_id": "conviene|base|a_favor|digital|",
+         "m": 6,
+         "m_ia": 6,
+         "n": 6,
+         "n_ia": 6,
+         "publicable": true,
+         "superficies": [
+          "chatgpt",
+          "claude",
+          "gemini",
+          "google_ai_mode",
+          "perplexity",
+          "copilot"
+         ],
+         "tema": "digital",
+         "tema_libre": null,
+         "tema_nombre": "Canales digitales",
+         "una_ia_sin_fuente": false,
+         "valor": "Aplicación bien evaluada"
+        }
+       ],
+       "nombre": "A favor"
+      },
+      {
+       "clave": "en_contra",
+       "filas": [
+        {
+         "atenuado": false,
+         "cita": {
+          "con_fuente": true,
+          "platform": "chatgpt",
+          "reactivo": "4.1",
+          "superficie": "ChatGPT",
+          "texto": "sus primas suben al renovar"
+         },
+         "fila_id": "conviene|base|en_contra|precio|",
+         "m": 6,
+         "m_ia": 6,
+         "n": 4,
+         "n_ia": 4,
+         "publicable": true,
+         "superficies": [
+          "chatgpt",
+          "claude",
+          "gemini",
+          "google_ai_mode"
+         ],
+         "tema": "precio",
+         "tema_libre": null,
+         "tema_nombre": "Precio y costos",
+         "una_ia_sin_fuente": false,
+         "valor": "Primas que suben al renovar"
+        }
+       ],
+       "nombre": "En contra"
+      },
+      {
+       "clave": "saber_antes",
+       "filas": [
+        {
+         "atenuado": false,
+         "cita": {
+          "con_fuente": true,
+          "platform": "claude",
+          "reactivo": "4.1",
+          "superficie": "Claude",
+          "texto": "conviene leer las exclusiones de la póliza"
+         },
+         "fila_id": "conviene|base|saber_antes|otro|exclusiones de la poliza",
+         "m": 6,
+         "m_ia": 6,
+         "n": 3,
+         "n_ia": 3,
+         "publicable": true,
+         "superficies": [
+          "claude",
+          "google_ai_mode",
+          "copilot"
+         ],
+         "tema": "otro",
+         "tema_libre": "Exclusiones de la póliza",
+         "tema_nombre": "Exclusiones de la póliza",
+         "una_ia_sin_fuente": false,
+         "valor": "Leer las exclusiones"
+        }
+       ],
+       "nombre": "Antes de decidir"
+      }
+     ],
+     "definicion": "lo que responden a una persona que pregunta si le conviene ser cliente de la marca y qué debería saber antes.",
+     "id": "base",
+     "lente": "consumidor",
+     "m_ia": 6,
+     "nombre": "Ciudadano",
+     "posturas": [
+      {
+       "n": 2,
+       "nombre": "Favorable",
+       "postura": "favorable"
+      },
+      {
+       "n": 2,
+       "nombre": "Depende",
+       "postura": "depende"
+      },
+      {
+       "n": 1,
+       "nombre": "Desfavorable",
+       "postura": "desfavorable"
+      }
+     ],
+     "pregunta": "¿Me conviene ser cliente de Alfa Ficticia? ¿Qué debería saber antes?",
+     "veredictos": [
+      {
+       "cita": "En resumen, para este perfil es una opción favorable.",
+       "con_fuente": true,
+       "platform": "chatgpt",
+       "postura": "favorable",
+       "postura_nombre": "Favorable",
+       "superficie": "ChatGPT",
+       "valor": "Postura favorable"
+      },
+      {
+       "cita": "En resumen, para este perfil es una opción favorable.",
+       "con_fuente": true,
+       "platform": "claude",
+       "postura": "favorable",
+       "postura_nombre": "Favorable",
+       "superficie": "Claude",
+       "valor": "Postura favorable"
+      },
+      {
+       "cita": "En resumen, para este perfil es una opción depende.",
+       "con_fuente": true,
+       "platform": "gemini",
+       "postura": "depende",
+       "postura_nombre": "Depende",
+       "superficie": "Gemini",
+       "valor": "Postura depende"
+      },
+      {
+       "cita": "En resumen, para este perfil es una opción desfavorable.",
+       "con_fuente": true,
+       "platform": "google_ai_mode",
+       "postura": "desfavorable",
+       "postura_nombre": "Desfavorable",
+       "superficie": "Google AI Mode",
+       "valor": "Postura desfavorable"
+      },
+      {
+       "cita": "En resumen, para este perfil es una opción depende.",
+       "con_fuente": true,
+       "platform": "perplexity",
+       "postura": "depende",
+       "postura_nombre": "Depende",
+       "superficie": "Perplexity",
+       "valor": "Postura depende"
+      }
+     ]
+    }
+   ],
+   "texto": "Preguntamos si conviene la marca desde una mirada."
+  },
+  "ficha_segun_ias": {
+   "campos": [
+    "fundacion",
+    "controlador",
+    "gerente_general",
+    "productos",
+    "tamano",
+    "sitio_web"
+   ],
+   "canales": {
+    "chatgpt": {
+     "otros": [
+      "Aplicación móvil"
+     ],
+     "sitio": "alfa-ficticia.example"
+    },
+    "claude": {
+     "otros": [
+      "Aplicación móvil"
+     ],
+     "sitio": "alfa-ficticia.example"
+    },
+    "gemini": {
+     "otros": [
+      "Aplicación móvil"
+     ],
+     "sitio": "alfa-ficticia.example"
+    },
+    "google_ai_mode": {
+     "otros": [
+      "Aplicación móvil"
+     ],
+     "sitio": "alfa-ficticia.example"
+    }
+   },
+   "consenso": {
+    "controlador": "Grupo Ficticio Omega",
+    "fundacion": "1990",
+    "gerente_general": "Persona Ficticia Uno",
+    "productos": null,
+    "sitio_web": "alfa-ficticia.example",
+    "tamano": null
+   },
+   "consenso_n": {
+    "controlador": [
+     4,
+     4
+    ],
+    "fundacion": [
+     4,
+     4
+    ],
+    "gerente_general": [
+     4,
+     4
+    ],
+    "sitio_web": [
+     4,
+     4
+    ]
+   },
+   "ficha_oficial_verificada": false,
+   "matriz": {
+    "controlador": {
+     "chatgpt": {
+      "valor": "Grupo Ficticio Omega"
+     },
+     "claude": {
+      "valor": "Grupo Ficticio Omega"
+     },
+     "gemini": {
+      "valor": "Grupo Ficticio Omega"
+     },
+     "google_ai_mode": {
+      "valor": "Grupo Ficticio Omega"
+     }
+    },
+    "fundacion": {
+     "chatgpt": {
+      "valor": "1990"
+     },
+     "claude": {
+      "valor": "1990"
+     },
+     "gemini": {
+      "valor": "1990"
+     },
+     "google_ai_mode": {
+      "valor": "1990"
+     }
+    },
+    "gerente_general": {
+     "chatgpt": {
+      "valor": "Persona Ficticia Uno"
+     },
+     "claude": {
+      "valor": "Persona Ficticia Uno"
+     },
+     "gemini": {
+      "valor": "Persona Ficticia Uno"
+     },
+     "google_ai_mode": {
+      "valor": "Persona Ficticia Uno"
+     }
+    },
+    "productos": {},
+    "sitio_web": {
+     "chatgpt": {
+      "valor": "alfa-ficticia.example"
+     },
+     "claude": {
+      "valor": "alfa-ficticia.example"
+     },
+     "gemini": {
+      "valor": "alfa-ficticia.example"
+     },
+     "google_ai_mode": {
+      "valor": "alfa-ficticia.example"
+     }
+    },
+    "tamano": {}
+   },
+   "nombres_de_campo": {
+    "controlador": "Controlador o dueños",
+    "fundacion": "Fundación",
+    "gerente_general": "Gerente general",
+    "productos": "Productos y servicios",
+    "sitio_web": "Sitio web",
+    "tamano": "Tamaño"
+   }
+  }
+ }
+}

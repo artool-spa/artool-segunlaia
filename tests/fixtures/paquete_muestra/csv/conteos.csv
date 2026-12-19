@@ -1,0 +1,5 @@
+dimension,brand_id,category_id,a_favor,neutras,mixtas,en_contra,pendientes
+confiabilidad,alfa-ficticia,rubro-ficticio,9,3,2,1,0
+confiabilidad,beta-ficticia,rubro-ficticio,2,4,1,5,1
+recomendacion_espontanea,alfa-ficticia,rubro-ficticio,9,3,2,1,0
+recomendacion_espontanea,beta-ficticia,rubro-ficticio,2,4,1,5,1

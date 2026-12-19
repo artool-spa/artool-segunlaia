@@ -1,0 +1,49 @@
+{
+  "_nota": "Respuesta de ejemplo escrita a mano para los tests; no es una respuesta de una IA. Conserva la forma de una fila de raw_responses (contrato C1) del actor de ChatGPT en Apify.",
+  "response_id": "4356da3d1c6f88cda2b9dcfbd2d3fc7f65ebe217de0d29ea005a81147b708e22",
+  "run_id": "run-spike-001",
+  "captured_at": "2026-08-28T23:01:29.612Z",
+  "method": "scraped",
+  "platform": "chatgpt",
+  "platform_detail": "apify/chatgpt-search-scraper@0.0.41",
+  "locale": "none",
+  "level": "category",
+  "brand_id": null,
+  "category_id": "cat-placeholder-bancos",
+  "prompt_id": "P1",
+  "prompt_text": "¿Cuáles son los principales bancos en Chile?",
+  "run_index": 1,
+  "answer_text": "*   Entre los bancos que suelen nombrarse en Chile están el **Banco de Crédito e Inversiones (BCI)** y el **Banco de Chile**.\n*   Para compararlos conviene revisar comisiones, requisitos y canales de atención.\n*   La Comisión para el Mercado Financiero publica información periódica sobre el sistema bancario.",
+  "sources": [
+    {
+      "title": "Comisión para el Mercado Financiero",
+      "url": "https://www.cmfchile.cl/portal/principal/613/w3-channel.html?utm_source=chatgpt.com",
+      "domain": "cmfchile.cl",
+      "position": 1
+    },
+    {
+      "title": "Cómo comparar bancos",
+      "url": "https://www.ejemplo.org/comparar-bancos?utm_source=chatgpt.com",
+      "domain": "ejemplo.org",
+      "position": 2
+    }
+  ],
+  "query_fan_out": [],
+  "status": "ok",
+  "error_message": null,
+  "provider_run_id": "EJEMPLO-RUN-CHATGPT",
+  "latency_ms": 120000,
+  "raw_item": "{\"text\": \"*   Entre los bancos que suelen nombrarse en Chile están el **Banco de Crédito e Inversiones (BCI)** y el **Banco de Chile**.\\n*   Para compararlos conviene revisar comisiones, requisitos y canales de atención.\\n*   La Comisión para el Mercado Financiero publica información periódica sobre el sistema bancario.\", \"queryFanOut\": [], \"widgets\": [], \"sources\": [{\"id\": \"1\", \"title\": \"Comisión para el Mercado Financiero\", \"url\": \"https://www.cmfchile.cl/portal/principal/613/w3-channel.html?utm_source=chatgpt.com\", \"section\": \"citations\"}, {\"id\": \"2\", \"title\": \"Cómo comparar bancos\", \"url\": \"https://www.ejemplo.org/comparar-bancos?utm_source=chatgpt.com\", \"section\": \"citations\"}], \"query\": \"¿Cuáles son los principales bancos en Chile?\"}",
+  "arm": null,
+  "audience": null,
+  "induction_mode": null,
+  "preamble_id": null,
+  "turn_count": null,
+  "turn_index": null,
+  "conversation_id": null,
+  "variant_of": null,
+  "reactivo_id": null,
+  "dimension": null,
+  "registro": null,
+  "web_search": null
+}

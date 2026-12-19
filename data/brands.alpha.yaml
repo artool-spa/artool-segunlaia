@@ -1,0 +1,5711 @@
+# Marcas del universo de la medición: las preguntables y las madres de
+# «Grupos o Holdings», que solo agrupan a otras. Se edita a mano; el formato
+# lo valida `segunlaia/config.py` al cargar.
+#
+# `marca_madre` es la relación vigente entre una marca y su grupo. El campo
+# `grupo` es un texto histórico que ya no se usa.
+#
+# `tipo_entidad` (obligatorio): empresa | empresa_estatal |
+# sin_fines_de_lucro | entidad_publica. Decide el texto del registro
+# financiero: sin_fines_de_lucro y entidad_publica se preguntan por solidez
+# y sostenibilidad (`texto_financiero_sfl` en reactivos.alpha.yaml). No entra
+# en la huella del universo. Las marcas con `# revisar:` encima llevan un
+# valor propuesto, sin confirmar; para cambiarlo se edita esa línea.
+brands:
+  - brand_id: aquachile
+    name: "AquaChile"
+    category_id: acuicultura
+    aliases: ["Empresas AquaChile"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Agrosuper"
+    riesgo_matching: bajo
+    marca_madre: agrosuper
+  - brand_id: australis-seafoods
+    name: "Australis Seafoods"
+    category_id: acuicultura
+    aliases: ["Australis"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Joyvio"
+    riesgo_matching: bajo
+  - brand_id: blumar
+    name: "Blumar"
+    category_id: acuicultura
+    aliases: ["Blumar Seafoods"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Blumar"
+    riesgo_matching: bajo
+  - brand_id: cermaq-chile
+    name: "Cermaq Chile"
+    category_id: acuicultura
+    aliases: ["Cermaq"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Mitsubishi"
+    riesgo_matching: bajo
+  - brand_id: multi-x
+    name: "Multi X"
+    category_id: acuicultura
+    aliases: ["MultiX", "Multiexport Foods"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Multiexport"
+    riesgo_matching: medio
+    marca_madre: multiexport
+  - brand_id: salmones-camanchaca
+    name: "Salmones Camanchaca"
+    category_id: acuicultura
+    aliases: ["Camanchaca"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Camanchaca"
+    riesgo_matching: bajo
+  - brand_id: mowi-chile
+    name: "Mowi Chile"
+    category_id: acuicultura
+    aliases: ["Mowi", "Marine Harvest"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: salmones-aysen
+    name: "Salmones Aysén"
+    category_id: acuicultura
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: ventisqueros
+    name: "Ventisqueros"
+    category_id: acuicultura
+    aliases: ["Productos del Mar Ventisqueros"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: yadran
+    name: "Yadrán"
+    category_id: acuicultura
+    aliases: ["Cultivos Yadrán"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: los-fiordos
+    name: "Los Fiordos"
+    category_id: acuicultura
+    aliases: ["Pesquera Los Fiordos"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: cooke-aquaculture-chile
+    name: "Cooke Aquaculture Chile"
+    category_id: acuicultura
+    aliases: ["Cooke Aquaculture", "Cooke"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: salmones-austral
+    name: "Salmones Austral"
+    category_id: acuicultura
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: jetsmart
+    name: "JetSmart"
+    category_id: aerolineas
+    aliases: ["Jet Smart"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Indigo Partners"
+    riesgo_matching: bajo
+    marca_madre: indigo-partners
+  - brand_id: latam
+    name: "LATAM Airlines"
+    category_id: aerolineas
+    aliases: ["LATAM", "LAN", "Latam Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "LATAM"
+    riesgo_matching: bajo
+  - brand_id: sky-airline
+    name: "SKY Airline"
+    category_id: aerolineas
+    aliases: ["SKY", "Sky Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Abra Group"
+    riesgo_matching: alto
+    marca_madre: abra-group
+  - brand_id: aerovias-dap
+    name: "Aerovías DAP"
+    category_id: aerolineas
+    aliases: ["DAP", "DAP Airline", "Aerovias DAP"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: aerolineas-argentinas
+    name: "Aerolíneas Argentinas"
+    category_id: aerolineas
+    aliases: ["Aerolineas Argentinas"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: copa-airlines
+    name: "Copa Airlines"
+    category_id: aerolineas
+    aliases: ["Copa Airlines Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: american-airlines
+    name: "American Airlines"
+    category_id: aerolineas
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: avianca
+    name: "Avianca"
+    category_id: aerolineas
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Abra Group"
+    riesgo_matching: bajo
+    marca_madre: abra-group
+  - brand_id: iberia
+    name: "Iberia"
+    category_id: aerolineas
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: air-france
+    name: "Air France"
+    category_id: aerolineas
+    aliases: ["AirFrance"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: delta-air-lines
+    name: "Delta Air Lines"
+    category_id: aerolineas
+    aliases: ["Delta Airlines"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: british-airways
+    name: "British Airways"
+    category_id: aerolineas
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: united-airlines
+    name: "United Airlines"
+    category_id: aerolineas
+    aliases: ["United"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: klm
+    name: "KLM"
+    category_id: aerolineas
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: aeromexico
+    name: "Aeroméxico"
+    category_id: aerolineas
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: air-canada
+    name: "Air Canada"
+    category_id: aerolineas
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: gol-linhas-aereas
+    name: "GOL Linhas Aéreas"
+    category_id: aerolineas
+    aliases: ["GOL", "Gol Linhas"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: afp-capital
+    name: "AFP Capital"
+    category_id: afp
+    aliases: ["Capital AFP"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "SURA"
+    riesgo_matching: medio
+    marca_madre: sura-chile
+  - brand_id: afp-cuprum
+    name: "AFP Cuprum"
+    category_id: afp
+    aliases: ["Cuprum"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Principal"
+    riesgo_matching: bajo
+    marca_madre: principal
+  - brand_id: afp-habitat
+    name: "AFP Habitat"
+    category_id: afp
+    aliases: ["Habitat"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "ILC / Prudential"
+    riesgo_matching: bajo
+  - brand_id: afp-modelo
+    name: "AFP Modelo"
+    category_id: afp
+    aliases: ["Modelo AFP"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: afp-planvital
+    name: "AFP PlanVital"
+    category_id: afp
+    aliases: ["PlanVital"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Atacama Inv."
+    riesgo_matching: bajo
+  - brand_id: afp-provida
+    name: "AFP ProVida"
+    category_id: afp
+    aliases: ["ProVida", "Provida"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "MetLife"
+    riesgo_matching: bajo
+    marca_madre: metlife-chile
+  - brand_id: afp-uno
+    name: "AFP Uno"
+    category_id: afp
+    aliases: ["Uno AFP", "AFP UNO"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: artool
+    name: "Artool"
+    category_id: agencias-marketing
+    aliases: ["Artool SpA", "Artool Chile"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Artool"
+    riesgo_matching: bajo
+  - brand_id: circus-chile
+    name: "Circus Chile"
+    category_id: agencias-marketing
+    aliases: ["Circus Grey", "Circus"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Circus"
+    riesgo_matching: medio
+  - brand_id: ddb-chile
+    name: "DDB Chile"
+    category_id: agencias-marketing
+    aliases: ["DDB"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Omnicom"
+    riesgo_matching: bajo
+    marca_madre: omnicom
+  - brand_id: inbrax
+    name: "Inbrax"
+    category_id: agencias-marketing
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Inbrax"
+    riesgo_matching: bajo
+  - brand_id: mccann-chile
+    name: "McCann Chile"
+    category_id: agencias-marketing
+    aliases: ["McCann Erickson Chile", "McCann"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "IPG"
+    riesgo_matching: bajo
+    marca_madre: ipg
+  - brand_id: ogilvy-chile
+    name: "Ogilvy Chile"
+    category_id: agencias-marketing
+    aliases: ["Ogilvy"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "WPP"
+    riesgo_matching: bajo
+    marca_madre: wpp
+  - brand_id: porta
+    name: "Porta"
+    category_id: agencias-marketing
+    aliases: ["Agencia Porta"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Porta"
+    riesgo_matching: alto
+  - brand_id: prolam
+    name: "VML"
+    category_id: agencias-marketing
+    aliases: ["Prolam", "Prolam Y&R", "Prolam VML", "VMLY&R"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "VML"
+    riesgo_matching: alto
+  - brand_id: ambrosoli
+    name: "Ambrosoli"
+    category_id: alimentos
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Carozzi"
+    riesgo_matching: bajo
+    marca_madre: carozzi
+  - brand_id: carozzi
+    name: "Carozzi"
+    category_ids: [alimentos, grupos-holdings]
+    aliases: ["Empresas Carozzi"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Familia Bofill"
+    riesgo_matching: bajo
+  - brand_id: costa
+    name: "Costa"
+    category_id: alimentos
+    aliases: ["Chocolates Costa"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Carozzi"
+    riesgo_matching: alto
+    marca_madre: carozzi
+  - brand_id: evercrisp
+    name: "Evercrisp"
+    category_id: alimentos
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "PepsiCo"
+    riesgo_matching: bajo
+    marca_madre: pepsico
+  - brand_id: iansa
+    name: "Iansa"
+    category_id: alimentos
+    aliases: ["Empresas Iansa", "Industria Azucarera Nacional"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Iansa"
+    riesgo_matching: bajo
+  - brand_id: lucchetti
+    name: "Lucchetti"
+    category_id: alimentos
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Tresmontes Lucchetti"
+    riesgo_matching: bajo
+    marca_madre: tresmontes-lucchetti
+  - brand_id: mckay
+    name: "McKay"
+    category_id: alimentos
+    aliases: ["Galletas McKay", "Mc Kay"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Nestlé"
+    riesgo_matching: bajo
+    marca_madre: nestle-chile
+  - brand_id: nestle-chile
+    name: "Nestlé Chile"
+    category_ids: [alimentos, grupos-holdings]
+    aliases: ["Nestle Chile", "Nestlé"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Nestlé"
+    riesgo_matching: medio
+  - brand_id: trendy
+    name: "Trendy"
+    category_id: alimentos
+    aliases: ["Galletas Trendy"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Trendy"
+    riesgo_matching: alto
+  - brand_id: cial-alimentos
+    name: "Cial Alimentos"
+    category_id: alimentos
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: ideal
+    name: "Ideal"
+    category_id: alimentos
+    aliases: ["Panadería Ideal", "Pan Ideal"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: watts
+    name: "Watt's"
+    category_ids: [alimentos, grupos-holdings]
+    aliases: ["Watts", "Watt's S.A."]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Watt's"
+    riesgo_matching: bajo
+  - brand_id: audi-chile
+    name: "Audi"
+    category_id: automotriz
+    aliases: ["Audi Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Volkswagen"
+    riesgo_matching: medio
+    marca_madre: volkswagen
+  - brand_id: bmw-chile
+    name: "BMW"
+    category_id: automotriz
+    aliases: ["BMW Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "BMW"
+    riesgo_matching: medio
+  - brand_id: byd-chile
+    name: "BYD Chile"
+    category_id: automotriz
+    aliases: ["BYD"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "BYD"
+    riesgo_matching: medio
+  - brand_id: chery-chile
+    name: "Chery Chile"
+    category_id: automotriz
+    aliases: ["Chery"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Chery"
+    riesgo_matching: medio
+  - brand_id: chevrolet-chile
+    name: "Chevrolet Chile"
+    category_id: automotriz
+    aliases: ["Chevrolet"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "GM"
+    riesgo_matching: medio
+  - brand_id: derco
+    name: "Derco"
+    category_id: automotriz
+    aliases: ["Derco Chile", "Dercocenter"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Inchcape"
+    riesgo_matching: bajo
+    marca_madre: inchcape
+  - brand_id: hyundai-chile
+    name: "Hyundai Chile"
+    category_id: automotriz
+    aliases: ["Hyundai"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Hyundai / Gildemeister"
+    riesgo_matching: medio
+  - brand_id: kaufmann
+    name: "Kaufmann"
+    category_id: automotriz
+    aliases: ["Automotriz Kaufmann"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Kaufmann"
+    riesgo_matching: alto
+  - brand_id: kia-chile
+    name: "Kia Chile"
+    category_id: automotriz
+    aliases: ["Kia"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Kia"
+    riesgo_matching: medio
+  - brand_id: mg-chile
+    name: "MG Chile"
+    category_id: automotriz
+    aliases: ["MG Motor", "MG"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "SAIC"
+    riesgo_matching: alto
+    marca_madre: saic
+  - brand_id: mazda-chile
+    name: "Mazda"
+    category_id: automotriz
+    aliases: ["Mazda Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Mazda"
+    riesgo_matching: medio
+  - brand_id: mitsubishi-motors-chile
+    name: "Mitsubishi Motors"
+    category_id: automotriz
+    aliases: ["Mitsubishi"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Mitsubishi"
+    riesgo_matching: medio
+  - brand_id: nissan-chile
+    name: "Nissan"
+    category_id: automotriz
+    aliases: ["Nissan Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Nissan"
+    riesgo_matching: medio
+  - brand_id: subaru-chile
+    name: "Subaru"
+    category_id: automotriz
+    aliases: ["Subaru Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Subaru"
+    riesgo_matching: medio
+  - brand_id: suzuki-chile
+    name: "Suzuki Chile"
+    category_id: automotriz
+    aliases: ["Suzuki"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Suzuki"
+    riesgo_matching: medio
+  - brand_id: tesla-chile
+    name: "Tesla"
+    category_id: automotriz
+    aliases: ["Tesla Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Tesla"
+    riesgo_matching: medio
+  - brand_id: toyota-chile
+    name: "Toyota Chile"
+    category_id: automotriz
+    aliases: ["Toyota"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Toyota"
+    riesgo_matching: medio
+  - brand_id: volvo-chile
+    name: "Volvo"
+    category_id: automotriz
+    aliases: ["Volvo Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Volvo"
+    riesgo_matching: medio
+  - brand_id: gwm
+    name: "GWM"
+    category_id: automotriz
+    aliases: ["Great Wall Motors", "Great Wall Motor", "Great Wall", "Haval"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: changan
+    name: "Changan"
+    category_id: automotriz
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: peugeot
+    name: "Peugeot"
+    category_id: automotriz
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: ford
+    name: "Ford"
+    category_id: automotriz
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: bice
+    name: "BICE"
+    category_id: banca
+    aliases: ["Banco BICE", "Bicecorp", "BICE Vida", "Grupo Security"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Grupo Matte"
+    riesgo_matching: medio
+    marca_madre: grupo-matte
+  - brand_id: banco-consorcio
+    name: "Banco Consorcio"
+    category_id: banca
+    aliases: ["Consorcio Banco", "Consorcio"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Consorcio Financiero"
+    riesgo_matching: medio
+    marca_madre: consorcio-financiero
+  - brand_id: banco-falabella
+    name: "Banco Falabella"
+    category_id: banca
+    aliases: ["Falabella Banco", "CMR Falabella", "CMR"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Falabella"
+    riesgo_matching: medio
+    marca_madre: grupo-falabella
+  - brand_id: banco-ripley
+    name: "Banco Ripley"
+    category_id: banca
+    aliases: ["Ripley Banco"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Ripley"
+    riesgo_matching: medio
+    marca_madre: ripley
+  - brand_id: banco-de-chile
+    name: "Banco de Chile"
+    category_ids: [banca, grupos-holdings]
+    aliases: ["BancoChile", "Banco de Chile S.A.", "Edwards", "Banco Edwards"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Quiñenco / Citigroup"
+    riesgo_matching: medio
+    marca_madre: quinenco
+  - brand_id: bancoestado
+    name: "BancoEstado"
+    category_id: banca
+    aliases: ["Banco Estado", "Banco del Estado de Chile", "CuentaRUT"]
+    segmento: B2C
+    tipo_entidad: empresa_estatal
+    grupo: "Estado de Chile"
+    riesgo_matching: bajo
+  - brand_id: bci
+    name: "Bci"
+    category_ids: [banca, grupos-holdings]
+    aliases: ["Banco de Crédito e Inversiones", "Banco BCI"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Grupo Yarur"
+    riesgo_matching: medio
+  - brand_id: coopeuch
+    name: "Coopeuch"
+    category_id: banca
+    aliases: ["Cooperativa Coopeuch"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "Cooperativa"
+    riesgo_matching: bajo
+  - brand_id: itau-chile
+    name: "Itaú"
+    category_id: banca
+    aliases: ["Banco Itaú Chile", "Itaú Corpbanca", "Itaú Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Itaú Unibanco"
+    riesgo_matching: bajo
+  - brand_id: santander-chile
+    name: "Santander Chile"
+    category_ids: [banca, grupos-holdings]
+    aliases: ["Banco Santander Chile", "Santander", "Banco Santander"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Grupo Santander"
+    riesgo_matching: medio
+  - brand_id: scotiabank-chile
+    name: "Scotiabank Chile"
+    category_id: banca
+    aliases: ["Scotiabank", "Banco Scotiabank", "scotiabank.cl"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Scotiabank"
+    riesgo_matching: bajo
+  - brand_id: banco-security
+    name: "Banco Security"
+    category_id: banca
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Grupo Matte"
+    riesgo_matching: medio
+    marca_madre: grupo-matte
+  - brand_id: banco-internacional
+    name: "Banco Internacional"
+    category_id: banca
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: hsbc-chile
+    name: "HSBC Bank Chile"
+    category_id: banca
+    aliases: ["HSBC", "HSBC Chile", "HSBC Bank"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: ab-inbev-chile
+    name: "AB InBev Chile"
+    category_ids: [bebidas-cervezas, grupos-holdings]
+    aliases: ["Cervecería AB InBev", "Cervecería Chile", "Anheuser-Busch InBev", "ABI Chile", "AB InBev"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "AB InBev"
+    riesgo_matching: bajo
+  - brand_id: cerveza-austral
+    name: "Austral"
+    category_id: bebidas-cervezas
+    aliases: ["Cerveza Austral"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "CCU"
+    riesgo_matching: alto
+    marca_madre: ccu
+  - brand_id: becker
+    name: "Becker"
+    category_id: bebidas-cervezas
+    aliases: ["Cerveza Becker"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "AB InBev"
+    riesgo_matching: medio
+    marca_madre: ab-inbev-chile
+  - brand_id: budweiser-chile
+    name: "Budweiser"
+    category_id: bebidas-cervezas
+    aliases: ["Cerveza Budweiser", "Bud"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "AB InBev"
+    riesgo_matching: bajo
+    marca_madre: ab-inbev-chile
+  - brand_id: ccu
+    name: "CCU"
+    category_ids: [bebidas-cervezas, grupos-holdings]
+    aliases: ["Compañía Cervecerías Unidas"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Quiñenco / Heineken"
+    riesgo_matching: bajo
+    marca_madre: quinenco
+  - brand_id: coca-cola
+    name: "Coca-Cola"
+    category_id: bebidas-cervezas
+    aliases: ["Coca-Cola", "Coke", "Coca Cola", "The Coca-Cola Company"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Coca-Cola"
+    riesgo_matching: bajo
+  - brand_id: corona-cerveza
+    name: "Corona"
+    category_id: bebidas-cervezas
+    aliases: ["Cerveza Corona"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "CCU (licencia)"
+    riesgo_matching: alto
+    marca_madre: ab-inbev-chile
+  - brand_id: cerveza-cristal
+    name: "Cristal"
+    category_id: bebidas-cervezas
+    aliases: ["Cerveza Cristal"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "CCU"
+    riesgo_matching: alto
+    marca_madre: ccu
+  - brand_id: embotelladora-andina
+    name: "Embotelladora Andina"
+    category_id: bebidas-cervezas
+    aliases: ["Andina", "Embotelladora Andina"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Andina"
+    riesgo_matching: medio
+  - brand_id: embonor
+    name: "Embotelladora Embonor"
+    category_id: bebidas-cervezas
+    aliases: ["Embonor"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Embonor"
+    riesgo_matching: bajo
+  - brand_id: cerveza-escudo
+    name: "Escudo"
+    category_id: bebidas-cervezas
+    aliases: ["Cerveza Escudo"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "CCU"
+    riesgo_matching: alto
+    marca_madre: ccu
+  - brand_id: fanta
+    name: "Fanta"
+    category_id: bebidas-cervezas
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Coca-Cola"
+    riesgo_matching: bajo
+  - brand_id: heineken-chile
+    name: "Heineken"
+    category_id: bebidas-cervezas
+    aliases: ["Cerveza Heineken"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Heineken"
+    riesgo_matching: bajo
+  - brand_id: kunstmann
+    name: "Kunstmann"
+    category_id: bebidas-cervezas
+    aliases: ["Cerveza Kunstmann"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "CCU"
+    riesgo_matching: bajo
+    marca_madre: ccu
+  - brand_id: michelob-ultra-chile
+    name: "Michelob Ultra"
+    category_id: bebidas-cervezas
+    aliases: ["Cerveza Michelob Ultra"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "AB InBev"
+    riesgo_matching: bajo
+    marca_madre: ab-inbev-chile
+  - brand_id: royal-guard
+    name: "Royal Guard"
+    category_id: bebidas-cervezas
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "CCU"
+    riesgo_matching: bajo
+    marca_madre: ccu
+  - brand_id: sprite
+    name: "Sprite"
+    category_id: bebidas-cervezas
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Coca-Cola"
+    riesgo_matching: alto
+  - brand_id: stella-artois-chile
+    name: "Stella Artois"
+    category_id: bebidas-cervezas
+    aliases: ["Stella"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "AB InBev"
+    riesgo_matching: bajo
+    marca_madre: ab-inbev-chile
+  - brand_id: pepsi
+    name: "Pepsi"
+    category_id: bebidas-cervezas
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: bilz-y-pap
+    name: "Bilz y Pap"
+    category_id: bebidas-cervezas
+    aliases: ["Bilz", "Pap"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: kem
+    name: "Kem"
+    category_id: bebidas-cervezas
+    aliases: ["Kem Piña", "Kem Xtreme", "Kem Zero"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: kross
+    name: "Kross"
+    category_id: bebidas-cervezas
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: canada-dry
+    name: "Canada Dry"
+    category_id: bebidas-cervezas
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: limon-soda
+    name: "Limón Soda"
+    category_id: bebidas-cervezas
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: cachantun
+    name: "Cachantún"
+    category_id: bebidas-cervezas
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: vital
+    name: "Vital"
+    category_id: bebidas-cervezas
+    aliases: ["Vital Aguas", "Vital Jugos"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: 7up
+    name: "7Up"
+    category_id: bebidas-cervezas
+    aliases: ["7 Up", "Seven Up"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: baltica
+    name: "Báltica"
+    category_id: bebidas-cervezas
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: guayacan
+    name: "Guayacán"
+    category_id: bebidas-cervezas
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: stones
+    name: "Stones"
+    category_id: bebidas-cervezas
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: szot
+    name: "Szot"
+    category_id: bebidas-cervezas
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: benedictino
+    name: "Benedictino"
+    category_id: bebidas-cervezas
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: coors
+    name: "Coors"
+    category_id: bebidas-cervezas
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: sol
+    name: "Sol"
+    category_id: bebidas-cervezas
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: morenita
+    name: "Morenita"
+    category_id: bebidas-cervezas
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: caja-18-septiembre
+    name: "Caja 18 de Septiembre"
+    category_id: cajas-compensacion
+    aliases: ["18 de Septiembre", "Caja 18", "Caja de Compensación 18 de Septiembre"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "Caja 18"
+    riesgo_matching: alto
+  - brand_id: caja-la-araucana
+    name: "Caja La Araucana"
+    category_id: cajas-compensacion
+    aliases: ["La Araucana"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "La Araucana"
+    riesgo_matching: medio
+  - brand_id: caja-los-andes
+    name: "Caja Los Andes"
+    category_id: cajas-compensacion
+    aliases: ["Los Andes Caja", "Caja de Compensación Los Andes", "CCAF Los Andes"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "Cámara Chilena de la Construcción"
+    riesgo_matching: alto
+    marca_madre: cchc
+  - brand_id: caja-los-heroes
+    name: "Caja Los Héroes"
+    category_id: cajas-compensacion
+    aliases: ["Los Héroes", "Caja Los Heroes"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "Caja Los Héroes"
+    riesgo_matching: medio
+  - brand_id: agrosuper
+    name: "Agrosuper"
+    category_ids: [carnes-avicola, grupos-holdings]
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Familia Vial"
+    riesgo_matching: bajo
+  - brand_id: cecinas-llanquihue
+    name: "Cecinas Llanquihue"
+    category_id: carnes-avicola
+    aliases: ["Cecinas Mödinger", "Llanquihue"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Agrosuper"
+    riesgo_matching: alto
+    marca_madre: agrosuper
+  - brand_id: pf-alimentos
+    name: "Cecinas PF"
+    category_id: carnes-avicola
+    aliases: ["PF Alimentos", "Cecinas PF", "Alimentos PF", "Cecinas P.F."]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Agrosuper"
+    riesgo_matching: alto
+    marca_madre: agrosuper
+  - brand_id: winter
+    name: "Cecinas Winter"
+    category_id: carnes-avicola
+    aliases: ["Winter"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Winter"
+    riesgo_matching: alto
+  - brand_id: ariztia
+    name: "Pollos Ariztía"
+    category_id: carnes-avicola
+    aliases: ["Pollos Ariztia", "Ariztía", "Ariztia"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Familia Ariztía"
+    riesgo_matching: bajo
+  - brand_id: super-pollo
+    name: "Super Pollo"
+    category_id: carnes-avicola
+    aliases: ["SuperPollo"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Agrosuper"
+    riesgo_matching: bajo
+    marca_madre: agrosuper
+  - brand_id: dreams
+    name: "Casinos Dreams"
+    category_id: casinos-entretencion
+    aliases: ["Casino Dreams", "Sun Dreams", "Dreams S.A.", "Dreams SA", "Grupo Dreams", "Dreams"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Dreams"
+    riesgo_matching: alto
+  - brand_id: enjoy
+    name: "Casinos Enjoy"
+    category_id: casinos-entretencion
+    aliases: ["Casino Enjoy", "Enjoy Chile", "Enjoy S.A.", "Enjoy SA", "Grupo Enjoy", "Enjoy"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Enjoy"
+    riesgo_matching: alto
+  - brand_id: fantasilandia
+    name: "Fantasilandia"
+    category_id: casinos-entretencion
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Fantasilandia"
+    riesgo_matching: bajo
+  - brand_id: happyland
+    name: "Happyland"
+    category_id: casinos-entretencion
+    aliases: ["Happy Land"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Happyland"
+    riesgo_matching: bajo
+  - brand_id: marina-del-sol
+    name: "Marina del Sol"
+    category_id: casinos-entretencion
+    aliases: ["Casino Marina del Sol"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Marina del Sol"
+    riesgo_matching: bajo
+  - brand_id: monticello
+    name: "Monticello"
+    category_id: casinos-entretencion
+    aliases: ["Casino Monticello", "Monticello Grand Casino"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Sun International"
+    riesgo_matching: bajo
+    marca_madre: sun-international
+  - brand_id: kidzania
+    name: "KidZania"
+    category_id: casinos-entretencion
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: mampato
+    name: "Mampato"
+    category_id: casinos-entretencion
+    aliases: ["Parques Mampato"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: curunina
+    name: "Curunina"
+    category_id: casinos-entretencion
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: aviva-parque-acuatico
+    name: "Aviva Parque Acuático"
+    category_id: casinos-entretencion
+    aliases: ["Aviva", "Parque Acuático Aviva"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: buin-zoo
+    name: "Buin Zoo"
+    category_id: casinos-entretencion
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: parque-safari
+    name: "Parque Safari Chile"
+    category_id: casinos-entretencion
+    aliases: ["Parque Safari"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: arauco-premium-outlet
+    name: "Arauco Premium Outlet"
+    category_id: centros-comerciales
+    aliases: ["Buenaventura"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Parque Arauco"
+    riesgo_matching: medio
+    marca_madre: parque-arauco
+  - brand_id: cenco-malls
+    name: "Cenco Malls"
+    category_id: centros-comerciales
+    aliases: ["Cencosud Shopping", "Costanera Center", "Cenco Costanera"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Cencosud"
+    riesgo_matching: medio
+    marca_madre: cencosud
+  - brand_id: easton-outlet
+    name: "Easton Outlet Mall"
+    category_id: centros-comerciales
+    aliases: ["Easton"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: espacio-urbano
+    name: "Espacio Urbano"
+    category_id: centros-comerciales
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Cencosud"
+    riesgo_matching: medio
+    marca_madre: cencosud
+  - brand_id: mallplaza
+    name: "Mallplaza"
+    category_id: centros-comerciales
+    aliases: ["Mall Plaza"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Falabella"
+    riesgo_matching: bajo
+    marca_madre: grupo-falabella
+  - brand_id: parque-arauco
+    name: "Parque Arauco"
+    category_ids: [centros-comerciales, grupos-holdings]
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Parque Arauco"
+    riesgo_matching: medio
+  - brand_id: patio-outlet
+    name: "Patio Outlet"
+    category_id: centros-comerciales
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Grupo Patio"
+    riesgo_matching: medio
+    marca_madre: grupo-patio
+  - brand_id: mall-paseo-costanera
+    name: "Mall Paseo Costanera"
+    category_id: centros-comerciales
+    aliases: ["Paseo Costanera"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: casacostanera
+    name: "Casacostanera"
+    category_id: centros-comerciales
+    aliases: ["Casa Costanera"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: mall-sport
+    name: "Mall Sport"
+    category_id: centros-comerciales
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: mercado-urbano-tobalaba
+    name: "Mercado Urbano Tobalaba"
+    category_id: centros-comerciales
+    aliases: ["MUT"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: bupa-chile
+    name: "Bupa Chile"
+    category_ids: [clinicas, grupos-holdings]
+    aliases: ["Bupa"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Bupa"
+    riesgo_matching: medio
+  - brand_id: clinica-alemana
+    name: "Clínica Alemana"
+    category_id: clinicas
+    aliases: ["Clinica Alemana", "Clínica Alemana de Santiago", "Alemana de Santiago"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "Deutscher Verein"
+    riesgo_matching: bajo
+  - brand_id: clinica-bupa-santiago
+    name: "Clínica Bupa Santiago"
+    category_id: clinicas
+    aliases: ["Bupa Santiago", "Clínica Bupa"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Bupa"
+    riesgo_matching: medio
+    marca_madre: bupa-chile
+  - brand_id: clinica-davila
+    name: "Clínica Dávila"
+    category_id: clinicas
+    aliases: ["Davila", "Clinica Davila"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Empresas Banmédica"
+    riesgo_matching: bajo
+    marca_madre: empresas-banmedica
+  - brand_id: clinica-indisa
+    name: "Clínica Indisa"
+    category_id: clinicas
+    aliases: ["Indisa", "Clínica INDISA", "indisa.cl"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Grupo Indisa"
+    riesgo_matching: bajo
+  - brand_id: clinica-las-condes
+    name: "Clínica Las Condes"
+    category_id: clinicas
+    aliases: ["CLC", "Clinica Las Condes"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Indisa / EuroAmerica"
+    riesgo_matching: bajo
+  - brand_id: clinica-santa-maria
+    name: "Clínica Santa María"
+    category_id: clinicas
+    aliases: ["Clinica Santa Maria"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Empresas Banmédica"
+    riesgo_matching: bajo
+    marca_madre: empresas-banmedica
+  - brand_id: clinica-u-de-los-andes
+    name: "Clínica Universidad de los Andes"
+    category_id: clinicas
+    aliases: ["Clinica Universidad de los Andes", "Clínica U. de los Andes", "Clínica UANDES", "Clínica de la Universidad de los Andes"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "U. de los Andes"
+    riesgo_matching: medio
+    marca_madre: uandes
+  - brand_id: hospital-clinico-uchile
+    name: "Hospital Clínico Universidad de Chile"
+    category_id: clinicas
+    aliases: ["HCUCH", "Hospital Clínico U. de Chile", "Hospital Clínico de la Universidad de Chile", "Hospital Clínico de la U. de Chile", "Hospital J.J. Aguirre", "Hospital José Joaquín Aguirre"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "U. de Chile"
+    riesgo_matching: medio
+    marca_madre: universidad-de-chile
+  - brand_id: hospital-del-trabajador
+    name: "Hospital del Trabajador"
+    category_id: clinicas
+    aliases: ["HT", "Hospital del Trabajador ACHS"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "ACHS"
+    riesgo_matching: medio
+    marca_madre: achs
+  - brand_id: integramedica
+    name: "Integramédica"
+    category_id: clinicas
+    aliases: ["Integramedica"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Bupa Chile"
+    riesgo_matching: bajo
+    marca_madre: bupa-chile
+  - brand_id: meds
+    name: "Meds"
+    category_id: clinicas
+    aliases: ["Clínica Meds", "Centro Médico Meds"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Meds"
+    riesgo_matching: alto
+  - brand_id: redsalud
+    name: "RedSalud"
+    category_id: clinicas
+    aliases: ["Red Salud", "Clínica RedSalud"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Cámara Chilena de la Construcción"
+    riesgo_matching: medio
+    marca_madre: cchc
+  - brand_id: uc-christus
+    name: "UC CHRISTUS"
+    category_id: clinicas
+    aliases: ["Red de Salud UC Christus", "Clínica UC", "UC Christus"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "PUC / Christus Health"
+    riesgo_matching: medio
+  - brand_id: vidaintegra
+    name: "Vidaintegra"
+    category_id: clinicas
+    aliases: ["Vida Integra"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Empresas Banmédica"
+    riesgo_matching: bajo
+    marca_madre: empresas-banmedica
+  - brand_id: clinica-sanatorio-aleman
+    name: "Clínica Sanatorio Alemán"
+    category_id: clinicas
+    aliases: ["Sanatorio Alemán", "Sanatorio Alemán de Concepción"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: clinica-ciudad-del-mar
+    name: "Clínica Ciudad del Mar"
+    category_id: clinicas
+    aliases: ["Ciudad del Mar"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Empresas Banmédica"
+    riesgo_matching: medio
+    marca_madre: empresas-banmedica
+  - brand_id: red-andes-salud
+    name: "Red Andes Salud"
+    category_id: clinicas
+    aliases: ["Andes Salud"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: clinica-andes-salud-concepcion
+    name: "Clínica Andes Salud Concepción"
+    category_id: clinicas
+    aliases: ["Andes Salud Concepción"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: clinica-andes-salud-puerto-montt
+    name: "Clínica Andes Salud Puerto Montt"
+    category_id: clinicas
+    aliases: ["Andes Salud Puerto Montt"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: clinica-puerto-montt
+    name: "Clínica Puerto Montt"
+    category_id: clinicas
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "ACHS"
+    riesgo_matching: medio
+    marca_madre: achs
+  - brand_id: palestino
+    name: "Club Deportivo Palestino"
+    category_id: clubes-futbol
+    aliases: ["Palestino"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Palestino"
+    riesgo_matching: medio
+  - brand_id: club-u-catolica
+    name: "Club Deportivo Universidad Católica"
+    category_id: clubes-futbol
+    aliases: ["Cruzados", "Universidad Católica fútbol", "La Cato", "Cruzados SADP", "Cruzados S.A.D.P.", "Club Universidad Católica", "CD Universidad Católica", "CDUC"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Cruzados SADP"
+    riesgo_matching: alto
+  - brand_id: club-u-de-chile
+    name: "Club Universidad de Chile"
+    category_id: clubes-futbol
+    aliases: ["Azul Azul", "La U", "CDUCH", "Universidad de Chile fútbol"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Azul Azul"
+    riesgo_matching: alto
+  - brand_id: colo-colo
+    name: "Colo-Colo"
+    category_id: clubes-futbol
+    aliases: ["Colo Colo", "Blanco y Negro", "ColoColo"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Blanco y Negro"
+    riesgo_matching: bajo
+  - brand_id: everton
+    name: "Everton de Viña del Mar"
+    category_id: clubes-futbol
+    aliases: ["Everton Chile", "Everton"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Everton"
+    riesgo_matching: alto
+  - brand_id: union-espanola
+    name: "Unión Española"
+    category_id: clubes-futbol
+    aliases: ["Union Espanola"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Unión Española"
+    riesgo_matching: medio
+  - brand_id: cognita-chile
+    name: "Cognita Chile"
+    category_ids: [colegios, grupos-holdings]
+    aliases: ["Red Cognita", "Cognita"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Cognita"
+    riesgo_matching: bajo
+  - brand_id: colegio-aleman-santiago
+    name: "Colegio Alemán de Santiago"
+    category_id: colegios
+    aliases: ["Deutsche Schule Santiago", "Colegio Alemán"]
+    segmento: B2C
+    # revisar: Probablemente corporación educacional sin fines de lucro; no verificado.
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "Colegio Alemán"
+    riesgo_matching: medio
+  - brand_id: manquecura
+    name: "Colegios Manquecura"
+    category_id: colegios
+    aliases: ["Manquecura"]
+    segmento: B2C
+    # revisar: Red de colegios particulares: puede tener fines de lucro. No verificado.
+    tipo_entidad: empresa
+    grupo: "Cognita"
+    riesgo_matching: bajo
+    marca_madre: cognita-chile
+  - brand_id: pumahue
+    name: "Colegios Pumahue"
+    category_id: colegios
+    aliases: ["Pumahue"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Cognita"
+    riesgo_matching: bajo
+    marca_madre: cognita-chile
+  - brand_id: greenland-school
+    name: "Greenland School"
+    category_id: colegios
+    aliases: ["Greenland"]
+    segmento: B2C
+    # revisar: Colegio particular pagado: puede tener fines de lucro. No verificado.
+    tipo_entidad: empresa
+    grupo: "Cognita"
+    riesgo_matching: medio
+    marca_madre: cognita-chile
+  - brand_id: santiago-college
+    name: "Santiago College"
+    category_id: colegios
+    aliases: []
+    segmento: B2C
+    # revisar: Probablemente fundación o corporación sin fines de lucro; no verificado.
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "Santiago College"
+    riesgo_matching: bajo
+  - brand_id: the-grange-school
+    name: "The Grange School"
+    category_id: colegios
+    aliases: ["Grange School", "The Grange"]
+    segmento: B2C
+    # revisar: Probablemente fundación sin fines de lucro; no verificado.
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "The Grange"
+    riesgo_matching: medio
+  - brand_id: abastible
+    name: "Abastible"
+    category_id: gas
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Grupo Angelini"
+    riesgo_matching: bajo
+    marca_madre: empresas-copec
+  - brand_id: aramco-chile
+    name: "Aramco"
+    category_id: estaciones-servicio
+    aliases: ["Aramco Chile", "Esmax", "Petrobras Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Saudi Aramco"
+    riesgo_matching: medio
+    marca_madre: saudi-aramco
+  - brand_id: copec
+    name: "Copec"
+    category_id: estaciones-servicio
+    aliases: ["Combustibles Copec"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Grupo Angelini"
+    riesgo_matching: medio
+    marca_madre: empresas-copec
+  - brand_id: gasco
+    name: "Gasco"
+    category_id: gas
+    aliases: ["Gasco GLP"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Grupo CGE"
+    riesgo_matching: bajo
+  - brand_id: lipigas
+    name: "Lipigas"
+    category_id: gas
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Lipigas"
+    riesgo_matching: bajo
+  - brand_id: metrogas
+    name: "Metrogas"
+    category_id: gas
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: gasvalpo
+    name: "GasValpo"
+    category_id: gas
+    aliases: ["Gas Valpo"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: gassur
+    name: "GasSur"
+    category_id: gas
+    aliases: ["Gas Sur"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: intergas
+    name: "Intergas"
+    category_id: gas
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: shell-chile
+    name: "Shell"
+    category_id: estaciones-servicio
+    aliases: ["Shell Chile", "Enex", "Empresas Enex"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Quiñenco"
+    riesgo_matching: medio
+    marca_madre: quinenco
+  - brand_id: petroprix
+    name: "Petroprix"
+    # Cadena española de bencineras de bajo costo, en Chile desde 2025
+    # (petroprix.cl).
+    category_id: estaciones-servicio
+    aliases: ["Petroprix Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: alsea-chile
+    name: "Alsea Chile"
+    category_ids: [comida-rapida, grupos-holdings]
+    aliases: ["Alsea"]
+    segmento: B2B2C
+    tipo_entidad: empresa
+    grupo: "Alsea"
+    riesgo_matching: bajo
+  - brand_id: burger-king-chile
+    name: "Burger King"
+    category_id: comida-rapida
+    aliases: ["BurgerKing"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Alsea"
+    riesgo_matching: bajo
+    marca_madre: alsea-chile
+  - brand_id: doggis
+    name: "Doggis"
+    category_id: comida-rapida
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Grupo Gastronómico"
+    riesgo_matching: bajo
+    marca_madre: grupo-gastronomico
+  - brand_id: dominos-chile
+    name: "Domino's"
+    category_id: comida-rapida
+    aliases: ["Dominos Pizza", "Domino's Pizza"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Alsea"
+    riesgo_matching: bajo
+    marca_madre: alsea-chile
+  - brand_id: juan-maestro
+    name: "Juan Maestro"
+    category_id: comida-rapida
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Grupo Gastronómico"
+    riesgo_matching: bajo
+    marca_madre: grupo-gastronomico
+  - brand_id: kfc-chile
+    name: "KFC"
+    category_id: comida-rapida
+    aliases: ["Kentucky Fried Chicken"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: little-caesars-chile
+    name: "Little Caesars"
+    category_id: comida-rapida
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: mcdonalds-chile
+    name: "McDonald's"
+    category_id: comida-rapida
+    aliases: ["McDonalds Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Arcos Dorados"
+    riesgo_matching: bajo
+    marca_madre: arcos-dorados
+  - brand_id: papa-johns-chile
+    name: "Papa John's"
+    category_id: comida-rapida
+    aliases: ["Papa Johns"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: starbucks-chile
+    name: "Starbucks"
+    category_id: comida-rapida
+    aliases: ["Starbucks Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Alsea"
+    riesgo_matching: bajo
+    marca_madre: alsea-chile
+  - brand_id: subway-chile
+    name: "Subway"
+    category_id: comida-rapida
+    aliases: ["Subway Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Subway"
+    riesgo_matching: medio
+  - brand_id: dunkin
+    name: "Dunkin'"
+    category_id: comida-rapida
+    aliases: ["Dunkin", "Dunkin' Donuts", "Dunkin Donuts"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: domino
+    name: "Dominó"
+    category_id: comida-rapida
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: pedro-juan-diego
+    name: "Pedro, Juan & Diego"
+    category_id: comida-rapida
+    aliases: ["Pedro Juan & Diego", "Pedro, Juan y Diego", "Pedro Juan y Diego"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: pollos-tarragona
+    name: "Pollos Tarragona"
+    category_id: comida-rapida
+    aliases: ["Tarragona"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: wendys
+    name: "Wendy's"
+    category_id: comida-rapida
+    aliases: ["Wendys"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: besalco
+    name: "Besalco"
+    category_id: construccion
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Besalco"
+    riesgo_matching: bajo
+  - brand_id: claro-vicuna-valenzuela
+    name: "Claro Vicuña Valenzuela"
+    category_id: construccion
+    aliases: ["CVV"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "CVV"
+    riesgo_matching: medio
+  - brand_id: echeverria-izquierdo
+    name: "Echeverría Izquierdo"
+    category_id: construccion
+    aliases: ["Echeverria Izquierdo", "EISA"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Echeverría Izquierdo"
+    riesgo_matching: bajo
+  - brand_id: moller-perez-cotapos
+    name: "Moller & Pérez-Cotapos"
+    category_id: construccion
+    aliases: ["Moller", "Moller y Perez-Cotapos", "MPC"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Moller"
+    riesgo_matching: medio
+  - brand_id: salfacorp
+    name: "Salfacorp"
+    category_id: construccion
+    aliases: ["Salfa", "Salfa Corp"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Salfacorp"
+    riesgo_matching: bajo
+  - brand_id: sigdo-koppers
+    name: "Sigdo Koppers"
+    category_id: construccion
+    aliases: ["Grupo Sigdo Koppers", "ICSK", "Ingeniería y Construcción Sigdo Koppers"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: sacyr-chile
+    name: "Sacyr Chile"
+    category_id: construccion
+    aliases: ["Sacyr"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: accenture-chile
+    name: "Accenture Chile"
+    category_id: consultoras-auditoras
+    aliases: ["Accenture"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Accenture"
+    riesgo_matching: bajo
+  - brand_id: bain-chile
+    name: "Bain & Company Chile"
+    category_id: consultoras-auditoras
+    aliases: ["Bain", "Bain Chile", "Bain & Company", "Bain and Company"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Bain"
+    riesgo_matching: medio
+  - brand_id: deloitte-chile
+    name: "Deloitte Chile"
+    category_id: consultoras-auditoras
+    aliases: ["Deloitte"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Deloitte"
+    riesgo_matching: bajo
+  - brand_id: ey-chile
+    name: "EY Chile"
+    category_id: consultoras-auditoras
+    aliases: ["EY", "Ernst & Young Chile", "Ernst & Young", "Ernst and Young", "Ernst&Young"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "EY"
+    riesgo_matching: medio
+  - brand_id: grant-thornton-chile
+    name: "Grant Thornton Chile"
+    category_id: consultoras-auditoras
+    aliases: ["Grant Thornton"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Grant Thornton"
+    riesgo_matching: bajo
+  - brand_id: kpmg-chile
+    name: "KPMG Chile"
+    category_id: consultoras-auditoras
+    aliases: ["KPMG"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "KPMG"
+    riesgo_matching: bajo
+  - brand_id: pwc-chile
+    name: "PwC Chile"
+    category_id: consultoras-auditoras
+    aliases: ["PwC", "PricewaterhouseCoopers Chile", "PricewaterhouseCoopers"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "PwC"
+    riesgo_matching: bajo
+  - brand_id: bdo
+    name: "BDO"
+    category_id: consultoras-auditoras
+    aliases: ["BDO Chile"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: rsm-chile
+    name: "RSM Chile"
+    category_id: consultoras-auditoras
+    aliases: ["RSM"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: bcg
+    name: "Boston Consulting Group"
+    category_id: consultoras-auditoras
+    aliases: ["BCG", "The Boston Consulting Group"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: mckinsey
+    name: "McKinsey & Company"
+    category_id: consultoras-auditoras
+    aliases: ["McKinsey", "McKinsey and Company", "McKinsey & Company Chile"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: matrix-consulting
+    name: "Matrix Consulting"
+    category_id: consultoras-auditoras
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: baker-tilly-chile
+    name: "Baker Tilly Chile"
+    category_id: consultoras-auditoras
+    aliases: ["Baker Tilly"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: blue-express
+    name: "Blue Express"
+    category_id: courier-logistica
+    aliases: ["BlueExpress"]
+    segmento: B2B2C
+    tipo_entidad: empresa
+    grupo: "Falabella"
+    riesgo_matching: bajo
+    marca_madre: grupo-falabella
+  - brand_id: chilexpress
+    name: "Chilexpress"
+    category_id: courier-logistica
+    aliases: []
+    segmento: B2B2C
+    tipo_entidad: empresa
+    grupo: "Chilexpress"
+    riesgo_matching: bajo
+  - brand_id: correos-de-chile
+    name: "Correos de Chile"
+    category_id: courier-logistica
+    aliases: ["CorreosChile", "Correos Chile"]
+    segmento: B2B2C
+    tipo_entidad: empresa_estatal
+    grupo: "Estado de Chile"
+    riesgo_matching: bajo
+  - brand_id: dhl-chile
+    name: "DHL Chile"
+    category_id: courier-logistica
+    aliases: ["DHL"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "DHL"
+    riesgo_matching: bajo
+  - brand_id: shipit
+    name: "Shipit"
+    category_id: courier-logistica
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: starken
+    name: "Starken"
+    category_id: courier-logistica
+    aliases: ["Starken Turbus"]
+    segmento: B2B2C
+    tipo_entidad: empresa
+    grupo: "Grupo Turbus"
+    riesgo_matching: bajo
+    marca_madre: grupo-turbus
+  - brand_id: fedex
+    name: "FedEx"
+    category_id: courier-logistica
+    aliases: ["Federal Express", "FedEx Express"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: ups
+    name: "UPS"
+    category_id: courier-logistica
+    aliases: ["United Parcel Service"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: enviame
+    name: "Envíame"
+    category_id: courier-logistica
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: 99minutos
+    name: "99minutos"
+    category_id: courier-logistica
+    aliases: ["99 minutos"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: shippify
+    name: "Shippify"
+    category_id: courier-logistica
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: didi-food
+    name: "DiDi Food"
+    category_id: delivery
+    aliases: ["DiDi Food Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "DiDi"
+    riesgo_matching: medio
+    marca_madre: didi
+  - brand_id: pedidosya
+    name: "PedidosYa"
+    category_id: delivery
+    aliases: ["Pedidos Ya"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Delivery Hero / SSW"
+    riesgo_matching: bajo
+  - brand_id: rappi
+    name: "Rappi"
+    category_id: delivery
+    aliases: ["Rappi Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Rappi"
+    riesgo_matching: bajo
+  - brand_id: uber-eats
+    name: "Uber Eats"
+    category_id: delivery
+    aliases: ["UberEats", "Uber Eats Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Uber"
+    riesgo_matching: bajo
+    marca_madre: uber
+  - brand_id: justo
+    name: "Justo"
+    category_id: delivery
+    aliases: ["Justo App", "Justo Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: adidas-chile
+    name: "Adidas"
+    category_id: deportes-calzado
+    aliases: ["Adidas Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Adidas"
+    riesgo_matching: bajo
+  - brand_id: decathlon-chile
+    name: "Decathlon"
+    category_id: deportes-calzado
+    aliases: ["Decathlon Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Decathlon"
+    riesgo_matching: bajo
+  - brand_id: nike-chile
+    name: "Nike"
+    category_id: deportes-calzado
+    aliases: ["Nike Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Nike"
+    riesgo_matching: bajo
+  - brand_id: patagonia-chile
+    name: "Patagonia"
+    category_id: deportes-calzado
+    aliases: ["Patagonia Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Patagonia"
+    riesgo_matching: alto
+  - brand_id: puma-chile
+    name: "Puma"
+    category_id: deportes-calzado
+    aliases: ["Puma Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Puma"
+    riesgo_matching: medio
+  - brand_id: reebok-chile
+    name: "Reebok"
+    category_id: deportes-calzado
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Authentic Brands"
+    riesgo_matching: bajo
+    marca_madre: authentic-brands
+  - brand_id: skechers-chile
+    name: "Skechers"
+    category_id: deportes-calzado
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Skechers"
+    riesgo_matching: bajo
+  - brand_id: sparta
+    name: "Sparta"
+    category_id: deportes-calzado
+    aliases: ["Tiendas Sparta"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Sparta"
+    riesgo_matching: alto
+  - brand_id: under-armour-chile
+    name: "Under Armour"
+    category_id: deportes-calzado
+    aliases: ["UnderArmour"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Under Armour"
+    riesgo_matching: bajo
+  - brand_id: new-balance
+    name: "New Balance"
+    category_id: deportes-calzado
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: asics
+    name: "Asics"
+    category_id: deportes-calzado
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: the-north-face
+    name: "The North Face"
+    category_id: deportes-calzado
+    aliases: ["North Face"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: aliexpress
+    name: "AliExpress"
+    category_id: ecommerce
+    aliases: ["Ali Express"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Alibaba"
+    riesgo_matching: bajo
+    marca_madre: alibaba
+  - brand_id: amazon-chile
+    name: "Amazon"
+    category_id: ecommerce
+    aliases: ["Amazon Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Amazon"
+    riesgo_matching: medio
+  - brand_id: buscalibre
+    name: "Buscalibre"
+    category_id: ecommerce
+    # Su dominio oficial es buscalibre.cl; las IA escriben «BuscaLibre.com».
+    aliases: ["Buscalibre Chile", "BuscaLibre.com"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: mercado-libre
+    name: "Mercado Libre"
+    category_ids: [ecommerce, grupos-holdings]
+    aliases: ["MercadoLibre", "Meli", "Mercado Libre Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "MercadoLibre"
+    riesgo_matching: bajo
+  - brand_id: shein
+    name: "Shein"
+    category_id: ecommerce
+    aliases: ["Shein Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Shein"
+    riesgo_matching: bajo
+  - brand_id: temu
+    name: "Temu"
+    category_id: ecommerce
+    aliases: ["Temu Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "PDD"
+    riesgo_matching: bajo
+    marca_madre: pdd
+  - brand_id: aiep
+    name: "AIEP"
+    category_id: educacion-tecnica
+    aliases: ["Instituto AIEP"]
+    segmento: B2C
+    # revisar: IP: puede ser sociedad con fines de lucro (la Ley 21.091 obliga a dejar el lucro solo a los adscritos a gratuidad). Vinculado a la UNAB. No lo pude verificar.
+    tipo_entidad: empresa
+    grupo: "Red Laureate"
+    riesgo_matching: bajo
+    marca_madre: fundacion-educacion-y-cultura
+  - brand_id: duoc-uc
+    name: "Duoc UC"
+    category_id: educacion-tecnica
+    aliases: ["Duoc"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "Fundación Duoc UC"
+    riesgo_matching: bajo
+    marca_madre: uc
+  - brand_id: inacap
+    name: "Inacap"
+    category_id: educacion-tecnica
+    aliases: ["Universidad Tecnológica de Chile INACAP"]
+    segmento: B2C
+    # revisar: Se presenta como corporación sin fines de lucro; falta verificar la forma jurídica del IP y del CFT.
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "Inacap"
+    riesgo_matching: bajo
+  # Rubros eléctricos: «Energía eléctrica» se
+  # separa en distribución, generación y transmisión. Las marcas nuevas son
+  # las que en noviembre aparecen en 3 o más respuestas de rubro y en 2 o más
+  # IA (evidencia en _archivo/segunlaia/rubros-electricos-2026-12-03).
+  # --- Distribuidoras eléctricas ---
+  - brand_id: cge
+    name: "CGE"
+    # También en transmisión: «CGE Transmisión» (9 respuestas, 4 IA).
+    category_ids: [distribucion-electrica, transmision-electrica]
+    aliases: ["Compañía General de Electricidad"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "State Grid"
+    riesgo_matching: medio
+    marca_madre: state-grid
+  - brand_id: chilquinta
+    name: "Chilquinta Energía"
+    category_id: distribucion-electrica
+    # Edecsa (Energía de Casablanca) es parte de Chilquinta.
+    aliases: ["Chilquinta", "Edecsa"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "State Grid"
+    riesgo_matching: bajo
+    marca_madre: state-grid
+  - brand_id: enel-chile
+    name: "Enel Chile"
+    # Una sola marca en dos rubros; la principal (la primera) decide la
+    # redacción de sus preguntas de marca.
+    category_ids: [distribucion-electrica, generacion-electrica]
+    aliases: ["Enel", "Enel Distribución", "Enel Distribución Chile",
+              "Enel Generación", "Enel Green Power"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Enel"
+    riesgo_matching: bajo
+  - brand_id: saesa
+    name: "Grupo Saesa"
+    category_ids: [distribucion-electrica, grupos-holdings]
+    aliases: ["Saesa", "Frontel", "Luz Osorno", "Edelaysén"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Alberta Inv. / AIMCo"
+    riesgo_matching: bajo
+  - brand_id: eepa
+    name: "Empresa Eléctrica Puente Alto"
+    category_id: distribucion-electrica
+    aliases: ["EEPA"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  # Cooperativas eléctricas: sin fines de lucro, como Coopeuch; Emelca y
+  # Til Til, empresa.
+  - brand_id: coopelan
+    name: "Coopelan"
+    category_id: distribucion-electrica
+    aliases: ["Cooperativa Eléctrica Los Ángeles"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    riesgo_matching: bajo
+  - brand_id: cec-curico
+    name: "Cooperativa Eléctrica Curicó"
+    category_id: distribucion-electrica
+    aliases: ["CEC", "CEC Curicó", "Cooperativa Eléctrica de Curicó",
+              "Cooperativa de Curicó"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    riesgo_matching: medio
+  - brand_id: edelmag
+    name: "Edelmag"
+    category_id: distribucion-electrica
+    aliases: ["Empresa Eléctrica de Magallanes"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "State Grid"
+    riesgo_matching: bajo
+    marca_madre: state-grid
+  - brand_id: copelec
+    name: "Copelec"
+    category_id: distribucion-electrica
+    aliases: ["Cooperativa Eléctrica Chillán", "Cooperativa Eléctrica de Chillán",
+              "Cooperativa de Chillán"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    riesgo_matching: bajo
+  - brand_id: emelca
+    name: "Emelca"
+    category_id: distribucion-electrica
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: codiner
+    name: "Codiner"
+    category_id: distribucion-electrica
+    aliases: []
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    riesgo_matching: bajo
+  - brand_id: coelcha
+    name: "Coelcha"
+    category_id: distribucion-electrica
+    aliases: []
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    riesgo_matching: bajo
+  - brand_id: cooprel
+    name: "Cooprel"
+    category_id: distribucion-electrica
+    aliases: []
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    riesgo_matching: bajo
+  - brand_id: til-til
+    name: "Empresa Eléctrica Til Til"
+    category_id: distribucion-electrica
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  # --- Generadoras eléctricas (Enel Chile está arriba) ---
+  - brand_id: aes-andes
+    name: "AES Andes"
+    category_id: generacion-electrica
+    aliases: ["AES Gener", "AES Chile"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "AES"
+    riesgo_matching: bajo
+    marca_madre: aes
+  - brand_id: colbun
+    name: "Colbún"
+    category_id: generacion-electrica
+    aliases: ["Colbun", "Colbún S.A."]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Grupo Matte"
+    riesgo_matching: bajo
+    marca_madre: grupo-matte
+  - brand_id: engie-chile
+    name: "Engie Chile"
+    category_id: generacion-electrica
+    aliases: ["Engie"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Engie"
+    riesgo_matching: bajo
+  - brand_id: statkraft
+    name: "Statkraft"
+    category_id: generacion-electrica
+    aliases: ["Statkraft Chile"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: acciona-energia
+    name: "Acciona Energía"
+    category_id: generacion-electrica
+    aliases: ["Acciona Energía Chile"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: pacific-hydro
+    name: "Pacific Hydro"
+    category_id: generacion-electrica
+    aliases: ["Pacific Hydro Chile"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: gpg
+    name: "GPG"
+    category_id: generacion-electrica
+    aliases: ["Global Power Generation"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: electrica-caren
+    name: "Eléctrica Carén"
+    category_id: generacion-electrica
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  # --- Transmisoras eléctricas (CGE está arriba) ---
+  - brand_id: transelec
+    name: "Transelec"
+    category_id: transmision-electrica
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "China Southern Power Grid"
+    riesgo_matching: bajo
+    marca_madre: china-southern-power-grid
+  - brand_id: isa-interchile
+    name: "ISA Interchile"
+    category_id: transmision-electrica
+    aliases: ["Interchile"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: celeo-redes
+    name: "Celeo Redes"
+    category_id: transmision-electrica
+    aliases: ["Celeo Redes Chile"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: transmisora-electrica-del-norte
+    name: "Transmisora Eléctrica del Norte"
+    category_id: transmision-electrica
+    # «TEN» suelto no es alias: es un verbo en español.
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: barros-errazuriz
+    name: "Barros & Errázuriz"
+    category_id: estudios-abogados
+    aliases: ["Barros y Errázuriz", "BAE"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Barros & Errázuriz"
+    riesgo_matching: bajo
+  - brand_id: carey
+    name: "Carey"
+    category_id: estudios-abogados
+    aliases: ["Carey y Cía", "Carey y Compañía"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Carey"
+    riesgo_matching: alto
+  - brand_id: cariola
+    name: "Cariola Díez Pérez-Cotapos"
+    category_id: estudios-abogados
+    aliases: ["Cariola", "Cariola Diez Perez-Cotapos"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Cariola"
+    riesgo_matching: bajo
+  - brand_id: claro-y-cia
+    name: "Claro y Cía"
+    category_id: estudios-abogados
+    aliases: ["Claro & Cía", "Claro y Compañía"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Claro y Cía"
+    riesgo_matching: alto
+  - brand_id: morales-y-besa
+    name: "Morales y Besa"
+    category_id: estudios-abogados
+    aliases: ["Morales & Besa", "SCLB"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Morales y Besa"
+    riesgo_matching: bajo
+  - brand_id: prieto-abogados
+    name: "Prieto Abogados"
+    category_id: estudios-abogados
+    aliases: ["Prieto y Cía", "Prieto"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Prieto"
+    riesgo_matching: medio
+  - brand_id: ppu
+    name: "Philippi Prietocarrizosa Ferrero DU & Uría"
+    category_id: estudios-abogados
+    aliases: ["PPU", "Philippi Prietocarrizosa Ferrero DU y Uría", "Philippi Prietocarrizosa"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: ferradanehme
+    name: "FerradaNehme"
+    category_id: estudios-abogados
+    aliases: ["Ferrada Nehme"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: guerrero-olivos
+    name: "Guerrero Olivos"
+    category_id: estudios-abogados
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: bofill-mir
+    name: "Bofill Mir Abogados"
+    category_id: estudios-abogados
+    aliases: ["Bofill Mir", "Bofill Mir & Álvarez Jana", "Bofill Mir y Álvarez Jana"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: dla-piper-chile
+    name: "DLA Piper Chile"
+    category_id: estudios-abogados
+    aliases: ["DLA Piper"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: gutierrez-waugh-jimeno-asenjo
+    name: "Gutiérrez, Waugh, Jimeno & Asenjo"
+    category_id: estudios-abogados
+    aliases: ["Gutiérrez, Waugh, Jimeno y Asenjo"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: garrigues-chile
+    name: "Garrigues Chile"
+    category_id: estudios-abogados
+    aliases: ["Garrigues"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: pellegrini-rencoret
+    name: "Pellegrini & Rencoret"
+    category_id: estudios-abogados
+    aliases: ["Pellegrini y Rencoret"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: cms-carey-allende
+    name: "CMS Carey & Allende"
+    category_id: estudios-abogados
+    aliases: ["CMS Carey y Allende"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: baker-mckenzie-chile
+    name: "Baker McKenzie Chile"
+    category_id: estudios-abogados
+    aliases: ["Baker McKenzie"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: ortuzar-vergara-boetsch
+    name: "Ortúzar, Vergara & Boetsch"
+    category_id: estudios-abogados
+    aliases: ["Ortúzar, Vergara y Boetsch"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: abbott-chile
+    name: "Abbott"
+    category_id: farmaceuticas
+    aliases: ["Abbott Chile", "Abbott Laboratories"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Abbott"
+    riesgo_matching: medio
+  - brand_id: laboratorio-chile
+    name: "Laboratorio Chile"
+    category_id: farmaceuticas
+    aliases: ["Laboratorio Chile Teva", "Teva Chile", "Laboratorios Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Teva"
+    riesgo_matching: medio
+    marca_madre: teva
+  - brand_id: laboratorio-maver
+    name: "Laboratorio Maver"
+    category_id: farmaceuticas
+    aliases: ["Maver"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Maver"
+    riesgo_matching: medio
+  - brand_id: pfizer-chile
+    name: "Pfizer"
+    category_id: farmaceuticas
+    aliases: ["Pfizer Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Pfizer"
+    riesgo_matching: bajo
+  - brand_id: saval
+    name: "Saval"
+    category_id: farmaceuticas
+    aliases: ["Laboratorio Saval"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Saval"
+    riesgo_matching: bajo
+  - brand_id: laboratorios-andromaco
+    name: "Laboratorios Andrómaco"
+    category_id: farmaceuticas
+    aliases: ["Andrómaco", "Laboratorio Andrómaco", "Empresas Andrómaco"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: roche
+    name: "Roche"
+    category_id: farmaceuticas
+    aliases: ["Roche Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: laboratorio-bago
+    name: "Laboratorio Bagó"
+    category_id: farmaceuticas
+    aliases: ["Bagó", "Laboratorios Bagó", "Laboratorio Bagó de Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: bayer
+    name: "Bayer"
+    category_id: farmaceuticas
+    aliases: ["Bayer Chile", "Bayer S.A."]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: gsk
+    name: "GSK"
+    category_id: farmaceuticas
+    aliases: ["GlaxoSmithKline"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: novartis
+    name: "Novartis"
+    category_id: farmaceuticas
+    aliases: ["Novartis Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: sanofi
+    name: "Sanofi"
+    category_id: farmaceuticas
+    aliases: ["Sanofi-Aventis"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: astrazeneca
+    name: "AstraZeneca"
+    category_id: farmaceuticas
+    aliases: ["Astra Zeneca"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: laboratorio-pasteur
+    name: "Laboratorio Pasteur"
+    category_id: farmaceuticas
+    aliases: ["Laboratorios Pasteur"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: eurofarma
+    name: "Eurofarma"
+    category_id: farmaceuticas
+    aliases: ["Eurofarma Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: grunenthal
+    name: "Grünenthal"
+    category_id: farmaceuticas
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: novo-nordisk
+    name: "Novo Nordisk"
+    category_id: farmaceuticas
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: msd
+    name: "MSD"
+    category_id: farmaceuticas
+    aliases: ["Merck Sharp & Dohme", "Merck Sharp and Dohme", "Merck & Co", "Merck and Co"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: merck
+    name: "Merck"
+    category_id: farmaceuticas
+    aliases: ["Merck S.A., Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: laboratorio-biosano
+    name: "Laboratorio Biosano"
+    category_id: farmaceuticas
+    aliases: ["Biosano", "Laboratorios Biosano"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: megalabs
+    name: "Megalabs"
+    category_id: farmaceuticas
+    aliases: ["Megalabs Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: mintlab
+    name: "Mintlab"
+    category_id: farmaceuticas
+    aliases: ["Laboratorios Mintlab"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: cruz-verde
+    name: "Cruz Verde"
+    category_id: farmacias
+    aliases: ["Farmacias Cruz Verde"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "SIN / Femsa"
+    riesgo_matching: bajo
+  - brand_id: dr-simi
+    name: "Dr. Simi"
+    category_id: farmacias
+    aliases: ["Farmacias Dr. Simi", "Doctor Simi", "Farmacias Similares", "Dr Simi", "Dr.Simi"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Grupo Por un País Mejor"
+    riesgo_matching: bajo
+  - brand_id: farmacias-ahumada
+    name: "Farmacias Ahumada"
+    category_id: farmacias
+    aliases: ["Ahumada", "FASA"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "LarrainVial"
+    riesgo_matching: medio
+    marca_madre: larrainvial
+  - brand_id: farmacias-knop
+    name: "Farmacias Knop"
+    category_id: farmacias
+    aliases: ["Knop", "Laboratorios Knop"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Knop"
+    riesgo_matching: bajo
+  - brand_id: maicao
+    name: "Maicao"
+    category_id: farmacias
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Maicao"
+    riesgo_matching: bajo
+  - brand_id: salcobrand
+    name: "Salcobrand"
+    category_id: farmacias
+    aliases: ["Farmacias Salcobrand", "SB"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Grupo Yarur"
+    riesgo_matching: bajo
+  - brand_id: redfarma
+    name: "Redfarma"
+    category_id: farmacias
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: eco-farmacias
+    name: "Eco Farmacias"
+    category_id: farmacias
+    aliases: ["Ecofarmacias", "Eco Farmacia"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: farmacias-belen
+    name: "Farmacias Belén"
+    category_id: farmacias
+    aliases: ["Farmacia Belén"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: farmacias-la-rebaja
+    name: "Farmacias La Rebaja"
+    category_id: farmacias
+    aliases: ["La Rebaja", "Farmacia La Rebaja"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: fintual
+    name: "Fintual"
+    category_id: fintech
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: getnet
+    name: "Getnet"
+    category_id: medios-pago
+    aliases: ["Getnet Chile"]
+    segmento: B2B2C
+    tipo_entidad: empresa
+    grupo: "Santander"
+    riesgo_matching: medio
+    marca_madre: santander-chile
+  - brand_id: global66
+    name: "Global66"
+    category_id: fintech
+    aliases: ["Global 66"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: khipu
+    name: "Khipu"
+    category_id: medios-pago
+    aliases: []
+    segmento: B2B2C
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: klap
+    name: "Klap"
+    category_id: medios-pago
+    aliases: ["Multicaja"]
+    segmento: B2B2C
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: kushki-chile
+    name: "Kushki"
+    category_id: medios-pago
+    aliases: ["Kushki Chile"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Kushki"
+    riesgo_matching: bajo
+  - brand_id: machbank
+    name: "MACHBANK"
+    category_id: fintech
+    aliases: ["MACH", "Mach Bci", "Somos Mach"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Bci"
+    riesgo_matching: medio
+    marca_madre: bci
+  - brand_id: mastercard-chile
+    name: "Mastercard"
+    category_id: medios-pago
+    aliases: ["Master Card"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Mastercard"
+    riesgo_matching: bajo
+  - brand_id: mercado-pago
+    name: "Mercado Pago"
+    category_id: medios-pago
+    aliases: ["MercadoPago"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "MercadoLibre"
+    riesgo_matching: bajo
+    marca_madre: mercado-libre
+  - brand_id: racional
+    name: "Racional"
+    category_id: fintech
+    aliases: ["Racional Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: sencillito
+    name: "Sencillito"
+    category_id: medios-pago
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Sencillito"
+    riesgo_matching: bajo
+  - brand_id: sumup
+    name: "SumUp"
+    category_id: medios-pago
+    aliases: ["Sumup Chile"]
+    segmento: B2B2C
+    tipo_entidad: empresa
+    grupo: "SumUp"
+    riesgo_matching: bajo
+  - brand_id: tenpo
+    name: "Tenpo"
+    category_id: fintech
+    aliases: ["Tenpo Bank", "Tenpo Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Credicorp"
+    riesgo_matching: bajo
+    marca_madre: credicorp-capital
+  - brand_id: toku
+    name: "Toku"
+    category_id: medios-pago
+    aliases: ["Toku Chile"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: transbank
+    name: "Transbank"
+    category_id: medios-pago
+    aliases: ["Webpay", "Webpay Plus", "Redcompra"]
+    segmento: B2B2C
+    tipo_entidad: empresa
+    grupo: "Bancos"
+    riesgo_matching: bajo
+  - brand_id: unired
+    name: "Unired"
+    category_id: medios-pago
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Unired"
+    riesgo_matching: medio
+  - brand_id: visa-chile
+    name: "Visa"
+    category_id: medios-pago
+    aliases: ["Visa Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Visa"
+    riesgo_matching: bajo
+  - brand_id: flow
+    name: "Flow"
+    category_ids: [medios-pago, fintech]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: bci-pagos
+    name: "Bci Pagos"
+    category_id: medios-pago
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Bci"
+    riesgo_matching: bajo
+    marca_madre: bci
+  - brand_id: fintoc
+    name: "Fintoc"
+    category_id: medios-pago
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: payku
+    name: "Payku"
+    category_id: medios-pago
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: xepelin
+    name: "Xepelin"
+    category_id: fintech
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: cumplo
+    name: "Cumplo"
+    category_id: fintech
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: arauco
+    name: "Arauco"
+    category_id: forestal-celulosa
+    aliases: ["Celulosa Arauco", "Celulosa Arauco y Constitución"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Grupo Angelini"
+    riesgo_matching: medio
+    marca_madre: empresas-copec
+  - brand_id: cmpc
+    name: "CMPC"
+    category_id: forestal-celulosa
+    aliases: ["Empresas CMPC", "Papelera", "Forestal Mininco"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Grupo Matte"
+    riesgo_matching: bajo
+    marca_madre: grupo-matte
+  - brand_id: masisa
+    name: "Masisa"
+    category_id: forestal-celulosa
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Masisa"
+    riesgo_matching: bajo
+  - brand_id: ameris
+    name: "Ameris Capital"
+    category_id: gestion-inversiones
+    aliases: ["Ameris"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Ameris"
+    riesgo_matching: bajo
+  - brand_id: bice-inversiones
+    name: "BICE Inversiones"
+    category_id: gestion-inversiones
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Grupo Matte"
+    riesgo_matching: medio
+    marca_madre: grupo-matte
+  - brand_id: btg-pactual-chile
+    name: "BTG Pactual Chile"
+    category_id: gestion-inversiones
+    aliases: ["BTG Pactual", "BTG"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "BTG Pactual"
+    riesgo_matching: bajo
+  - brand_id: banchile-inversiones
+    name: "Banchile Inversiones"
+    category_id: gestion-inversiones
+    aliases: ["Banchile"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Banco de Chile"
+    riesgo_matching: bajo
+    marca_madre: banco-de-chile
+  - brand_id: credicorp-capital
+    name: "Credicorp Capital"
+    category_ids: [gestion-inversiones, grupos-holdings]
+    aliases: ["Credicorp"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Credicorp"
+    riesgo_matching: bajo
+  - brand_id: falcom
+    name: "Falcom Capital"
+    category_id: gestion-inversiones
+    aliases: ["Falcom"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Falcom"
+    riesgo_matching: bajo
+  - brand_id: larrainvial
+    name: "LarrainVial"
+    category_ids: [gestion-inversiones, grupos-holdings]
+    aliases: ["Larraín Vial", "Larrain Vial"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "LarrainVial"
+    riesgo_matching: bajo
+  - brand_id: sartor
+    name: "Sartor Finance Group"
+    category_id: gestion-inversiones
+    aliases: ["Sartor"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Sartor"
+    riesgo_matching: medio
+  - brand_id: moneda
+    name: "Moneda"
+    category_id: gestion-inversiones
+    aliases: ["Moneda Asset Management", "Moneda AGF", "Moneda Patria", "Moneda Corredores de Bolsa"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: renta-4
+    name: "Renta 4"
+    category_id: gestion-inversiones
+    aliases: ["Renta 4 Chile", "Renta4", "Renta 4 Corredores de Bolsa"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: soyfocus
+    name: "SoyFocus"
+    category_id: gestion-inversiones
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: vector-capital
+    name: "Vector Capital"
+    category_id: gestion-inversiones
+    aliases: ["Vector Trade"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: tanner
+    name: "Tanner"
+    category_id: gestion-inversiones
+    aliases: ["Tanner Corredores de Bolsa", "Tanner Servicios Financieros"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: santander-asset-management
+    name: "Santander Asset Management"
+    category_id: gestion-inversiones
+    aliases: ["Santander AGF", "Santander Asset Management AGF"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Santander"
+    riesgo_matching: bajo
+    marca_madre: santander-chile
+  - brand_id: bci-asset-management
+    name: "Bci Asset Management"
+    category_id: gestion-inversiones
+    aliases: ["Bci AGF", "Bci Asset Management AGF"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Bci"
+    riesgo_matching: bajo
+    marca_madre: bci
+  - brand_id: o2fit
+    name: "O2 Fit"
+    category_id: gimnasios
+    aliases: ["O2Fit", "Gimnasio O2"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "O2"
+    riesgo_matching: medio
+  - brand_id: smart-fit
+    name: "Smart Fit"
+    category_id: gimnasios
+    aliases: ["SmartFit"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Smart Fit"
+    riesgo_matching: bajo
+  - brand_id: sportlife
+    name: "Sportlife"
+    category_id: gimnasios
+    aliases: ["Sport Life"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Sportlife"
+    riesgo_matching: bajo
+  - brand_id: pacific-fitness
+    name: "Pacific Fitness"
+    category_id: gimnasios
+    aliases: ["Pacific", "Gimnasios Pacific"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: energy
+    name: "Energy"
+    category_id: gimnasios
+    aliases: ["Energy Club", "Energy Fitness", "Energy Fitness Club", "Energy Fitness Clubs"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: mindfit
+    name: "Mindfit"
+    category_id: gimnasios
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: youtopia
+    name: "Youtopia"
+    category_id: gimnasios
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: upgrade
+    name: "Upgrade"
+    category_id: gimnasios
+    aliases: ["Gimnasios Upgrade"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: abif
+    name: "ABIF"
+    category_id: gremios-asociaciones
+    aliases: ["Asociación de Bancos e Instituciones Financieras"]
+    segmento: B2B
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "ABIF"
+    riesgo_matching: bajo
+  - brand_id: ag-cajas
+    name: "Asociación Gremial de Cajas de Compensación"
+    category_id: gremios-asociaciones
+    aliases: ["AG Cajas", "Cajas de Compensación AG", "Cajas de Chile A.G.", "Cajas de Chile AG", "Cajas de Chile"]
+    segmento: B2B
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "AG Cajas"
+    riesgo_matching: medio
+  - brand_id: aach
+    name: "Asociación de Aseguradores de Chile"
+    category_id: gremios-asociaciones
+    aliases: ["AACH", "Asociacion de Aseguradores"]
+    segmento: B2B
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "AACH"
+    riesgo_matching: bajo
+  - brand_id: cpc
+    name: "CPC"
+    category_id: gremios-asociaciones
+    aliases: ["Confederación de la Producción y del Comercio"]
+    segmento: B2B
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "CPC"
+    riesgo_matching: alto
+  - brand_id: cchc
+    name: "Cámara Chilena de la Construcción"
+    category_ids: [gremios-asociaciones, grupos-holdings]
+    aliases: ["CChC", "Camara Chilena de la Construccion"]
+    segmento: B2B
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "CChC"
+    riesgo_matching: bajo
+  - brand_id: icare
+    name: "ICARE"
+    category_id: gremios-asociaciones
+    aliases: ["Instituto Chileno de Administración Racional de Empresas"]
+    segmento: B2B
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "ICARE"
+    riesgo_matching: bajo
+  - brand_id: sofofa
+    name: "SOFOFA"
+    category_id: gremios-asociaciones
+    aliases: ["Sociedad de Fomento Fabril"]
+    segmento: B2B
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "SOFOFA"
+    riesgo_matching: bajo
+  - brand_id: sonami
+    name: "Sonami"
+    category_id: gremios-asociaciones
+    aliases: ["Sociedad Nacional de Minería"]
+    segmento: B2B
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "Sonami"
+    riesgo_matching: bajo
+  - brand_id: cnc
+    name: "Cámara Nacional de Comercio, Servicios y Turismo"
+    category_id: gremios-asociaciones
+    aliases: ["CNC", "Cámara Nacional de Comercio", "Cámara Nacional de Comercio, Servicios y Turismo de Chile"]
+    segmento: B2B
+    tipo_entidad: sin_fines_de_lucro
+    riesgo_matching: medio
+  - brand_id: sna
+    name: "Sociedad Nacional de Agricultura"
+    category_id: gremios-asociaciones
+    aliases: ["SNA"]
+    segmento: B2B
+    tipo_entidad: sin_fines_de_lucro
+    riesgo_matching: medio
+  - brand_id: ccs
+    name: "Cámara de Comercio de Santiago"
+    category_id: gremios-asociaciones
+    aliases: ["CCS"]
+    segmento: B2B
+    tipo_entidad: sin_fines_de_lucro
+    riesgo_matching: medio
+  - brand_id: salmonchile
+    name: "SalmonChile"
+    category_id: gremios-asociaciones
+    aliases: ["Salmon Chile", "Asociación de la Industria del Salmón de Chile"]
+    segmento: B2B
+    tipo_entidad: sin_fines_de_lucro
+    riesgo_matching: alto
+  - brand_id: conapyme
+    name: "CONAPYME"
+    category_id: gremios-asociaciones
+    aliases: ["Confederación Nacional de la Micro, Pequeña y Mediana Empresa"]
+    segmento: B2B
+    tipo_entidad: sin_fines_de_lucro
+    riesgo_matching: bajo
+  - brand_id: multigremial-nacional
+    name: "Multigremial Nacional de Emprendedores"
+    category_id: gremios-asociaciones
+    aliases: ["Multigremial Nacional"]
+    segmento: B2B
+    tipo_entidad: sin_fines_de_lucro
+    riesgo_matching: bajo
+  - brand_id: asech
+    name: "Asociación de Emprendedores de Chile"
+    category_id: gremios-asociaciones
+    aliases: ["ASECH"]
+    segmento: B2B
+    tipo_entidad: sin_fines_de_lucro
+    riesgo_matching: bajo
+  - brand_id: consejo-minero
+    name: "Consejo Minero"
+    category_id: gremios-asociaciones
+    aliases: []
+    segmento: B2B
+    tipo_entidad: sin_fines_de_lucro
+    riesgo_matching: alto
+  - brand_id: generadoras-de-chile
+    name: "Generadoras de Chile"
+    category_id: gremios-asociaciones
+    aliases: []
+    segmento: B2B
+    tipo_entidad: sin_fines_de_lucro
+    riesgo_matching: alto
+  - brand_id: asimet
+    name: "ASIMET"
+    category_id: gremios-asociaciones
+    aliases: ["Asociación de Industrias Metalúrgicas y Metalmecánicas"]
+    segmento: B2B
+    tipo_entidad: sin_fines_de_lucro
+    riesgo_matching: bajo
+  - brand_id: amcham-chile
+    name: "AmCham Chile"
+    category_id: gremios-asociaciones
+    aliases: ["AmCham", "Cámara Chileno-Norteamericana de Comercio"]
+    segmento: B2B
+    tipo_entidad: sin_fines_de_lucro
+    riesgo_matching: bajo
+  - brand_id: fedetur
+    name: "FEDETUR"
+    category_id: gremios-asociaciones
+    aliases: ["Federación de Empresas de Turismo de Chile"]
+    segmento: B2B
+    tipo_entidad: sin_fines_de_lucro
+    riesgo_matching: bajo
+  - brand_id: asociacion-de-afp
+    name: "Asociación de AFP"
+    category_id: gremios-asociaciones
+    aliases: ["Asociación de AFP de Chile", "Asociación Gremial de AFP"]
+    segmento: B2B
+    tipo_entidad: sin_fines_de_lucro
+    riesgo_matching: bajo
+  - brand_id: sonapesca
+    name: "SONAPESCA"
+    category_id: gremios-asociaciones
+    aliases: ["Sociedad Nacional de Pesca"]
+    segmento: B2B
+    tipo_entidad: sin_fines_de_lucro
+    riesgo_matching: bajo
+  - brand_id: fedefruta
+    name: "FEDEFRUTA"
+    category_id: gremios-asociaciones
+    aliases: ["Federación de Productores de Frutas de Chile"]
+    segmento: B2B
+    tipo_entidad: sin_fines_de_lucro
+    riesgo_matching: bajo
+  - brand_id: vinos-de-chile
+    name: "Vinos de Chile"
+    category_id: gremios-asociaciones
+    aliases: ["Vinos de Chile A.G."]
+    segmento: B2B
+    tipo_entidad: sin_fines_de_lucro
+    riesgo_matching: alto
+  - brand_id: cocha
+    name: "Cocha"
+    category_id: hoteles-turismo
+    aliases: ["Turismo Cocha", "Cocha Viajes"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Cocha"
+    riesgo_matching: bajo
+  - brand_id: despegar
+    name: "Despegar"
+    category_id: hoteles-turismo
+    aliases: ["Despegar.com"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Despegar"
+    riesgo_matching: bajo
+  - brand_id: explora
+    name: "Explora"
+    category_id: hoteles-turismo
+    aliases: ["Explora Hoteles", "Explora Lodges"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Explora"
+    riesgo_matching: alto
+  - brand_id: w-santiago
+    name: "Hotel W Santiago"
+    category_id: hoteles-turismo
+    aliases: ["W Santiago", "Hotel W", "W Hotel Santiago", "W Santiago Hotel"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Marriott"
+    riesgo_matching: medio
+    marca_madre: marriott
+  - brand_id: cumbres
+    name: "Hoteles Cumbres"
+    category_id: hoteles-turismo
+    aliases: ["Hotel Cumbres", "Cumbres"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Cumbres"
+    riesgo_matching: medio
+  - brand_id: diego-de-almagro
+    name: "Hoteles Diego de Almagro"
+    category_id: hoteles-turismo
+    aliases: ["Diego de Almagro"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Diego de Almagro"
+    riesgo_matching: alto
+  - brand_id: aconcagua
+    name: "Aconcagua"
+    category_id: inmobiliarias
+    aliases: ["Inmobiliaria Aconcagua"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Grupo Aconcagua"
+    riesgo_matching: alto
+  - brand_id: almagro
+    name: "Almagro"
+    category_id: inmobiliarias
+    aliases: ["Inmobiliaria Almagro"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Socovesa"
+    riesgo_matching: medio
+    marca_madre: socovesa
+  - brand_id: fundamenta
+    name: "Fundamenta"
+    category_id: inmobiliarias
+    aliases: ["Inmobiliaria Fundamenta"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Fundamenta"
+    riesgo_matching: medio
+  - brand_id: manquehue
+    name: "Manquehue"
+    category_id: inmobiliarias
+    aliases: ["Inmobiliaria Manquehue"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Manquehue"
+    riesgo_matching: alto
+  - brand_id: paz-corp
+    name: "PazCorp"
+    category_id: inmobiliarias
+    aliases: ["Paz Corp", "Inmobiliaria Paz"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "PazCorp"
+    riesgo_matching: medio
+  - brand_id: socovesa
+    name: "Socovesa"
+    category_ids: [inmobiliarias, grupos-holdings]
+    aliases: ["Empresas Socovesa"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Socovesa"
+    riesgo_matching: bajo
+  - brand_id: siena
+    name: "Siena"
+    category_id: inmobiliarias
+    aliases: ["Siena Inmobiliaria", "Inmobiliaria Siena"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: inmobiliaria-actual
+    name: "Inmobiliaria Actual"
+    category_id: inmobiliarias
+    aliases: ["Actual", "Actual Inmobiliaria", "Actualcorp"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: leben
+    name: "Leben"
+    category_id: inmobiliarias
+    aliases: ["Leben Grupo Inmobiliario", "Inmobiliaria Leben", "Leben Inmobiliaria"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: py-inmobiliaria
+    name: "PY Inmobiliaria"
+    category_id: inmobiliarias
+    aliases: ["PY", "Inmobiliaria PY"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: gespania
+    name: "Gespania"
+    category_id: inmobiliarias
+    aliases: ["Inmobiliaria Gespania"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: norte-verde
+    name: "Norte Verde"
+    category_id: inmobiliarias
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: deisa
+    name: "Deisa"
+    category_id: inmobiliarias
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: inmobiliaria-don-julio
+    name: "Inmobiliaria Don Julio"
+    category_id: inmobiliarias
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: ingevec
+    name: "Ingevec"
+    category_ids: [inmobiliarias, construccion]
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: grupo-imagina
+    name: "Grupo Imagina"
+    category_id: inmobiliarias
+    aliases: ["Imagina", "Inmobiliaria Imagina"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: isapre-banmedica
+    name: "Isapre Banmédica"
+    category_id: isapres
+    aliases: ["Banmédica", "Banmedica"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Patria / Linzor"
+    riesgo_matching: medio
+    marca_madre: empresas-banmedica
+  - brand_id: isapre-colmena
+    name: "Isapre Colmena"
+    category_id: isapres
+    aliases: ["Colmena", "Colmena Golden Cross"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: isapre-consalud
+    name: "Isapre Consalud"
+    category_id: isapres
+    aliases: ["Consalud"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "ILC"
+    riesgo_matching: bajo
+    marca_madre: cchc
+  - brand_id: isapre-cruz-blanca
+    name: "Isapre Cruz Blanca"
+    category_id: isapres
+    aliases: ["Cruz Blanca", "CruzBlanca"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Bupa"
+    riesgo_matching: bajo
+    marca_madre: bupa-chile
+  - brand_id: isapre-esencial
+    name: "Isapre Esencial"
+    category_id: isapres
+    aliases: ["Esencial"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: isapre-nueva-masvida
+    name: "Isapre Nueva Masvida"
+    category_id: isapres
+    aliases: ["Nueva Masvida", "Masvida", "Nueva Más Vida", "Isapre Más Vida"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: isapre-vida-tres
+    name: "Isapre Vida Tres"
+    category_id: isapres
+    aliases: ["Vida Tres", "VidaTres"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Patria / Linzor"
+    riesgo_matching: bajo
+    marca_madre: empresas-banmedica
+  - brand_id: isapre-cruz-del-norte
+    name: "Isapre Cruz del Norte"
+    category_id: isapres
+    aliases: ["Cruz del Norte"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: isapre-fundacion
+    name: "Isapre Fundación"
+    category_id: isapres
+    aliases: ["Fundación BancoEstado", "Isapre Fundación BancoEstado"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: isapre-isalud
+    name: "Isalud"
+    category_id: isapres
+    aliases: ["Isapre Isalud"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: colun
+    name: "Colun"
+    category_id: lacteos
+    aliases: ["Cooperativa Agrícola y Lechera de La Unión"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Cooperativa"
+    riesgo_matching: bajo
+  - brand_id: loncoleche
+    name: "Loncoleche"
+    category_id: lacteos
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Watt's"
+    riesgo_matching: bajo
+    marca_madre: watts
+  - brand_id: quillayes
+    name: "Quillayes Surlat"
+    category_id: lacteos
+    aliases: ["Quillayes", "Surlat"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Quillayes Surlat"
+    riesgo_matching: bajo
+  - brand_id: soprole
+    name: "Soprole"
+    category_id: lacteos
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Gloria"
+    riesgo_matching: bajo
+  - brand_id: chilemat
+    name: "Chilemat"
+    category_id: mejoramiento-hogar
+    aliases: []
+    segmento: B2B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: construmart
+    name: "Construmart"
+    category_id: mejoramiento-hogar
+    aliases: []
+    segmento: B2B2C
+    tipo_entidad: empresa
+    grupo: "Oriental Yuhong"
+    riesgo_matching: bajo
+  - brand_id: easy
+    name: "Easy"
+    category_id: mejoramiento-hogar
+    aliases: ["Easy Chile", "Tiendas Easy"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Cencosud"
+    riesgo_matching: alto
+    marca_madre: cencosud
+  - brand_id: imperial
+    name: "Imperial"
+    category_id: mejoramiento-hogar
+    aliases: ["Imperial Chile", "Maderas Imperial"]
+    segmento: B2B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: mts
+    name: "MTS"
+    category_id: mejoramiento-hogar
+    aliases: ["Materiales de Construcción MTS", "Ferretería MTS"]
+    segmento: B2B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: sodimac
+    name: "Sodimac"
+    # También en comercio electrónico: sodimac.cl.
+    category_ids: [mejoramiento-hogar, ecommerce]
+    aliases: ["Homecenter Sodimac", "Sodimac Constructor", "Homecenter"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Falabella"
+    riesgo_matching: bajo
+    marca_madre: grupo-falabella
+  - brand_id: albemarle-chile
+    name: "Albemarle Chile"
+    category_id: mineria
+    aliases: ["Albemarle"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Albemarle"
+    riesgo_matching: bajo
+  - brand_id: anglo-american-chile
+    name: "Anglo American Chile"
+    category_id: mineria
+    aliases: ["Anglo American Sur", "Anglo American", "Los Bronces"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Anglo American"
+    riesgo_matching: bajo
+  - brand_id: antofagasta-minerals
+    name: "Antofagasta Minerals"
+    category_id: mineria
+    aliases: ["AMSA", "Minera Los Pelambres", "Antofagasta plc", "Los Pelambres", "Minera Centinela"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Grupo Luksic"
+    riesgo_matching: bajo
+    marca_madre: grupo-luksic
+  - brand_id: bhp-chile
+    name: "BHP"
+    category_ids: [mineria, grupos-holdings]
+    aliases: ["BHP Chile", "BHP Billiton"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "BHP"
+    riesgo_matching: bajo
+  - brand_id: codelco
+    name: "Codelco"
+    category_id: mineria
+    aliases: ["Corporación Nacional del Cobre"]
+    segmento: B2B
+    tipo_entidad: empresa_estatal
+    grupo: "Estado de Chile"
+    riesgo_matching: bajo
+  - brand_id: collahuasi
+    name: "Collahuasi"
+    category_id: mineria
+    aliases: ["Minera Collahuasi", "Doña Inés de Collahuasi"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Anglo / Glencore"
+    riesgo_matching: bajo
+  - brand_id: enami
+    name: "Enami"
+    category_id: mineria
+    aliases: ["Empresa Nacional de Minería"]
+    segmento: B2B
+    tipo_entidad: empresa_estatal
+    grupo: "Estado de Chile"
+    riesgo_matching: bajo
+  - brand_id: freeport-chile
+    name: "Freeport McMoRan"
+    category_id: mineria
+    aliases: ["Freeport", "Freeport-McMoRan"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Freeport-McMoRan"
+    riesgo_matching: bajo
+  - brand_id: glencore-chile
+    name: "Glencore Chile"
+    category_id: mineria
+    aliases: ["Glencore"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Glencore"
+    riesgo_matching: bajo
+  - brand_id: gold-fields-salares-norte
+    name: "Gold Fields Salares Norte"
+    category_id: mineria
+    aliases: ["Gold Fields Chile", "Salares Norte", "Gold Fields"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Gold Fields"
+    riesgo_matching: bajo
+  - brand_id: lundin-mining
+    name: "Lundin Mining"
+    category_id: mineria
+    aliases: ["Lundin", "Minera Candelaria"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Lundin"
+    riesgo_matching: bajo
+  - brand_id: escondida
+    name: "Minera Escondida"
+    category_id: mineria
+    aliases: ["Escondida", "BHP Escondida"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "BHP"
+    riesgo_matching: bajo
+    marca_madre: bhp-chile
+  - brand_id: novandino
+    name: "Novandino"
+    category_id: mineria
+    aliases: ["NovaAndino", "Nova Andino", "NovaAndino Litio", "Novandino Litio", "Nova Andino Litio"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: sqm
+    name: "SQM"
+    category_id: mineria
+    aliases: ["Soquimich", "SQM Salar", "Sociedad Química y Minera de Chile"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "SQM / Tianqi"
+    riesgo_matching: bajo
+  - brand_id: teck-quebrada-blanca
+    name: "Teck Quebrada Blanca"
+    category_id: mineria
+    aliases: ["Quebrada Blanca", "QB2", "Teck Chile"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Teck"
+    riesgo_matching: bajo
+    marca_madre: teck
+  - brand_id: cmp
+    name: "Compañía Minera del Pacífico"
+    category_id: mineria
+    aliases: ["CMP"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: andesgear
+    name: "Andesgear"
+    category_id: moda-vestuario
+    aliases: ["Andes Gear"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Andesgear"
+    riesgo_matching: bajo
+  - brand_id: colloky
+    name: "Colloky"
+    category_id: moda-vestuario
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Colloky"
+    riesgo_matching: bajo
+  - brand_id: doite
+    name: "Doite"
+    category_id: moda-vestuario
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Doite"
+    riesgo_matching: bajo
+  - brand_id: foster
+    name: "Foster"
+    category_id: moda-vestuario
+    aliases: ["Tiendas Foster"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Foster"
+    riesgo_matching: alto
+  - brand_id: hm-chile
+    name: "H&M"
+    category_id: moda-vestuario
+    aliases: ["H&M Chile", "HM Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "H&M"
+    riesgo_matching: medio
+  - brand_id: lippi
+    name: "Lippi"
+    category_id: moda-vestuario
+    aliases: ["Lippi Outdoor"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Lippi"
+    riesgo_matching: bajo
+  - brand_id: rockford
+    name: "Rockford"
+    category_id: moda-vestuario
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Rockford"
+    riesgo_matching: bajo
+  - brand_id: zara-chile
+    name: "Zara"
+    category_id: moda-vestuario
+    aliases: ["Zara Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Inditex"
+    riesgo_matching: medio
+    marca_madre: inditex
+  - brand_id: mango
+    name: "Mango"
+    category_id: moda-vestuario
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: cabify
+    name: "Cabify"
+    category_id: movilidad-apps
+    aliases: ["Cabify Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Cabify"
+    riesgo_matching: bajo
+  - brand_id: didi
+    name: "DiDi"
+    category_ids: [movilidad-apps, grupos-holdings]
+    aliases: ["DiDi Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "DiDi"
+    riesgo_matching: medio
+  - brand_id: uber
+    name: "Uber"
+    category_ids: [movilidad-apps, grupos-holdings]
+    aliases: ["Uber Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Uber"
+    riesgo_matching: medio
+  - brand_id: indrive
+    name: "inDrive"
+    category_id: movilidad-apps
+    aliases: ["InDriver", "in Drive"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "inDrive"
+    riesgo_matching: bajo
+  - brand_id: achs
+    name: "ACHS"
+    category_ids: [mutuales-seguridad, grupos-holdings]
+    aliases: ["Asociación Chilena de Seguridad"]
+    segmento: B2B
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "ACHS"
+    riesgo_matching: bajo
+  - brand_id: ist
+    name: "IST"
+    category_id: mutuales-seguridad
+    aliases: ["Instituto de Seguridad del Trabajo"]
+    segmento: B2B
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "IST"
+    riesgo_matching: alto
+  - brand_id: mutual-de-seguridad
+    name: "Mutual de Seguridad"
+    category_id: mutuales-seguridad
+    aliases: ["Mutual de Seguridad CChC", "Mutual"]
+    segmento: B2B
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "Cámara Chilena de la Construcción"
+    riesgo_matching: medio
+    marca_madre: cchc
+  - brand_id: isl
+    name: "Instituto de Seguridad Laboral"
+    category_id: mutuales-seguridad
+    aliases: ["ISL"]
+    segmento: B2B
+    tipo_entidad: entidad_publica
+    riesgo_matching: medio
+  - brand_id: csav
+    name: "CSAV"
+    category_id: navieras
+    aliases: ["Compañía Sud Americana de Vapores", "Vapores"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Quiñenco"
+    riesgo_matching: bajo
+    marca_madre: quinenco
+  - brand_id: saam
+    name: "SAAM"
+    category_id: navieras
+    aliases: ["SAAM Towage", "Sudamericana Agencias Aéreas y Marítimas"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "SAAM"
+    riesgo_matching: medio
+  - brand_id: ultramar
+    name: "Ultramar"
+    category_id: navieras
+    aliases: ["Grupo Ultramar"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Ultramar"
+    riesgo_matching: medio
+  - brand_id: msc
+    name: "MSC"
+    category_id: navieras
+    aliases: ["Mediterranean Shipping Company", "MSC Chile"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: cma-cgm
+    name: "CMA CGM"
+    category_id: navieras
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: hapag-lloyd
+    name: "Hapag-Lloyd"
+    category_id: navieras
+    aliases: ["Hapag Lloyd", "Hapag"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: maersk
+    name: "Maersk"
+    category_id: navieras
+    aliases: ["Maersk Line"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: ocean-network-express
+    name: "ONE (Ocean Network Express)"
+    category_id: navieras
+    aliases: ["ONE", "Ocean Network Express"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: navimag
+    name: "Navimag"
+    category_id: navieras
+    aliases: ["Naviera Magallanes", "Navimag Ferries", "Navimag Carga"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: cosco-shipping
+    name: "COSCO"
+    category_id: navieras
+    aliases: ["COSCO Shipping"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: tabsa
+    name: "TABSA"
+    category_id: navieras
+    aliases: ["Transbordadora Austral Broom"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: biobiochile
+    name: "BioBioChile"
+    category_id: prensa
+    aliases: ["Radio Bío-Bío", "Bío-Bío", "BioBioChile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Grupo Bío-Bío"
+    riesgo_matching: alto
+    marca_madre: grupo-bio-bio
+  - brand_id: ciper
+    name: "CIPER"
+    category_id: prensa
+    aliases: ["Ciper Chile", "Centro de Investigación Periodística"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "CIPER"
+    riesgo_matching: bajo
+  - brand_id: diario-financiero
+    name: "Diario Financiero"
+    category_id: prensa
+    aliases: ["DF"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Grupo Claro"
+    riesgo_matching: medio
+    marca_madre: grupo-claro
+  - brand_id: el-libero
+    name: "El Líbero"
+    category_id: prensa
+    aliases: ["Ellibero", "El Libero"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "El Líbero"
+    riesgo_matching: medio
+  - brand_id: el-mercurio
+    name: "El Mercurio"
+    category_ids: [prensa, grupos-holdings]
+    aliases: ["Mercurio", "EMOL El Mercurio"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Grupo Edwards"
+    riesgo_matching: medio
+  - brand_id: el-mostrador
+    name: "El Mostrador"
+    category_id: prensa
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "El Mostrador"
+    riesgo_matching: bajo
+  - brand_id: emol
+    name: "Emol"
+    category_id: prensa
+    aliases: ["Emol.com"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Grupo Edwards"
+    riesgo_matching: bajo
+    marca_madre: el-mercurio
+  - brand_id: ex-ante
+    name: "Ex-Ante"
+    category_id: prensa
+    aliases: ["ExAnte", "Ex Ante", "ex-ante.cl"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Ex-Ante"
+    riesgo_matching: medio
+  - brand_id: la-cuarta
+    name: "La Cuarta"
+    category_id: prensa
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Copesa"
+    riesgo_matching: bajo
+    marca_madre: copesa
+  - brand_id: la-segunda
+    name: "La Segunda"
+    category_id: prensa
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "El Mercurio"
+    riesgo_matching: alto
+    marca_madre: el-mercurio
+  - brand_id: la-tercera
+    name: "La Tercera"
+    category_id: prensa
+    aliases: ["LT"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Copesa"
+    riesgo_matching: bajo
+    marca_madre: copesa
+  - brand_id: las-ultimas-noticias
+    name: "Las Últimas Noticias"
+    category_id: prensa
+    aliases: ["LUN"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "El Mercurio"
+    riesgo_matching: bajo
+    marca_madre: el-mercurio
+  - brand_id: publimetro
+    name: "Publimetro"
+    category_id: prensa
+    aliases: ["Publimetro Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Metro International"
+    riesgo_matching: bajo
+  - brand_id: the-clinic
+    name: "The Clinic"
+    category_id: prensa
+    aliases: ["theclinic.cl", "TheClinic"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "The Clinic"
+    riesgo_matching: medio
+  - brand_id: adn-radio
+    name: "ADN Radio"
+    category_id: radios
+    aliases: ["ADN", "ADN Radio Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Prisa Media"
+    riesgo_matching: alto
+    marca_madre: prisa-media
+  - brand_id: radio-agricultura
+    name: "Radio Agricultura"
+    category_id: radios
+    aliases: ["Agricultura"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Radio Agricultura"
+    riesgo_matching: alto
+  - brand_id: radio-carolina
+    name: "Radio Carolina"
+    category_id: radios
+    aliases: ["Carolina FM"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Grupo Carolina"
+    riesgo_matching: medio
+  - brand_id: radio-concierto
+    name: "Radio Concierto"
+    category_id: radios
+    aliases: ["Concierto", "Concierto FM"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Ibero Americana Radio"
+    riesgo_matching: alto
+    marca_madre: ibero-americana-radio
+  - brand_id: cooperativa
+    name: "Radio Cooperativa"
+    category_id: radios
+    aliases: ["Cooperativa", "Cooperativa.cl"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Cooperativa"
+    riesgo_matching: alto
+  - brand_id: radio-duna
+    name: "Radio Duna"
+    category_id: radios
+    aliases: ["Duna", "Duna FM"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Grupo Duna"
+    riesgo_matching: medio
+    marca_madre: copesa
+  - brand_id: radio-infinita
+    name: "Radio Infinita"
+    category_id: radios
+    aliases: ["Infinita", "Infinita FM"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Grupo Duna"
+    riesgo_matching: medio
+    marca_madre: mega
+  - brand_id: radio-pudahuel
+    name: "Radio Pudahuel"
+    category_id: radios
+    aliases: ["Pudahuel"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Ibero Americana Radio"
+    riesgo_matching: alto
+    marca_madre: ibero-americana-radio
+  - brand_id: aguas-andinas
+    name: "Aguas Andinas"
+    category_id: sanitarias
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Aguas Andinas"
+    riesgo_matching: bajo
+  - brand_id: aguas-araucania
+    name: "Aguas Araucanía"
+    category_id: sanitarias
+    aliases: ["Aguas Araucania"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Grupo Saesa"
+    riesgo_matching: bajo
+    marca_madre: saesa
+  - brand_id: essbio
+    name: "Essbio"
+    category_id: sanitarias
+    aliases: ["ESSBIO"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Ontario Teachers"
+    riesgo_matching: bajo
+    marca_madre: ontario-teachers
+  - brand_id: esval
+    name: "Esval"
+    category_id: sanitarias
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Aguas Pacífico / Ontario"
+    riesgo_matching: bajo
+  - brand_id: nuevosur
+    name: "Nuevosur"
+    category_id: sanitarias
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Ontario Teachers"
+    riesgo_matching: bajo
+    marca_madre: ontario-teachers
+  - brand_id: aguas-antofagasta
+    name: "Aguas Antofagasta"
+    category_id: sanitarias
+    aliases: ["Aguas de Antofagasta"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: aguas-del-valle
+    name: "Aguas del Valle"
+    category_id: sanitarias
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: suralis
+    name: "Suralis"
+    category_id: sanitarias
+    aliases: ["Essal"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: aguas-cordillera
+    name: "Aguas Cordillera"
+    category_id: sanitarias
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: smapa
+    name: "SMAPA"
+    category_id: sanitarias
+    aliases: ["Servicio Municipal de Agua Potable y Alcantarillado de Maipú"]
+    segmento: B2C
+    tipo_entidad: entidad_publica
+    riesgo_matching: bajo
+  - brand_id: aguas-manquehue
+    name: "Aguas Manquehue"
+    category_id: sanitarias
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: aguas-del-altiplano
+    name: "Aguas del Altiplano"
+    category_id: sanitarias
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: aguas-magallanes
+    name: "Aguas Magallanes"
+    category_id: sanitarias
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: nueva-atacama
+    name: "Nueva Atacama"
+    category_id: sanitarias
+    aliases: ["Aguas Nueva Atacama"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: bci-seguros
+    name: "BCI Seguros"
+    category_id: seguros
+    aliases: ["Seguros BCI"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Bci"
+    riesgo_matching: medio
+    marca_madre: bci
+  - brand_id: confuturo
+    name: "Confuturo"
+    category_id: seguros
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "ILC"
+    riesgo_matching: bajo
+    marca_madre: cchc
+  - brand_id: consorcio-seguros
+    name: "Consorcio Seguros"
+    category_id: seguros
+    aliases: ["Consorcio", "Consorcio Nacional de Seguros"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Consorcio Financiero"
+    riesgo_matching: medio
+    marca_madre: consorcio-financiero
+  - brand_id: hdi-seguros
+    name: "HDI Seguros Chile"
+    category_id: seguros
+    aliases: ["HDI", "HDI Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Talanx"
+    riesgo_matching: bajo
+    marca_madre: talanx
+  - brand_id: mapfre-chile
+    name: "Mapfre Chile"
+    category_id: seguros
+    aliases: ["Mapfre Seguros", "Mapfre"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Mapfre"
+    riesgo_matching: bajo
+  - brand_id: metlife-chile
+    name: "MetLife Chile"
+    category_ids: [seguros, grupos-holdings]
+    aliases: ["MetLife"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "MetLife"
+    riesgo_matching: bajo
+  - brand_id: penta-vida
+    name: "Penta Vida"
+    category_id: seguros
+    aliases: ["Penta"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Grupo Penta"
+    riesgo_matching: medio
+    marca_madre: empresas-penta
+  - brand_id: sura-chile
+    name: "SURA Chile"
+    category_ids: [seguros, grupos-holdings]
+    aliases: ["Seguros SURA", "SURA"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Grupo SURA"
+    riesgo_matching: bajo
+  - brand_id: southbridge
+    name: "Southbridge Seguros"
+    category_id: seguros
+    aliases: ["Southbridge", "Southbridge Compañía de Seguros"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: vida-camara
+    name: "Vida Cámara"
+    category_id: seguros
+    aliases: ["Seguros Vida Cámara", "Isapre Vida Cámara"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Cámara Chilena de la Construcción"
+    riesgo_matching: medio
+    marca_madre: cchc
+  - brand_id: zurich-chile
+    name: "Zurich Chile"
+    category_id: seguros
+    aliases: ["Zurich Santander", "Chilena Consolidada", "Zurich"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Zurich"
+    riesgo_matching: bajo
+  - brand_id: chubb
+    name: "Chubb"
+    category_id: seguros
+    aliases: ["Chubb Seguros", "Chubb Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: bnp-paribas-cardif
+    name: "BNP Paribas Cardif"
+    category_id: seguros
+    aliases: ["Cardif", "Cardif Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: reale-seguros
+    name: "Reale Seguros"
+    category_id: seguros
+    aliases: ["Reale", "Reale Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: acuenta
+    name: "Acuenta"
+    category_id: supermercados
+    aliases: ["A Cuenta"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Walmart"
+    riesgo_matching: medio
+    marca_madre: walmart
+  - brand_id: alvi
+    name: "Alvi"
+    category_id: supermercados
+    aliases: []
+    segmento: B2B2C
+    tipo_entidad: empresa
+    grupo: "SMU"
+    riesgo_matching: medio
+    marca_madre: smu
+  - brand_id: ekono
+    name: "Ekono"
+    category_id: supermercados
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Walmart"
+    riesgo_matching: bajo
+    marca_madre: walmart
+  - brand_id: jumbo
+    name: "Jumbo"
+    category_id: supermercados
+    aliases: ["Supermercados Jumbo"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Cencosud"
+    riesgo_matching: medio
+    marca_madre: cencosud
+  - brand_id: lider
+    name: "Líder"
+    # También en comercio electrónico: lider.cl. La principal (la primera)
+    # decide la redacción de sus preguntas de marca. «Mundo Líder» es la
+    # sección de tecnología, hogar y deportes de lider.cl.
+    category_ids: [supermercados, ecommerce]
+    aliases: ["Lider", "Hiper Líder", "Líder Express", "Mundo Líder"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Walmart"
+    riesgo_matching: alto
+    marca_madre: walmart
+  - brand_id: santa-isabel
+    name: "Santa Isabel"
+    category_id: supermercados
+    aliases: ["Supermercado Santa Isabel"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Cencosud"
+    riesgo_matching: medio
+    marca_madre: cencosud
+  - brand_id: super10
+    name: "Super10"
+    category_id: supermercados
+    aliases: ["Super 10"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "SMU"
+    riesgo_matching: medio
+    marca_madre: smu
+  - brand_id: tottus
+    name: "Tottus"
+    # También en comercio electrónico: tottus.cl.
+    category_ids: [supermercados, ecommerce]
+    aliases: ["Hiper Tottus"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Falabella"
+    riesgo_matching: bajo
+    marca_madre: grupo-falabella
+  - brand_id: unimarc
+    name: "Unimarc"
+    category_id: supermercados
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "SMU"
+    riesgo_matching: bajo
+    marca_madre: smu
+  - brand_id: mayorista-10
+    name: "Mayorista 10"
+    category_id: supermercados
+    aliases: ["Mayorista10"]
+    segmento: B2B2C
+    tipo_entidad: empresa
+    grupo: "SMU"
+    riesgo_matching: medio
+    marca_madre: smu
+  - brand_id: central-mayorista
+    name: "Central Mayorista"
+    category_id: supermercados
+    aliases: []
+    segmento: B2B2C
+    tipo_entidad: empresa
+    grupo: "Walmart"
+    riesgo_matching: medio
+    marca_madre: walmart
+  - brand_id: cugat
+    name: "Cugat"
+    category_id: supermercados
+    aliases: ["Supermercados Cugat"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: erbi
+    name: "Erbi"
+    category_id: supermercados
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: betterfly
+    name: "Betterfly"
+    category_id: tecnologia-software
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Betterfly"
+    riesgo_matching: bajo
+  - brand_id: bsale
+    name: "Bsale"
+    category_id: tecnologia-software
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Bsale"
+    riesgo_matching: bajo
+  - brand_id: buk
+    name: "Buk"
+    category_id: tecnologia-software
+    aliases: ["Buk Chile"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Buk"
+    riesgo_matching: alto
+  - brand_id: cenia
+    name: "CENIA"
+    category_id: tecnologia-software
+    aliases: ["Centro Nacional de Inteligencia Artificial"]
+    segmento: B2B
+    # revisar: Centro de investigación con financiamiento público (ANID); su forma jurídica no está verificada.
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "CENIA"
+    riesgo_matching: medio
+  - brand_id: defontana
+    name: "Defontana"
+    category_id: tecnologia-software
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Defontana"
+    riesgo_matching: bajo
+  - brand_id: houm
+    name: "Houm"
+    category_id: tecnologia-software
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Houm"
+    riesgo_matching: bajo
+  - brand_id: notco
+    name: "NotCo"
+    category_id: tecnologia-software
+    aliases: ["Not Co", "NotMilk", "The Not Company"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "NotCo"
+    riesgo_matching: bajo
+  - brand_id: nubox
+    name: "Nubox"
+    category_id: tecnologia-software
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Nubox"
+    riesgo_matching: bajo
+  - brand_id: rankmi
+    name: "Rankmi"
+    category_id: tecnologia-software
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Rankmi"
+    riesgo_matching: bajo
+  - brand_id: sonda
+    name: "Sonda"
+    category_id: tecnologia-software
+    aliases: ["Sonda S.A."]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "Sonda"
+    riesgo_matching: medio
+  - brand_id: toc-biometrics
+    name: "TOC Biometrics"
+    category_id: tecnologia-software
+    aliases: ["TOC"]
+    segmento: B2B
+    tipo_entidad: empresa
+    grupo: "TOC"
+    riesgo_matching: medio
+  - brand_id: google
+    name: "Google"
+    category_id: tecnologia-software
+    aliases: ["Google Chile", "Google Cloud"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: aws
+    name: "Amazon Web Services"
+    category_id: tecnologia-software
+    aliases: ["AWS", "AWS Chile", "Amazon Web Services Chile"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: microsoft
+    name: "Microsoft"
+    category_id: tecnologia-software
+    aliases: ["Microsoft Chile"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: oracle
+    name: "Oracle"
+    category_id: tecnologia-software
+    aliases: ["Oracle Chile"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: ibm
+    name: "IBM"
+    category_id: tecnologia-software
+    aliases: ["IBM Chile", "IBM de Chile"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: sap
+    name: "SAP"
+    category_id: tecnologia-software
+    aliases: ["SAP Chile"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: acid-labs
+    name: "Acid Labs"
+    category_id: tecnologia-software
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: adexus
+    name: "Adexus"
+    category_id: tecnologia-software
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: kibernum
+    name: "Kibernum"
+    category_id: tecnologia-software
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: cisco
+    name: "Cisco"
+    category_id: tecnologia-software
+    aliases: ["Cisco Chile", "Cisco Systems"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: ntt-data
+    name: "NTT DATA"
+    category_ids: [tecnologia-software, consultoras-auditoras]
+    aliases: ["NTT DATA Chile", "Everis"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: claro
+    name: "Claro"
+    category_id: telecomunicaciones
+    aliases: ["Claro Chile", "ClaroVTR"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "América Móvil"
+    riesgo_matching: alto
+    marca_madre: america-movil
+  - brand_id: entel
+    name: "Entel"
+    category_id: telecomunicaciones
+    aliases: ["Entel Chile", "Empresa Nacional de Telecomunicaciones"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Almendral"
+    riesgo_matching: bajo
+  - brand_id: gtd
+    name: "GTD"
+    category_id: telecomunicaciones
+    aliases: ["Grupo GTD", "GTD Telsur", "Telsur"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "GTD"
+    riesgo_matching: medio
+  - brand_id: movistar
+    name: "Movistar"
+    category_id: telecomunicaciones
+    aliases: ["Movistar Chile", "Telefónica Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "NJJ / Millicom"
+    riesgo_matching: bajo
+  - brand_id: vtr
+    name: "VTR"
+    category_id: telecomunicaciones
+    aliases: ["VTR Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "América Móvil"
+    riesgo_matching: medio
+    marca_madre: america-movil
+  - brand_id: wom
+    name: "WOM"
+    category_id: telecomunicaciones
+    aliases: ["WOM Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Acreedores post Ch.11"
+    riesgo_matching: medio
+  - brand_id: mundo
+    name: "Mundo"
+    category_id: telecomunicaciones
+    aliases: ["Mundo Pacífico", "Mundo Telecomunicaciones"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: virgin-mobile
+    name: "Virgin Mobile"
+    category_id: telecomunicaciones
+    aliases: ["Virgin Mobile Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: starlink
+    name: "Starlink"
+    category_id: telecomunicaciones
+    aliases: ["Starlink Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: directv
+    name: "DirecTV"
+    category_id: telecomunicaciones
+    aliases: ["DirecTV Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: 24-horas
+    name: "24 Horas"
+    category_id: television
+    aliases: ["TVN 24 Horas"]
+    segmento: B2C
+    tipo_entidad: empresa_estatal
+    grupo: "TVN"
+    riesgo_matching: alto
+    marca_madre: tvn
+  - brand_id: cnn-chile
+    name: "CNN Chile"
+    category_id: television
+    aliases: ["CNN"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Warner / Turner"
+    riesgo_matching: medio
+  - brand_id: canal-13
+    name: "Canal 13"
+    category_id: television
+    aliases: ["Trece", "13"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Grupo Luksic"
+    riesgo_matching: alto
+    marca_madre: grupo-luksic
+  - brand_id: chilevision
+    name: "Chilevisión"
+    category_id: television
+    aliases: ["CHV", "Chilevision"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Vytal Group"
+    riesgo_matching: bajo
+  - brand_id: la-red
+    name: "La Red"
+    category_id: television
+    aliases: ["Canal La Red"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Albavisión"
+    riesgo_matching: alto
+  - brand_id: mega
+    name: "Mega"
+    category_ids: [television, grupos-holdings]
+    aliases: ["Megamedia", "Canal Mega", "Mega GO"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Bethia"
+    riesgo_matching: alto
+    marca_madre: bethia
+  - brand_id: tvn
+    name: "TVN"
+    category_ids: [television, grupos-holdings]
+    aliases: ["Televisión Nacional de Chile", "Canal 7"]
+    segmento: B2C
+    tipo_entidad: empresa_estatal
+    grupo: "Estado de Chile"
+    riesgo_matching: bajo
+  - brand_id: falabella
+    name: "Falabella"
+    # También en comercio electrónico: falabella.com.
+    category_ids: [tiendas-departamento, ecommerce]
+    aliases: ["Tiendas Falabella", "Falabella.com", "Saga Falabella"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Falabella"
+    riesgo_matching: medio
+    marca_madre: grupo-falabella
+  - brand_id: hites
+    name: "Hites"
+    category_id: tiendas-departamento
+    aliases: ["Tiendas Hites"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Hites"
+    riesgo_matching: bajo
+  - brand_id: paris
+    name: "Paris"
+    # También en comercio electrónico: paris.cl.
+    category_ids: [tiendas-departamento, ecommerce]
+    aliases: ["Tiendas Paris", "Paris.cl"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Cencosud"
+    riesgo_matching: alto
+    marca_madre: cencosud
+  - brand_id: ripley
+    name: "Ripley"
+    # También en comercio electrónico: ripley.cl.
+    category_ids: [tiendas-departamento, ecommerce, grupos-holdings]
+    # «Ripley.com»: así la escriben Gemini, Perplexity y AI Mode. Cuenta
+    # desde alias-v13, que no enmascara el dominio de una marca.
+    aliases: ["Tiendas Ripley", "Ripley.com"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Ripley Corp"
+    riesgo_matching: bajo
+  - brand_id: tricot
+    name: "Tricot"
+    category_id: tiendas-departamento
+    aliases: ["Tiendas Tricot"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Tricot"
+    riesgo_matching: bajo
+  - brand_id: abc
+    name: "abc"
+    category_id: tiendas-departamento
+    aliases: ["abc tiendas", "La Polar", "ABCDin", "AD Retail"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "abc S.A."
+    riesgo_matching: alto
+  - brand_id: condor-bus
+    name: "Cóndor Bus"
+    category_id: transporte-pasajeros
+    aliases: ["Condor Bus"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: efe
+    name: "EFE Trenes de Chile"
+    category_id: transporte-pasajeros
+    aliases: ["EFE", "Tren Central", "Empresa de los Ferrocarriles del Estado"]
+    segmento: B2C
+    tipo_entidad: empresa_estatal
+    grupo: "Estado de Chile"
+    riesgo_matching: medio
+  - brand_id: flixbus-chile
+    name: "FlixBus"
+    category_id: transporte-pasajeros
+    aliases: ["Flixbus"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Flix"
+    riesgo_matching: bajo
+  - brand_id: metro-santiago
+    name: "Metro de Santiago"
+    category_id: transporte-pasajeros
+    aliases: ["Metro Santiago", "Metro"]
+    segmento: B2C
+    tipo_entidad: empresa_estatal
+    grupo: "Estado de Chile"
+    riesgo_matching: alto
+  - brand_id: pullman-bus
+    name: "Pullman Bus"
+    category_id: transporte-pasajeros
+    aliases: ["Pullman"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Pullman"
+    riesgo_matching: medio
+  - brand_id: red-movilidad
+    name: "Red Movilidad"
+    category_id: transporte-pasajeros
+    aliases: ["Red", "Transantiago"]
+    segmento: B2C
+    # revisar: Marca del sistema de transporte público de Santiago (DTPM, Ministerio de Transportes); los buses los operan empresas privadas.
+    tipo_entidad: entidad_publica
+    grupo: "Estado de Chile"
+    riesgo_matching: alto
+  - brand_id: turbus
+    name: "Turbus"
+    category_id: transporte-pasajeros
+    aliases: ["Tur Bus", "Buses Tur Bus"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Grupo Turbus"
+    riesgo_matching: bajo
+    marca_madre: grupo-turbus
+  - brand_id: cruz-del-sur
+    name: "Cruz del Sur"
+    category_id: transporte-pasajeros
+    aliases: ["Buses Cruz del Sur"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: eme-bus
+    name: "EME Bus"
+    category_id: transporte-pasajeros
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: etm
+    name: "ETM"
+    category_id: transporte-pasajeros
+    aliases: ["Buses ETM"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: buses-jac
+    name: "Buses JAC"
+    category_id: transporte-pasajeros
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: subus-chile
+    name: "Subus Chile"
+    category_id: transporte-pasajeros
+    aliases: ["Subus"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: buses-bio-bio
+    name: "Buses Bío-Bío"
+    category_id: transporte-pasajeros
+    aliases: ["Buses Biobío"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: pluss-chile
+    name: "Pluss Chile"
+    category_id: transporte-pasajeros
+    aliases: ["Pluss"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: redbus-urbano
+    name: "Redbus Urbano"
+    category_id: transporte-pasajeros
+    aliases: ["RBU", "RBU Santiago"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: buses-vule
+    name: "Buses Vule"
+    category_id: transporte-pasajeros
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: metbus
+    name: "Metbus"
+    category_id: transporte-pasajeros
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: jet-sur
+    name: "Jet Sur"
+    category_id: transporte-pasajeros
+    aliases: ["Buses Jet Sur"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: buses-hualpen
+    name: "Buses Hualpén"
+    category_id: transporte-pasajeros
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: uc
+    name: "Pontificia Universidad Católica de Chile"
+    category_ids: [universidades, grupos-holdings]
+    aliases: ["PUC", "UC", "Universidad Católica", "Católica"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "Iglesia Católica"
+    riesgo_matching: alto
+  - brand_id: pucv
+    name: "Pontificia Universidad Católica de Valparaíso"
+    category_id: universidades
+    aliases: ["PUCV", "UCV"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "Iglesia Católica"
+    riesgo_matching: bajo
+  - brand_id: uai
+    name: "Universidad Adolfo Ibáñez"
+    category_id: universidades
+    aliases: ["UAI", "Adolfo Ibáñez"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "Privada"
+    riesgo_matching: bajo
+  - brand_id: unab
+    name: "Universidad Andrés Bello"
+    category_id: universidades
+    aliases: ["UNAB", "Andrés Bello"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "Red Laureate"
+    riesgo_matching: bajo
+    marca_madre: fundacion-educacion-y-cultura
+  - brand_id: uautonoma
+    name: "Universidad Autónoma de Chile"
+    category_id: universidades
+    aliases: ["U. Autónoma", "Universidad Autonoma"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "Privada"
+    riesgo_matching: medio
+  - brand_id: udp
+    name: "Universidad Diego Portales"
+    category_id: universidades
+    aliases: ["UDP", "Diego Portales"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "Privada"
+    riesgo_matching: medio
+  - brand_id: umayor
+    name: "Universidad Mayor"
+    category_id: universidades
+    aliases: ["U. Mayor"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "Privada"
+    riesgo_matching: medio
+  - brand_id: uss
+    name: "Universidad San Sebastián"
+    category_id: universidades
+    aliases: ["USS", "San Sebastián"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "Privada"
+    riesgo_matching: medio
+  - brand_id: ust
+    name: "Universidad Santo Tomás"
+    category_id: universidades
+    aliases: ["UST", "Santo Tomás"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "Privada"
+    riesgo_matching: medio
+  - brand_id: utfsm
+    name: "Universidad Técnica Federico Santa María"
+    category_id: universidades
+    aliases: ["UTFSM", "Santa María", "Sansano", "USM"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "Fundación Santa María"
+    riesgo_matching: medio
+  - brand_id: universidad-de-chile
+    name: "Universidad de Chile"
+    category_ids: [universidades, grupos-holdings]
+    aliases: ["U. de Chile", "Uchile", "Casa de Bello"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "Estatal"
+    riesgo_matching: alto
+  - brand_id: udec
+    name: "Universidad de Concepción"
+    category_id: universidades
+    aliases: ["UdeC", "U. de Concepción"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "Corporación UdeC"
+    riesgo_matching: bajo
+  - brand_id: udla
+    name: "Universidad de Las Américas"
+    category_id: universidades
+    aliases: ["UDLA", "Las Américas"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "Red Laureate"
+    riesgo_matching: medio
+    marca_madre: fundacion-educacion-y-cultura
+  - brand_id: usach
+    name: "Universidad de Santiago de Chile"
+    category_id: universidades
+    aliases: ["Usach", "U. de Santiago"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "Estatal"
+    riesgo_matching: bajo
+  - brand_id: uandes
+    name: "Universidad de los Andes"
+    category_ids: [universidades, grupos-holdings]
+    aliases: ["UAndes", "U. de los Andes", "Universidad de Los Andes", "U. Andes"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "Opus Dei"
+    riesgo_matching: medio
+  - brand_id: udd
+    name: "Universidad del Desarrollo"
+    category_id: universidades
+    aliases: ["UDD"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    grupo: "Privada"
+    riesgo_matching: bajo
+  - brand_id: universidad-austral-de-chile
+    name: "Universidad Austral de Chile"
+    category_id: universidades
+    aliases: ["UACh", "U. Austral de Chile"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    riesgo_matching: bajo
+  - brand_id: universidad-de-la-frontera
+    name: "Universidad de La Frontera"
+    category_id: universidades
+    aliases: ["UFRO", "U. de La Frontera"]
+    segmento: B2C
+    tipo_entidad: sin_fines_de_lucro
+    riesgo_matching: bajo
+  - brand_id: casillero-del-diablo
+    name: "Casillero del Diablo"
+    category_id: vinos
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Concha y Toro"
+    riesgo_matching: bajo
+    marca_madre: concha-y-toro
+  - brand_id: concha-y-toro
+    name: "Concha y Toro"
+    category_ids: [vinos, grupos-holdings]
+    aliases: ["Viña Concha y Toro", "Vina Concha y Toro"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Concha y Toro"
+    riesgo_matching: bajo
+  - brand_id: cousino-macul
+    name: "Cousiño Macul"
+    category_id: vinos
+    aliases: ["Cousino Macul", "Cousiño-Macul"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Familia Cousiño"
+    riesgo_matching: bajo
+  - brand_id: emiliana
+    name: "Viña Emiliana"
+    category_id: vinos
+    aliases: ["Emiliana Organic", "Emiliana"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Familia Guilisasti"
+    riesgo_matching: medio
+  - brand_id: errazuriz
+    name: "Viña Errázuriz"
+    category_id: vinos
+    aliases: ["Errázuriz", "Errazuriz"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Familia Chadwick"
+    riesgo_matching: bajo
+  - brand_id: montes
+    name: "Viña Montes"
+    category_id: vinos
+    aliases: ["Montes", "Montes Alpha"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Viña Montes"
+    riesgo_matching: alto
+  - brand_id: vina-san-pedro
+    name: "Viña San Pedro"
+    category_id: vinos
+    aliases: ["San Pedro", "VSPT", "Gato Negro"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "CCU"
+    riesgo_matching: medio
+    marca_madre: ccu
+  - brand_id: santa-carolina
+    name: "Viña Santa Carolina"
+    category_id: vinos
+    aliases: ["Santa Carolina"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Watt's"
+    riesgo_matching: medio
+    marca_madre: watts
+  - brand_id: santa-rita
+    name: "Viña Santa Rita"
+    category_id: vinos
+    aliases: ["Santa Rita", "120 Santa Rita"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Grupo Claro"
+    riesgo_matching: medio
+    marca_madre: grupo-claro
+  - brand_id: undurraga
+    name: "Viña Undurraga"
+    category_id: vinos
+    aliases: ["Undurraga"]
+    segmento: B2C
+    tipo_entidad: empresa
+    grupo: "Familia Picciotto"
+    riesgo_matching: medio
+  - brand_id: lapostolle
+    name: "Lapostolle"
+    category_id: vinos
+    aliases: ["Casa Lapostolle", "Viña Lapostolle", "Clos Apalta"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: casas-del-bosque
+    name: "Casas del Bosque"
+    category_id: vinos
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: viu-manent
+    name: "Viu Manent"
+    category_id: vinos
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: casa-silva
+    name: "Casa Silva"
+    category_id: vinos
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: vina-tarapaca
+    name: "Viña Tarapacá"
+    category_id: vinos
+    aliases: ["San Pedro Tarapacá"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: matetic
+    name: "Matetic"
+    category_id: vinos
+    aliases: ["Matetic Vineyards"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: almaviva
+    name: "Almaviva"
+    category_id: vinos
+    aliases: ["Viña Almaviva"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: vina-vik
+    name: "Viña VIK"
+    category_id: vinos
+    aliases: ["VIK", "VIK Chile"]
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: veramonte
+    name: "Veramonte"
+    category_id: vinos
+    aliases: []
+    segmento: B2C
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  # --- Grupos o Holdings: marcas madre creadas por la revisión
+  # de grupos. Por esta categoría
+  # nunca se pregunta: estas marcas no generan tareas.
+  - brand_id: fundacion-educacion-y-cultura
+    name: "Fundación Educación y Cultura"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: sin_fines_de_lucro
+    riesgo_matching: bajo
+  - brand_id: walmart
+    name: "Walmart"
+    category_ids: [grupos-holdings]
+    aliases: ["Walmart Chile"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: grupo-patio
+    name: "Grupo Patio"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: grupo-gastronomico
+    name: "Grupo Gastronómico"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: quinenco
+    name: "Quiñenco"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+    marca_madre: grupo-luksic
+  - brand_id: grupo-turbus
+    name: "Grupo Turbus"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: ibero-americana-radio
+    name: "Ibero Americana Radio"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: ontario-teachers
+    name: "Ontario Teachers"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    # revisar: Plan de pensiones de los profesores de Ontario; no reparte utilidades. No recibe preguntas (es solo marca madre).
+    tipo_entidad: sin_fines_de_lucro
+    riesgo_matching: bajo
+  - brand_id: state-grid
+    name: "State Grid"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: bethia
+    name: "Bethia"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: inchcape
+    name: "Inchcape"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: marriott
+    name: "Marriott"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: principal
+    name: "Principal"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: alto
+  - brand_id: prisa-media
+    name: "Prisa Media"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: sun-international
+    name: "Sun International"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: teva
+    name: "Teva"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: tresmontes-lucchetti
+    name: "Tresmontes Lucchetti"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: cencosud
+    name: "Cencosud"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: grupo-matte
+    name: "Grupo Matte"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: empresas-banmedica
+    name: "Empresas Banmédica"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: empresas-copec
+    name: "Empresas Copec"
+    category_ids: [grupos-holdings]
+    aliases: ["Grupo Angelini"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: smu
+    name: "SMU"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: america-movil
+    name: "América Móvil"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: consorcio-financiero
+    name: "Consorcio Financiero"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: copesa
+    name: "Copesa"
+    category_ids: [grupos-holdings]
+    aliases: ["Grupo Copesa"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: grupo-claro
+    name: "Grupo Claro"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: aes
+    name: "AES"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: abra-group
+    name: "Abra Group"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: alibaba
+    name: "Alibaba"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: arcos-dorados
+    name: "Arcos Dorados"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: authentic-brands
+    name: "Authentic Brands"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: china-southern-power-grid
+    name: "China Southern Power Grid"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: grupo-bio-bio
+    name: "Grupo Bío-Bío"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: empresas-penta
+    name: "Empresas Penta"
+    category_ids: [grupos-holdings]
+    aliases: ["Grupo Penta", "Penta"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: ipg
+    name: "IPG"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: indigo-partners
+    name: "Indigo Partners"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: inditex
+    name: "Inditex"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: multiexport
+    name: "Multiexport"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: omnicom
+    name: "Omnicom"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: pdd
+    name: "PDD"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: pepsico
+    name: "PepsiCo"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: saic
+    name: "SAIC"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: saudi-aramco
+    name: "Saudi Aramco"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: talanx
+    name: "Talanx"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: teck
+    name: "Teck"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: volkswagen
+    name: "Volkswagen"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: wpp
+    name: "WPP"
+    category_ids: [grupos-holdings]
+    aliases: []
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: medio
+  - brand_id: grupo-falabella
+    name: "Grupo Falabella"
+    category_ids: [grupos-holdings]
+    aliases: ["S.A.C.I. Falabella"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo
+  - brand_id: grupo-luksic
+    name: "Grupo Luksic"
+    category_ids: [grupos-holdings]
+    aliases: ["Grupo Luksic"]
+    segmento: B2B
+    tipo_entidad: empresa
+    riesgo_matching: bajo

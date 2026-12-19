@@ -1,0 +1,8 @@
+{
+  "_synthetic": true,
+  "_synthetic_reason": "Cuerpo de error HTTP 500 de ejemplo — construido, no observado en una llamada real. Usado para ejercitar el camino de ProviderError cuando resp.status_code != 200.",
+  "error": {
+    "message": "internal server error",
+    "type": "server_error"
+  }
+}

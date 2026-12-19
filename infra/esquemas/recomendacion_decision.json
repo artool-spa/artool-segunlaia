@@ -1,0 +1,54 @@
+{
+  "tableId": "recomendacion_decision",
+  "schema": {
+    "fields": [
+      {
+        "name": "ancla_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "sha256(run_id|response_id|brand_id|pos_char), la misma ancla de recomendacion_veredictos. Sobrevive a un repoblado del matcher."
+      },
+      {
+        "name": "run_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Corrida. Predicado obligatorio."
+      },
+      {
+        "name": "etiqueta",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Lo que decidio la persona, del dominio del reactivo del ancla. En 1.2: 'recomendada' | 'neutra' | 'desaconsejada'. En 1.4: 'considerar' | 'neutra' | 'evitar'. Nunca 'pendiente': quien no se decide no escribe fila. La vista descarta una fila fuera del dominio. Obligatoria tambien en una retirada: dice que se retiro."
+      },
+      {
+        "name": "estado",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "'decidida' = la etiqueta de esta fila manda. 'retirada' = la persona se desdijo y el ancla vuelve al consenso de los jueces. Una retirada es una fila mas y gana por ser la mas reciente."
+      },
+      {
+        "name": "revisor",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Correo de quien decidio, tomado de su sesion."
+      },
+      {
+        "name": "motivo",
+        "type": "STRING",
+        "description": "Texto libre de la persona; NULL si no escribio nada."
+      },
+      {
+        "name": "decidido_en",
+        "type": "TIMESTAMP",
+        "mode": "REQUIRED",
+        "description": "Momento de la decision. Desempate de ultima-gana por ancla_id: el escritor no repite un timestamp del mismo ancla."
+      }
+    ]
+  },
+  "clustering": {
+    "fields": [
+      "run_id",
+      "ancla_id"
+    ]
+  }
+}

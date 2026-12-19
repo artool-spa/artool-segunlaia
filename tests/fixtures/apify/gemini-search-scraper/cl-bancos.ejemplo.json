@@ -1,0 +1,28 @@
+{
+  "_nota": "Respuesta de ejemplo escrita a mano para los tests; no es una respuesta de una IA. Conserva la forma del ítem del actor de Apify apify/gemini-search-scraper.",
+  "text": "En Chile hay bancos privados y un banco estatal. Entre los que suelen nombrarse están Banco de Chile, Banco Santander Chile, BancoEstado, Bci, Scotiabank Chile e Itaú.\n\nLa Comisión para el Mercado Financiero (CMF) supervisa a los bancos y publica información sobre ellos.",
+  "sources": [
+    {
+      "id": 1,
+      "title": "Bancos supervisados | CMF",
+      "url": "https://www.cmfchile.cl/portal/principal/613/w3-channel.html",
+      "description": "Listado de los bancos que supervisa la Comisión para el Mercado Financiero.",
+      "section": "citations"
+    },
+    {
+      "id": 2,
+      "title": "Cómo elegir un banco | Ejemplo",
+      "url": "https://www.ejemplo.org/elegir-banco",
+      "description": "Qué mirar al comparar cuentas, comisiones y canales de atención.",
+      "section": "citations"
+    },
+    {
+      "id": 3,
+      "title": "Glosario financiero | Ejemplo",
+      "url": "https://www.ejemplo.org/glosario",
+      "description": "Definiciones de términos bancarios frecuentes.",
+      "section": "citations"
+    }
+  ],
+  "query": "¿Cuáles son los principales bancos en Chile?"
+}

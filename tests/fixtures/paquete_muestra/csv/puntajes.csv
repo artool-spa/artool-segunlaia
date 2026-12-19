@@ -1,0 +1,7 @@
+dimension,brand_id,nombre,category_id,categoria_marcas,dimensiones_del_indice,puntaje,posicion_categoria,empatada_con,percentil_en_categoria,respuestas,presencia,prominencia,calculado_at
+visibilidad,alfa-ficticia,Alfa Ficticia,rubro-ficticio,2,7,62.5,1,,75.0,36,50.0,125.0,2026-01-15T12:00:00+00:00
+visibilidad,beta-ficticia,Beta Ficticia,rubro-ficticio,2,7,31.25,2,,25.0,36,50.0,62.5,2026-01-15T12:00:00+00:00
+confiabilidad,alfa-ficticia,Alfa Ficticia,rubro-ficticio,2,7,40.0,1,,75.0,36,50.0,80.0,2026-01-15T12:00:00+00:00
+confiabilidad,beta-ficticia,Beta Ficticia,rubro-ficticio,2,7,-12.5,2,,25.0,36,50.0,-25.0,2026-01-15T12:00:00+00:00
+recomendacion_espontanea,alfa-ficticia,Alfa Ficticia,rubro-ficticio,2,7,25.0,1,,50.0,36,50.0,50.0,2026-01-15T12:00:00+00:00
+recomendacion_espontanea,beta-ficticia,Beta Ficticia,rubro-ficticio,2,7,,,,,36,50.0,,2026-01-15T12:00:00+00:00

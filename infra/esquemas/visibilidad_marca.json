@@ -1,0 +1,193 @@
+{
+  "tableId": "visibilidad_marca",
+  "description": "CONGELADA el 2026-10-02. No se escribe mas en esta tabla. Sus filas se conservan intactas (3.416: 427 marcas x 4 escenarios x 2 matchers, calculado_at entre 2026-09-25 y 2026-10-01) porque son la medicion que el panel sirvio y la vara contra la que se mide el delta. LO QUE SIGUE VIVO ESTA EN `dimension_marca` + `detalle_presencia`, que es el modelo de D54: una fila por (brand_id, dimension, escenario_pesos, category_id). Dos diferencias que hacen que los numeros NO sean comparables fila a fila: (1) la columna `presencia` de aca se llama alla `presencia_efectiva` y NO significa lo mismo -con la tabla de tramos de D49 una mencion mas alla de los mil caracteres suma 20 puntos y CERO de presencia-; (2) estas filas se calcularon sobre el corpus 1.1+1.3, que D47 partio en dos dimensiones. El puntaje de aca no es el de ninguna de las dos de alla.",
+  "schema": {
+    "fields": [
+      {
+        "name": "visibilidad_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "CONGELADA (fórmula vis-f1, anterior a D47-D51; último cálculo 2026-10-01). Identidad: sha256(run_id|matcher_version|escenario_pesos|brand_id). NO lleva formula_version: esta tabla no tiene esa columna, porque la fórmula nunca cambió mientras se escribió. La medición vigente está en dimension_marca."
+      },
+      {
+        "name": "run_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Corrida sobre la que se calculó. Visibilidad solo está definida para corridas con la batería Alpha: sobre una corrida de la POC saldría un número que no significa nada comparable, porque el universo es otro (20 marcas en 3 categorías contra 427 en 55). Los scripts lo impiden con una compuerta, no con un comentario."
+      },
+      {
+        "name": "matcher_version",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "PREDICADO OBLIGATORIO en cualquier agregación, junto con escenario_pesos. Versión de segunlaia.menciones con la que se calculó. DOS VERSIONES CONVIVEN EN ESTA TABLA: 'alias-v2' (1.708 filas, 2026-09-25) es la que el panel sirve hoy y la que hay que usar salvo indicación contraria; 'alias-v4' (1.708 filas, 2026-10-01) es el recálculo con markdown desescapado (v3) y R1 refinada (v4), para comparar. Una consulta sin este predicado mezcla las dos y duplica cada marca."
+      },
+      {
+        "name": "escenario_pesos",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "PREDICADO OBLIGATORIO en cualquier agregación. LOS CUATRO ESCENARIOS ESTÁN MATERIALIZADOS POR CADA matcher_version (427 marcas × 4 = 1.708 filas por versión; con las dos versiones vivas, 3.416 en la tabla — conteo al 2026-10-06, 'alias-v2' y 'alias-v4'). El vigente es 'D'. Cuidado: COUNT(DISTINCT brand_id) sobre la tabla entera sigue dando 427 aunque falte un escenario completo — la validación miente si no se filtra. Por eso las invariantes se verifican por escenario Y por matcher_version, nunca sobre el total."
+      },
+      {
+        "name": "calculado_at",
+        "type": "TIMESTAMP",
+        "mode": "REQUIRED",
+        "description": "Cuándo se calculó esta fila. Se REESCRIBE cuando se recalcula: a diferencia de segunlaia.menciones, que es insert-if-absent porque una mención observada no cambia, esta tabla es un cálculo derivado que se rehace cuando llegan respuestas nuevas."
+      },
+      {
+        "name": "dimension",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Siempre 'visibilidad'. ESTA TABLA NO ES EL ÍNDICE SEGUNLAIA: cubre una de sus dimensiones, con la fórmula anterior a D47 (corpus 1.1 + 1.3 juntos). El índice vigente se calcula en dimension_marca."
+      },
+      {
+        "name": "dimensiones_del_indice",
+        "type": "INTEGER",
+        "mode": "REQUIRED",
+        "description": "Siempre 5: es el rótulo del mapa de 5 dimensiones que regía cuando se calculó, y no se reescribió. El mapa vigente tiene 7."
+      },
+      {
+        "name": "brand_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Marca del universo Alpha. Las 427 aparecen exactamente una vez por (run_id, matcher_version, escenario_pesos)."
+      },
+      {
+        "name": "nombre",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Nombre canónico de la marca, para mostrar. Sale del YAML del universo, no del texto de las respuestas."
+      },
+      {
+        "name": "category_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Categoría en la que compite. Visibilidad se rankea DENTRO de la categoría: el universo de comparación son las marcas de esta categoría, no las 427."
+      },
+      {
+        "name": "categoria_marcas",
+        "type": "INTEGER",
+        "mode": "REQUIRED",
+        "description": "Cuántas marcas compiten en esta categoría (3 a 18). Hay que mostrarlo junto a la posición: '1º de 11' dice algo que '1º' no dice."
+      },
+      {
+        "name": "visibilidad",
+        "type": "FLOAT",
+        "mode": "REQUIRED",
+        "description": "CONGELADA (fórmula vis-f1, anterior a D47-D51; último cálculo 2026-10-01). Puntaje 0–100. UN CERO ES UN CERO MEDIDO, NO UN DATO FALTANTE: ninguna de las 36 respuestas de su categoría la nombró. NO es comparable entre categorías: está confundido con el tamaño de la categoría (media 56,0 en las de 3–5 marcas contra 23,7 en las de 13–18; MEDIDO 2026-10-06 sobre escenario_pesos='D', matcher_version='alias-v2'). Para comparar está percentil_en_categoria. No es el puntaje de dimension_marca."
+      },
+      {
+        "name": "presencia",
+        "type": "FLOAT",
+        "mode": "REQUIRED",
+        "description": "CONGELADA (fórmula vis-f1, anterior a D47-D51; último cálculo 2026-10-01). 0–100. Porcentaje de respuestas donde la marca aparece, promediado por superficie y ponderado por escenario_pesos. NO es la presencia_efectiva de dimension_marca: allá una mención más allá de los mil caracteres cuenta cero, y acá cuenta."
+      },
+      {
+        "name": "prominencia",
+        "type": "FLOAT",
+        "description": "CONGELADA (fórmula vis-f1, anterior a D47-D51; último cálculo 2026-10-01). 0–100. Qué tan arriba sale cuando sale. DERIVADA: visibilidad / presencia × 100, así que presencia × prominencia / 100 = visibilidad. Acotada a 100 en esta tabla (máximo medido 2026-10-14: 100). NULL cuando presencia = 0."
+      },
+      {
+        "name": "posicion_categoria",
+        "type": "INTEGER",
+        "mode": "REQUIRED",
+        "description": "Posición 1-based dentro de la categoría, estilo deportivo (1,1,3…). El empate YA ESTÁ RESUELTO acá. NO SIRVE PARA COMPARAR DOS MEDICIONES: 105 de 427 marcas cambian de puesto moviéndose MENOS que el umbral de su categoría, y 47 de ellas con menos de 1 punto (MEDIDO 2026-10-06 entre los escenarios C y D con matcher_version='alias-v2') — cruzan la frontera de un grupo de empate, no se mueven. Para seguir un cambio hay que comparar visibilidad contra umbral_empate_categoria."
+      },
+      {
+        "name": "empatada_con",
+        "type": "STRING",
+        "mode": "REPEATED",
+        "description": "brand_ids que comparten posicion_categoria con esta marca. Simétrico. Viaja resuelto para que nadie tenga que reaplicar el umbral aguas abajo."
+      },
+      {
+        "name": "umbral_empate_categoria",
+        "type": "FLOAT",
+        "mode": "REQUIRED",
+        "description": "Piso de ruido de ESTA categoría al 90 % de confianza. Dos marcas separadas por menos que esto son indistinguibles: es la vara para comparar dos mediciones. DEPENDE DE matcher_version, porque se mide sobre las mismas menciones que el puntaje — 3,56 a 9,54 en 'alias-v2' (σ global 3,52) y 3,62 a 9,52 en 'alias-v4' (σ global 3,54), rangos MEDIDOS 2026-10-06 sobre escenario_pesos='D'. Comparar filas de versiones distintas exige elegir una vara, no promediarlas."
+      },
+      {
+        "name": "percentil_global",
+        "type": "FLOAT",
+        "mode": "REQUIRED",
+        "description": "DEPRECADO — alias de percentil_en_categoria, mismo valor. EL NOMBRE ES FALSO: el percentil es dentro de la categoría, no del universo de 427 marcas. SE ELIMINA EL 2026-10-16. Migrar a percentil_en_categoria."
+      },
+      {
+        "name": "respuestas",
+        "type": "INTEGER",
+        "mode": "REQUIRED",
+        "description": "CONGELADA (fórmula vis-f1, anterior a D47-D51; último cálculo 2026-10-01). Cobertura: siempre 36 = 6 superficies × 2 reactivos (1.1 y 1.3) × 3 repeticiones. D47 sacó 1.3 de Visibilidad, así que la fórmula vigente usa 18."
+      },
+      {
+        "name": "sensibilidad_pesos",
+        "type": "FLOAT",
+        "mode": "REQUIRED",
+        "description": "Rango del puntaje entre los cuatro escenarios de pesos. Señal continua de cuánto depende el número del ponderador; las marcas concentradas en pocas superficies son las que más se mueven."
+      },
+      {
+        "name": "sensibilidad_alta",
+        "type": "BOOLEAN",
+        "mode": "REQUIRED",
+        "description": "sensibilidad_pesos > 2 × umbral_empate_categoria. Son 36 de 427 marcas, el 8,4 % de las 1.708 filas de una matcher_version (MEDIDO 2026-10-06 sobre 'alias-v2'). ES PROPIEDAD DE LA MARCA Y NO DE LA FILA: la sensibilidad se mide ENTRE escenarios, así que las 36 son las mismas en los cuatro. El factor 2 sale de la distribución: a 1× se encendería en el 37,2 % de las filas (misma medición) y dejaría de ser una advertencia."
+      },
+      {
+        "name": "superficies",
+        "type": "RECORD",
+        "mode": "REPEATED",
+        "fields": [
+          {
+            "name": "plataforma",
+            "type": "STRING",
+            "mode": "REQUIRED",
+            "description": "Una de las seis superficies medidas: chatgpt, claude, copilot, gemini, google_ai_mode, perplexity. Las seis aparecen en todas las filas."
+          },
+          {
+            "name": "peso",
+            "type": "FLOAT",
+            "mode": "REQUIRED",
+            "description": "Peso normalizado de esta superficie en el escenario de esta fila (suman 1). Los pesos declarados con que se calculó venían redondeados y sumaban 99,8, por eso el 30,8 % de ChatGPT es 30,86 % real. Desde D48 los declarados suman 100,00 exacto; esta tabla no lo recibió."
+          },
+          {
+            "name": "peso_es_juicio",
+            "type": "BOOLEAN",
+            "mode": "REQUIRED",
+            "description": "TRUE significa que ese peso NO SALE DE UNA MEDICIÓN. En esta tabla es TRUE solo en google_ai_mode (verificado 2026-10-14 en las 3.416 filas): una superficie pasiva que el estudio de uso no podía capturar, así que su 30,8 % codificaba una decisión. Desde D48 la encuesta de uso de plataformas (ver `scoring/pesos.py`) la midió y es FALSE en las seis, pero solo en dimension_marca."
+          },
+          {
+            "name": "visibilidad",
+            "type": "FLOAT",
+            "mode": "REQUIRED",
+            "description": "Puntaje 0–100 que da esta superficie por su cuenta, sin ponderar. Es la media interna de la superficie, calculada con la misma mecánica de tramos que el puntaje general."
+          },
+          {
+            "name": "presencia",
+            "type": "FLOAT",
+            "mode": "REQUIRED",
+            "description": "Porcentaje de las 6 respuestas de esta superficie donde la marca aparece. Solo toma 7 valores posibles (0, 16,7, 33,3, …, 100). No es presencia_efectiva: esta tabla no tiene esa columna."
+          },
+          {
+            "name": "prominencia",
+            "type": "FLOAT",
+            "description": "Qué tan arriba sale en esta superficie cuando sale. NULL si la marca no aparece en ninguna de sus 6 respuestas."
+          },
+          {
+            "name": "respuestas",
+            "type": "INTEGER",
+            "mode": "REQUIRED",
+            "description": "Cobertura de esta superficie: siempre 6 = 2 reactivos × 3 repeticiones (la fórmula vigente usa 3)."
+          }
+        ],
+        "description": "Apertura por superficie: el puntaje que cada una da por su cuenta. Es lo que hace accionable la ficha — 80 % en una superficie y 10 % en otra es un problema distinto a 45 % en todas."
+      },
+      {
+        "name": "percentil_en_categoria",
+        "type": "FLOAT",
+        "description": "Percentil de Hazen (n−rango+0,5)/n dentro de LA CATEGORÍA: n es el tamaño de la categoría (3 a 18), no 427. Usa el RANGO MEDIO del grupo de empate, no su mejor posición, así que promedia 50,00 exacto por identidad algebraica. Ordenar las 427 marcas por este campo es un uso previsto —es la única forma de comparar entre categorías—, PERO EL ORDEN RESULTANTE NO ES ORDEN DE VISIBILIDAD: Explora es 1ª de 6 con visibilidad 35,0 y Mutual de Seguridad es 2ª de 3 con visibilidad 79,8 y presencia 100,0 (MEDIDO 2026-10-06 sobre escenario_pesos='D', matcher_version='alias-v2'). Son dos preguntas distintas: «cuánto de tu categoría le ganaste» y «cuánto te nombran»."
+      }
+    ]
+  },
+  "clustering": {
+    "fields": [
+      "run_id",
+      "category_id"
+    ]
+  }
+}

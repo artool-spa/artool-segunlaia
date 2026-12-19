@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{NOMBRE_DEL_PANEL}} — Visibilidad de marca</title>
+<meta name="description" content="Cómo aparecen las marcas chilenas en las respuestas de los asistentes de inteligencia artificial, categoría por categoría.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{NOMBRE_DEL_PANEL}}">
+<meta property="og:title" content="Esto dice la IA sobre las marcas chilenas">
+<meta property="og:description" content="Cómo aparecen las marcas chilenas en las respuestas de los asistentes de inteligencia artificial, categoría por categoría.">
+<meta property="og:url" content="__ORIGEN_PUBLICO__/panel">
+<meta property="og:locale" content="es_CL">
+<meta property="og:image" content="__ORIGEN_PUBLICO__/static/og-panel.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{NOMBRE_DEL_PANEL}}: Esto dice la IA sobre las marcas chilenas">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/static/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/static/icono-512.png" type="image/png" sizes="512x512">
+<link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
+<script>
+(function () {
+  var CLAVE = "panel-tema";
+  var ESTADOS = ["claro", "oscuro"];
+  var raiz = document.documentElement;
+  var consulta = null;
+  try { consulta = window.matchMedia("(prefers-color-scheme: dark)"); } catch (e) { consulta = null; }
+  function guardado() {
+    try {
+      var v = window.localStorage.getItem(CLAVE);
+      return ESTADOS.indexOf(v) >= 0 ? v : null;
+    } catch (e) { return null; }
+  }
+  var elegido = guardado();
+  function resuelto() {
+    if (elegido) return elegido;
+    return consulta && consulta.matches ? "oscuro" : "claro";
+  }
+  function aplicar() {
+    raiz.setAttribute("data-tema", resuelto());
+    try { document.dispatchEvent(new CustomEvent("tema-panel")); } catch (e) { /* sin evento */ }
+  }
+  function elegir(nuevo) {
+    if (ESTADOS.indexOf(nuevo) < 0) return;
+    elegido = nuevo;
+    try { window.localStorage.setItem(CLAVE, nuevo); } catch (e) { /* no se recuerda, pero se aplica */ }
+    aplicar();
+  }
+  function alCambiarElSistema() { if (!elegido) aplicar(); }
+  if (consulta) {
+    if (consulta.addEventListener) consulta.addEventListener("change", alCambiarElSistema);
+    else if (consulta.addListener) consulta.addListener(alCambiarElSistema);
+  }
+  window.addEventListener("storage", function (e) {
+    if (e.key === CLAVE || e.key === null) { elegido = guardado(); aplicar(); }
+  });
+  window.temaPanel = { estados: ESTADOS, estado: function () { return elegido; }, resuelto: resuelto, elegir: elegir };
+  aplicar();
+})();
+</script>
+<link rel="stylesheet" href="/static/styles.css">
+<link rel="stylesheet" href="/static/rubros.css">
+<script src="https://www.gstatic.com/firebasejs/12.19.0/firebase-app-compat.js" integrity="sha384-aUtWR1iCiOCHS8pn1nKNXMZm3I/eDrV63IXWXgE+mHHqJfYTWYV+jGk0sCXz57+U" crossorigin="anonymous" defer></script>
+<script src="https://www.gstatic.com/firebasejs/12.19.0/firebase-auth-compat.js" integrity="sha384-ZRqyA8Xkw0A6FmVya9A0Werzt9yjKKAp2TCzqVJjHK1O3oyb0z9jMxpkWPVoFtUm" crossorigin="anonymous" defer></script>
+</head>
+<body>
+
+<header class="cabecera">
+  <button type="button" class="sia-logo" id="sia-logo" aria-label="{{NOMBRE_DEL_PANEL}}. Ir a los rubros">
+    <span class="sia-punto" aria-hidden="true"></span>
+    <span class="sia-nombre" aria-hidden="true">{{NOMBRE_DEL_PANEL}}</span>
+  </button>
+  <div class="marca-app">
+    <span class="punto"></span>
+    <div>
+      <h1>{{NOMBRE_DEL_PANEL}}</h1>
+      <p class="corrida" id="corrida">—</p>
+      <p class="medicion" id="medicion" hidden></p>
+      <p class="veredicto" id="veredicto" hidden></p>
+    </div>
+  </div>
+  <nav class="migas" id="migas"></nav>
+  <button type="button" id="volver-rubros" class="cg-ver sia-volver" hidden><span class="cg-ver-flecha" aria-hidden="true">←</span><span>Volver<span class="sia-volver-largo"> a todos los rubros</span></span></button>
+  <div class="tema" id="tema" role="group" aria-label="Tema de la pantalla">
+    <button type="button" class="tema-op" data-tema-op="claro" aria-label="Tema claro" title="Tema claro" aria-pressed="false"></button>
+    <button type="button" class="tema-op" data-tema-op="oscuro" aria-label="Tema oscuro" title="Tema oscuro" aria-pressed="false"></button>
+  </div>
+  <button type="button" id="salir" class="btn-salir" title="Cerrar sesión" hidden>Salir</button>
+</header>
+
+<main id="vista"><p class="cargando">Cargando…</p></main>
+
+<footer class="pie-legal">
+  <p class="pie-beta">Esta herramienta está en versión beta e irá incorporando actualizaciones en el tiempo.</p>
+  <p class="pie-beta pie-credito">Basado en Según la IA, de <a href="https://www.artool.cl" target="_blank" rel="noopener">Artool</a>.</p>
+</footer>
+
+<div id="login" class="login" hidden>
+  <div class="caja-login">
+    <h2>{{NOMBRE_DEL_PANEL}}</h2>
+    <p id="login-msg" class="nota"></p>
+    <div id="login-btn"></div>
+    <p class="nota tenue">El acceso es solo para cuentas con permiso para ver
+      el panel. Si entras con una cuenta sin acceso, el sistema no te deja
+      pasar.</p>
+  </div>
+</div>
+
+<div id="globo" class="globo" role="tooltip" hidden></div>
+
+<dialog id="respuesta-completa" class="f-resp" aria-labelledby="resp-tit">
+  <div class="f-resp-top"><h2 id="resp-tit"></h2><button type="button" class="cerrar" id="resp-cerrar">Cerrar</button></div>
+  <div class="f-resp-meta" id="resp-meta"></div>
+  <div class="f-resp-cuerpo" id="resp-cuerpo"></div>
+</dialog>
+
+<dialog id="elegir-marca" class="f-resp f-elegir" aria-labelledby="elegir-tit">
+  <div class="f-resp-top"><h2 id="elegir-tit"></h2><button type="button" class="cerrar" id="elegir-cerrar">Cerrar</button></div>
+  <div class="f-resp-meta" id="elegir-meta"></div>
+  <div class="f-resp-cuerpo" id="elegir-cuerpo"></div>
+  <div class="f-elegir-pie" id="elegir-pie"></div>
+</dialog>
+
+<script src="/static/precarga.js"></script>
+<script src="/static/rubros.js"></script>
+<script src="/static/citas.js"></script>
+<script src="/static/app.js"></script>
+<script src="/static/respuestas.js"></script>
+<script src="/static/tutorial.js"></script>
+</body>
+</html>

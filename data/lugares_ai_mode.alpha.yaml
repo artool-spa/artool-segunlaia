@@ -1,0 +1,757 @@
+# Nombre de Google Maps de cada lugar de las tarjetas de Google AI Mode de la
+# corrida alpha-v1-20260919. Clave: data_id del link «Cómo llegar».
+# Solo para mostrar; no es una mención ni atribuye a una marca.
+# Lo produce `scripts/lugares_ai_mode.py`.
+"0x89e3775af30affc3:0xff85e6afc8a41a4":
+  nombre: Cambridge College
+  place_id: ChIJw_8K81p344kRpEGK_Gpe-A8
+  direccion: 500 Rutherford Ave, Charlestown, MA 02129, Estados Unidos
+  website: http://www.cambridgecollege.edu/
+  pais: Estados Unidos
+  consultado: '2026-11-17'
+"0x91521156921bc77d:0x9de1d5567b930e8":
+  nombre: Red de Salud UC CHRISTUS
+  place_id: ChIJfccbklYRUpER6DC5Z1Ud3gk
+  direccion: Aníbal Pinto, 1100486 Iquique, Tarapacá
+  pais: Chile
+  consultado: '2026-11-17'
+"0x915aa9948be173dd:0xb1a4bd85586209fa":
+  nombre: Santa Isabel
+  place_id: ChIJ3XPhi5SpWpER-gliWIW9pLE
+  direccion: 21 de Mayo 501, 1000503 Arica, Arica y Parinacota
+  website: https://www.santaisabel.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x915aa9ac5ed1ec97:0xb5730c455b1d2b43":
+  nombre: Santa Isabel
+  place_id: ChIJl-zRXqypWpERQysdW0UMc7U
+  direccion: Alejandro Azolas 2899, Arica, Arica y Parinacota
+  website: https://www.santaisabel.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x96147f14686b395b:0x2f3194e5ecfa41c0":
+  nombre: Casino Enjoy de Pucón
+  place_id: ChIJWzlraBR_FJYRwEH67OWUMS8
+  direccion: Miguel Ansorena 23, Pucon, Pucón, Araucanía
+  website: http://www.enjoy.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9614d10415489d19:0x13ff4ebe12c44d73":
+  nombre: Patio Outlet Temuco
+  place_id: ChIJGZ1IFQTRFJYRc03EEr5O_xM
+  direccion: Av. de los Poetas 249, 4780000 Temuco, Araucanía
+  website: https://patiooutlettemuco.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9615ee66e6659b05:0x52e4cea3623f99c9":
+  nombre: Supermercado Lider
+  place_id: ChIJBZtl5mbuFZYRyZk_YqPO5FI
+  direccion: Coronel Santiago Bueras 1400, 5111057 Valdivia, Los Ríos
+  website: https://www.lider.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x966275497238bc3f:0x6c3a16dd6cde6fd6":
+  nombre: Arauco Premium Outlet Curauma
+  place_id: ChIJP7w4ckl1YpYR1m_ebN0WOmw
+  direccion: Av. Lomas de la Luz 4650, Curauma, Valparaíso
+  website: https://www.araucopremiumoutletcurauma.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662b8631c044397:0x191d39485f5487c7":
+  nombre: Dunalastair School Chicureo
+  place_id: ChIJl0MEHGO4YpYRx4dUX0g5HRk
+  direccion: Camino del Solar 9300, Chicureo, Colina, Región Metropolitana
+  website: https://www.dunalastair.cl/nuestras-sedes/chicureo/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662c0b826dd4fb3:0x91adb5570148d070":
+  nombre: Mall Arauco Quilicura
+  place_id: ChIJs0_dJrjAYpYRcNBIAVe1rZE
+  direccion: Av. Bernardo O'Higgins 581, 8700000 Quilicura, Región Metropolitana
+  website: https://www.araucoquilicura.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662c131490b4629:0xbb85fa790de0e491":
+  nombre: Colegio Manquecura lo Campino
+  place_id: ChIJKUYLSTHBYpYRkeTgDXn6hbs
+  direccion: Cam. del Cerro 2700, Quilicura, Región Metropolitana
+  website: http://www.manquecura.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662c488f6fb7f27:0x5d92d4b6e8ec7901":
+  nombre: Clínica RedSalud Santiago - Servicios de Urgencia
+  place_id: ChIJJ3_79ojEYpYRAXns6LbUkl0
+  direccion: Av. Alameda Libertador Bernardo O'Higgins 4850, Estación Central, Región Metropolitana
+  website: https://www.redsalud.cl/clinicas/clinica-redsalud-santiago?utm_source=google&utm_medium=organic&utm_campaign=google-business-profile
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662c500294c7299:0xed941875b92f976b":
+  nombre: Cenco Alto Las Condes
+  place_id: ChIJmXJMKQDFYpYRa5cvuXUYlO0
+  direccion: Av. Pdte. Kennedy Lateral 9001, 7591567 Las Condes, Región Metropolitana
+  website: https://www.cencomalls.cl/altolascondes
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662c50bf6f7d473:0x3421746912160f9b":
+  nombre: Juegos Diana
+  place_id: ChIJc9T39gvFYpYRmw8WEml0ITQ
+  direccion: San Diego 438, 8330487 Santiago, Región Metropolitana
+  website: http://www.juegosdiana.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662c51c9c11dcaf:0xefdd258148ec6d32":
+  nombre: Fantasilandia
+  place_id: ChIJr9wRnBzFYpYRMm3sSIEl3e8
+  direccion: Parque O'Higgins - Av. Beauchef 938, Santiago, Región Metropolitana
+  website: http://www.fantasilandia.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662c538df51a633:0xa635ef54ba395b25":
+  nombre: Super 10
+  place_id: ChIJM6ZR3zjFYpYRJVs5ulTvNaY
+  direccion: San Diego 2115, 8361330 Santiago, Región Metropolitana
+  website: http://www.super10.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662c56b7cbff303:0x890c37643304d45":
+  nombre: Jumbo
+  place_id: ChIJA_O_fGvFYpYRRU0wQ3bDkAg
+  direccion: Av. Independencia 565, 8380538 Independencia, Región Metropolitana
+  website: https://www.jumbo.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662c57691330109:0x8f0851bcb43b70b0":
+  nombre: Carl’s Jr.
+  place_id: ChIJCQEzkXbFYpYRsHA7tLxRCI8
+  direccion: Huérfanos 830, Local 4300, San Antonio, 8320000 Santiago, Región Metropolitana
+  website: https://www.carlsjr.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662c588a838c385:0xb5026872e1f05af6":
+  nombre: Clínica Santa María
+  place_id: ChIJhcM4qIjFYpYR9lrw4XJoArU
+  direccion: Av. Sta. María 0500, 7520349 Providencia, Región Metropolitana
+  website: http://www.clinicasantamaria.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662c590bed0b843:0x8e0eb01392a4ae50":
+  nombre: Sportlife Purísima
+  place_id: ChIJQ7jQvpDFYpYRUK6kkhOwDo4
+  direccion: Antonia López de Bello 100, 8420484 Recoleta, Región Metropolitana
+  website: http://www.sportlife.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662c598b025a93b:0xdea0109626358aa3":
+  nombre: Hotel Magnolia Santiago de Chile
+  place_id: ChIJO6klsJjFYpYRo4o1JpYQoN4
+  direccion: Huérfanos 539, 8320150 Santiago, Región Metropolitana
+  website: https://hotelmagnolia.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662c5993f6123b3:0xbb53a2d711b67a56":
+  nombre: Hotel Cumbres Lastarria
+  place_id: ChIJsyNhP5nFYpYRVnq2EdeiU7s
+  direccion: José Victorino Lastarria 299, 8320144 Santiago, Región Metropolitana
+  website: http://www.cumbreslastarria.com/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662c59e5b95e71b:0xbdffac1104196ff4":
+  nombre: Clínica UC Christus
+  place_id: ChIJG-eVW57FYpYR9G8ZBBGs_70
+  direccion: Lira 40, Santiago, Región Metropolitana
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662c59e70b34caf:0x975bce90b363c3b8":
+  nombre: Hospital Clínico UC CHRISTUS
+  place_id: ChIJr0yzcJ7FYpYRuMNjs5DOW5c
+  direccion: Marcoleta 367, 8320165 Santiago, Región Metropolitana
+  website: https://www.ucchristus.cl/red-de-atencion/hospital-clinico?utm_campaign=gbp&utm_content=hospital-clinico&utm_medium=organic&utm_source=google
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662c5ae76ee9d7d:0x98ff5a8a9e6f1b72":
+  nombre: Supermercado Tottus Catedral
+  place_id: ChIJfZ3udq7FYpYRchtvnopa_5g
+  direccion: Catedral 1850, 8340318 Santiago, Región Metropolitana
+  website: https://www.tottus.cl/tottus-cl
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662c5af310ed599:0xf60888cc05a07cdb":
+  nombre: Upcore Fitness Agustinas
+  place_id: ChIJmdUOMa_FYpYR23ygBcyICPY
+  direccion: Agustinas 1611, 8340426 Santiago, Región Metropolitana
+  website: http://upcorefitness.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662c5be392e19a9:0x9971d897a27d16f5":
+  nombre: Clínica Dávila
+  place_id: ChIJqRkuOb7FYpYR9RZ9opfYcZk
+  direccion: Av. Recoleta 464, 8431661 Recoleta, Región Metropolitana
+  website: http://www.davila.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662c5c6e9f24c7d:0xdac30e2572350671":
+  nombre: Hospital Clínico de la Universidad de Chile
+  place_id: ChIJfUzy6cbFYpYRcQY1ciUOw9o
+  direccion: 8380453 Independencia, Región Metropolitana
+  website: https://www.redclinica.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662c5c97202341b:0x8098829b456eca8b":
+  nombre: SuperBodega aCuenta
+  place_id: ChIJGzQCcsnFYpYRi8puRZuCmIA
+  direccion: Av. Fermín Vivaceta 827, 8380503 Independencia, Región Metropolitana
+  website: https://www.acuenta.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662c5ce221cc959:0x33a7ed6787d646c5":
+  nombre: Clínica INDISA
+  place_id: ChIJWckcIs7FYpYRxUbWh2ftpzM
+  direccion: Av. Sta. Maria 1810, 7520440 Providencia, Región Metropolitana
+  website: http://www.indisa.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662c5ce40e213e9:0x85b8f03bacc9202b":
+  nombre: Johnny Rockets Fantasilandia
+  place_id: ChIJ6RPiQM7FYpYRKyDJrDvwuIU
+  direccion: Av. Beauchef 938, Santiago, Región Metropolitana
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662c5d34d2bfd6b:0x32aa3b178ae380b8":
+  nombre: Gimnasio Smart Fit - Estación Central
+  place_id: ChIJa_0rTdPFYpYRuIDjihc7qjI
+  direccion: San Francisco de Borja 84, 9160018 Estación Central, Región Metropolitana
+  website: https://www.smartfit.cl/gimnasios/estacion-central?utm_campaign=gmb&utm_content=RMCETC1&utm_medium=maps&utm_source=google
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662c5d6d62825d7:0x3728b7d8d3a2b20e":
+  nombre: Unimarc
+  place_id: ChIJ1yUo1tbFYpYRDrKi09i3KDc
+  direccion: Compañía de Jesus 1214, Santiago, Región Metropolitana
+  website: http://www.unimarc.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662c5eb69a0a5dd:0x68e62560792cb850":
+  nombre: Parque Bicentenario de la Infancia
+  place_id: ChIJ3aWgaevFYpYRULgseWAl5mg
+  direccion: Av. Perú 1001, 8420177 Recoleta, Región Metropolitana
+  website: http://www.parquemet.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662c68c05438e0b:0x6b3a627cc0b6e8a":
+  nombre: Alvi
+  place_id: ChIJC45DBYzGYpYRim4LzCemswY
+  direccion: Av. Independencia 4154, 8550873 Conchalí, Región Metropolitana
+  website: https://www.alvi.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662c750af4802db:0x198edbaed2ba2e8f":
+  nombre: Arauco Premium Outlet Buenaventura
+  place_id: ChIJ2wJIr1DHYpYRjy660q7bjhk
+  direccion: San Ignacio 500, Y 300, Quilicura, Región Metropolitana
+  website: https://www.araucopremiumoutletbuenaventura.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662c8b607a180ed:0x4e4e80209e5396ac":
+  nombre: Saint George's College
+  place_id: ChIJ7YChB7bIYpYRrJZTniCATk4
+  direccion: Santa Cruz 5400, 7660103 Vitacura, Región Metropolitana
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662c8caad19b203:0xb9b643757f866303":
+  nombre: Colegio Santa Ursula
+  place_id: ChIJA7IZrcrIYpYRA2OGf3VDtrk
+  direccion: Av. Nueva Costanera 4190, 7630195 Vitacura, Región Metropolitana
+  website: http://www.csuv.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662c8d9b625c549:0xb9cb91011ff91d62":
+  nombre: Inmobiliaria Manquehue
+  place_id: ChIJScUlttnIYpYRYh35HwGRy7k
+  direccion: Sta. María 6350, Santiago, Vitacura, Región Metropolitana
+  website: http://www.imanquehue.com/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662c953bbf36f0d:0xe463fe08fac5b117":
+  nombre: Colegio Tabancura
+  place_id: ChIJDW_zu1PJYpYRF7HF-gj-Y-Q
+  direccion: Las Hualtatas 10500, Vitacura, Región Metropolitana
+  website: http://www.tabancura.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662c95d4533595d:0xa14ce1816b1140f6":
+  nombre: Performance By Youtopia
+  place_id: ChIJXVkzRV3JYpYR9kARa4HhTKE
+  direccion: Costanera Sur S.J.E. de Balaguer 5970, 7640804 Vitacura, Región Metropolitana
+  website: https://youtopia.company/performance/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662cbe4713d1027:0x797a11727d09d1c3":
+  nombre: Mampato Lo Barnechea
+  place_id: ChIJJxA9ceTLYpYRw9EJfXIRenk
+  direccion: Av. Raúl Labbé 12150, 7690358 Lo Barnechea, Región Metropolitana
+  website: http://www.mampato.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662cbe695584823:0xec25b68d42973372":
+  nombre: Colegio Los Alerces
+  place_id: ChIJI0hYlebLYpYRcjOXQo22Jew
+  direccion: El Radal 437, 7690347 Santiago, Lo Barnechea, Región Metropolitana
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662cbfb86a71b01:0x1bae5a4094d4d823":
+  nombre: The Mayflower School
+  place_id: ChIJARunhvvLYpYRI9jUlEBarhs
+  direccion: Cam. de La Laguna 13675, Colegio Apoquíndo, Lo Barnechea, Región Metropolitana
+  website: http://www.mayflower.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662cc10b5acf00f:0x1469be6f526f8eef":
+  nombre: Colegio Cordillera de las Condes
+  place_id: ChIJD_CstRDMYpYR745vUm--aRQ
+  direccion: C. Los Pumas 12015, 7610365 Las Condes, Región Metropolitana
+  website: http://www.colegiocordillera.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662cc135b02d379:0x238bffeac0b50bce":
+  nombre: Colegio Cumbres
+  place_id: ChIJedMCWxPMYpYRzgu1wOr_iyM
+  direccion: Av. Plaza 1150, 7610702 Las Condes, Región Metropolitana
+  website: https://www.colegiocumbres.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662cc3e6d47e203:0xc93138dfe40b1566":
+  nombre: Hospital Universidad de los Andes
+  place_id: ChIJA-JHbT7MYpYRZhUL5N84Mck
+  direccion: Av. Plaza 2501, Las Condes, Región Metropolitana
+  website: http://www.clinicauandes.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662cd002718280f:0x9276a55fb05ce6e2":
+  nombre: clinica san carlos de apoquindo
+  place_id: ChIJDygYJwDNYpYR4uZcsF-ldpI
+  direccion: Cam. El Alba 1257, 7600013 Las Condes, Región Metropolitana
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662ce4a396cff93:0x3da8a6f37f2ba003":
+  nombre: Mallplaza Egaña
+  place_id: ChIJk_9sOUrOYpYRA6Arf_OmqD0
+  direccion: Av. Larraín 5862, 7870154 La Reina, Región Metropolitana
+  website: https://www.mallplaza.com/cl/egana
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662ce540768e5cf:0xb8bff7fb1ec635e5":
+  nombre: The Grange School
+  place_id: ChIJz-VoB1TOYpYR5TXGHvv3v7g
+  direccion: Av. Príncipe de Gales 6154, 7850179 La Reina, Región Metropolitana
+  website: http://www.grange.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662ceab301a71ef:0x7e9be62b67a518af":
+  nombre: Clínica Las Condes
+  place_id: ChIJ73EaMKvOYpYRrxilZyvmm34
+  direccion: Estoril 450, 7591047 Las Condes, Región Metropolitana
+  website: https://www.clinicalascondes.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662ced513235f8f:0xb555d18f0071c68c":
+  nombre: Clínica Alemana Vitacura
+  place_id: ChIJj18jE9XOYpYRjMZxAI_RVbU
+  direccion: Av. Manquehue Nte. 1410, Vitacura, Región Metropolitana
+  website: https://www.clinicaalemana.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662cee3678a948d:0xed63de86270a96a1":
+  nombre: Colegio la Girouette
+  place_id: ChIJjZSKZ-POYpYRoZYKJ4beY-0
+  direccion: Mar del Sur 1238, 7580646 Las Condes, Región Metropolitana
+  website: https://www.lagirouette.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662cf002aba888b:0x132517345dbf23cf":
+  nombre: Mall Casacostanera
+  place_id: ChIJi4i6KgDPYpYRzyO_XTQXJRM
+  direccion: Av. Nueva Costanera 3900, Vitacura, Las Condes, Región Metropolitana
+  website: http://www.casacostanera.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662cf0071a27bff:0xf84e42384adb6517":
+  nombre: Red de Salud UC•CHRISTUS
+  place_id: ChIJ_3uicQDPYpYRF2XbSjhCTvg
+  direccion: Av. Irarrázaval 3419, 7760050 Ñuñoa, Región Metropolitana
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662cf10a53f063b:0x746b78834ab6c395":
+  nombre: Colegio del Verbo Divino
+  place_id: ChIJOwY_pRDPYpYRlcO2SoN4a3Q
+  direccion: Pdte Errázuriz 4055, 7550595 Las Condes, Región Metropolitana
+  website: http://www.cvd.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662cf157a137a0f:0xc1dbeab9a088b2aa":
+  nombre: The Ritz-Carlton
+  place_id: ChIJD3oTehXPYpYRqrKIoLnq28E
+  direccion: El Alcalde 15, 7550655 Las Condes, Región Metropolitana
+  website: https://www.ritzcarlton.com/en/hotels/sclrz-the-ritz-carlton-santiago/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662cf187dcc09e3:0x8a4080162b6c9777":
+  nombre: Inmobiliaria Paz
+  place_id: ChIJ4wnMfRjPYpYRd5dsKxaAQIo
+  direccion: Av. Apoquindo 4501, piso 21, 7580125 Las Condes, Región Metropolitana
+  website: http://www.paz.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662cf2727878867:0x8ef3a04e34dbdffe":
+  nombre: Viña Casas del Bosque
+  place_id: ChIJZ4iHJyfPYpYR_t_bNE6g844
+  direccion: Ex Fundo Santa Rosa - Hijuela Nº 2, Casablanca, Valparaíso
+  website: http://casasdelbosque.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662cf27e9c967f9:0x599df287ac39d396":
+  nombre: KidZania Santiago
+  place_id: ChIJ-WfJ6SfPYpYRltM5rIfynVk
+  direccion: Parque Araucano -Boulevard -Av Manquehue, Pdte. Riesco 5330, 7560996 Las Condes, Región Metropolitana
+  website: https://santiago.kidzania.com/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662cf28a4680247:0x278141c17f8ab414":
+  nombre: Coquinaria
+  place_id: ChIJRwJopCjPYpYRFLSKf8FBgSc
+  direccion: Av. Pdte. Kennedy 5413, Loc 348, 7560995 Las Condes, Región Metropolitana
+  website: https://www.kitchencenter.cl/collections/marcas-coquinaria
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662cf3e317333df:0x36188b8f1d177047":
+  nombre: FerradaNehme | Abogados
+  place_id: ChIJ3zNzMT7PYpYRR3AXHY-LGDY
+  direccion: Orinoco 90, Piso 16, 7560970 Las Condes, Región Metropolitana
+  website: http://www.fn.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662cf4050180f93:0x630339575654301c":
+  nombre: Barros & Errázuriz
+  place_id: ChIJkw8YUEDPYpYRHDBUVlc5A2M
+  direccion: Isidora Goyenechea 2939, Piso 10, 7550101 Las Condes, Región Metropolitana
+  website: http://www.bye.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662cf417e7da9dd:0x7e6534b442484dbf":
+  nombre: Carey
+  place_id: ChIJ3al9fkHPYpYRv01IQrQ0ZX4
+  direccion: Isidora Goyenechea 2800, 7550647 Santiago, Las Condes, Región Metropolitana
+  website: https://www.carey.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662cf69d4854951:0x9a87ef2fefaad0df":
+  nombre: Cenco Costanera
+  place_id: ChIJUUmF1GnPYpYR39Cq7y_vh5o
+  direccion: Andrés Bello Avenue 2425, Providencia, Santiago, Región Metropolitana
+  website: https://www.cencomalls.cl/costanera
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662cf69d7f29b93:0x88609f702a71e691":
+  nombre: Jumbo
+  place_id: ChIJk5vy12nPYpYRkeZxKnCfYIg
+  direccion: Av. Andrés Bello 2465, Piso 1, 7510689 Santiago, Providencia, Región Metropolitana
+  website: https://www.jumbo.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662cf71e9154efb:0xdff433de95ed5b99":
+  nombre: Centro Médico UC CHRISTUS
+  place_id: ChIJ-04V6XHPYpYRmVvtld4z9N8
+  direccion: Av. Apoquindo 3990, 7550112 Las Condes, Región Metropolitana
+  website: https://www.ucchristus.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662cf875b91ba85:0x78412f68a880725d":
+  nombre: Mallplaza Los Dominicos
+  place_id: ChIJhbqRW4fPYpYRXXKAqGgvQXg
+  direccion: Av. Padre Hurtado Sur 875, 7571626 Las Condes, Región Metropolitana
+  website: https://www.mallplaza.com/cl/losdominicos
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662cf902ceb5081:0x5025f3fd22d6c442":
+  nombre: Showroom Imagina
+  place_id: ChIJgVDrLJDPYpYRQsTWIv3zJVA
+  direccion: Av. Vicuña Mackenna 1500, 8360171 Ñuñoa, Región Metropolitana
+  website: http://imagina.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662cf9915cb96db:0x94011dda026f8878":
+  nombre: Bofill Mir Abogados
+  place_id: ChIJ25bLFZnPYpYReIhvAtodAZQ
+  direccion: Av. Andrés Bello 2711, Piso 8, 7550611 Las Condes, Región Metropolitana
+  website: https://www.bofillmir.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662cfb53016c393:0x3e1e0cc7d9a3a226":
+  nombre: Colegio Manquecura Ñuñoa
+  place_id: ChIJk8MWMLXPYpYRJqKj2ccMHj4
+  direccion: Av. Irarrázaval 5310, Ñuñoa, Región Metropolitana
+  website: http://www.manquecuranunoa.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662cfc565edd761:0xa93280fe43a8ab9":
+  nombre: Mercado Urbano Tobalaba
+  place_id: ChIJYdftZcXPYpYRuYo65A8okwo
+  direccion: Av. Apoquindo 2730, 7550179 Las Condes, Región Metropolitana
+  website: https://mut.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662cfdadbb94177:0x709b5a8b6d76eb06":
+  nombre: Agencia Activa
+  place_id: ChIJd0G529rPYpYRBut2bYtam3A
+  direccion: Suecia 15, Providencia, Región Metropolitana
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662cff98c903df5:0xfbc269524127bba9":
+  nombre: Gimnasio Energy Club
+  place_id: ChIJ9T2QjPnPYpYRqbsnQVJpwvs
+  direccion: Av. Andrés Bello 2433, 7510689 Santiago, Providencia, Región Metropolitana
+  website: https://www.energyclub.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662d00ed6f2fb5f:0x1d7fd7d16779054e":
+  nombre: Centro Médico | UC CHRISTUS San Joaquín
+  place_id: ChIJX_vy1g7QYpYRTgV5Z9HXfx0
+  direccion: Av. Vicuña Mackenna 4686, 8320000 Macul, Región Metropolitana
+  website: http://www.ucchristus.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662d0427a3ff09b:0xd485d2036ead735a":
+  nombre: Clínica Bupa Santiago
+  place_id: ChIJm_A_ekLQYpYRWnOtbgPShdQ
+  direccion: Av. Departamental 1455, 8240004 La Florida, Región Metropolitana
+  website: https://www.clinicabupasantiago.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662d06757799979:0x913dd02e5daeb4b7":
+  nombre: Mallplaza Vespucio
+  place_id: ChIJeZl5V2fQYpYRt7SuXS7QPZE
+  direccion: Av. Vicuña Mackenna Ote. 7110, 8240000 La Florida, Región Metropolitana
+  website: https://www.mallplaza.com/cl/vespucio
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662d11dfb5461e7:0xe5d08616a0ad021":
+  nombre: Patio Outlet La Florida
+  place_id: ChIJ52FU-x3RYpYRIdAKamEIXQ4
+  direccion: Av. La Florida 8988, 8241429 La Florida, Región Metropolitana
+  website: https://www.patiooutletlaflorida.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662d15c21a7df09:0x6fe62934fbd82580":
+  nombre: Clínica Bupa
+  place_id: ChIJCd-nIVzRYpYRgCXY-zQp5m8
+  direccion: Mirador Azul 1280, 8240049 La Florida, Región Metropolitana
+  website: http://www.clinicabupasantiago.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662d5d320d2808b:0x1c50622d047907b0":
+  nombre: Mampato Las Vizcachas
+  place_id: ChIJi4DSINPVYpYRsAd5BC1iUBw
+  direccion: Av. San José de Maipo 06540, Puente Alto, Región Metropolitana
+  website: http://www.mampato.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662d705aeeb3b5b:0xb471653f49d0c806":
+  nombre: Colegio Manquecura Ciudad del Este Puente Alto
+  place_id: ChIJWzvrrgXXYpYRBsjQST9lcbQ
+  direccion: Av. Diego Portales 7045, 8150000 Puente Alto, Región Metropolitana
+  website: https://www.manquecura.cl/ciudad-del-este/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662d7cd2a943f45:0x679cb602007cd13":
+  nombre: Viña Concha y Toro
+  place_id: ChIJRT-UKs3XYpYRE80HIGDLeQY
+  direccion: Av. Virginia Subercaseaux 210, Pirque, Región Metropolitana
+  website: https://conchaytoro.com/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662daab591dc3d7:0xb4a0d5e93e17ee58":
+  nombre: La Fábrica Patio Outlet
+  place_id: ChIJ18MdWavaYpYRWO4XPunVoLQ
+  direccion: Av. Carlos Valdovinos 200, San Joaquín, Región Metropolitana
+  website: http://www.lafabricapatioutlet.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662dd0057dd5715:0xb27d914195fdc2ca":
+  nombre: Patio Outlet Maipú
+  place_id: ChIJFVfdVwDdYpYRysL9lUGRfbI
+  direccion: Av. Lo Espejo 943, 9260059 Maipú, Región Metropolitana
+  website: https://patiooutletmaipu.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662dd3cdb47f76f:0x9ea2db79537bff79":
+  nombre: Mall Plaza Oeste
+  place_id: ChIJb_dH2zzdYpYRef97U3nbop4
+  direccion: Av. Américo Vespucio 1501, Cerrillos, Región Metropolitana
+  website: https://www.mallplaza.com/cl/oeste
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9662e999f9333b8b:0x393ec90467584ece":
+  nombre: Colegio Manquecura Ciudad de los Valles
+  place_id: ChIJizsz-ZnpYpYRzk5YZwTJPjk
+  direccion: Av. Del Canal 19877, 9061349 Pudahuel, Región Metropolitana
+  website: https://www.manquecura.cl/ciudad-de-los-valles/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9663213eb3b19489:0x37bf5ddf83a98266":
+  nombre: Bioparque Buinzoo
+  place_id: ChIJiZSxsz4hY5YRZoKpg99dvzc
+  direccion: Ruta 5 sur kilómetro 32, Camino longitudinal sur 01730, 77PF+7M, 9500000 Buin, Región Metropolitana
+  website: https://www.buinzoo.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x966326f142c97115:0xad7988df9a1bccf0":
+  nombre: Viña Santa Rita
+  place_id: ChIJFXHJQvEmY5YR8Mwbmt-Iea0
+  direccion: Cam. Padre Hurtado 0695, Alto Jahuel, Buin, Región Metropolitana
+  website: http://www.santarita.com/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x96633954c648b091:0x41b2d8d015841954":
+  nombre: Monticello
+  place_id: ChIJkbBIxlQ5Y5YRVBmEFdDYskE
+  direccion: Ruta Panamericana Sur S/N, San Francisco de Mostazal, Mostazal, O'Higgins
+  website: https://monticello.dreams.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x96647cb25eff2917:0x20334f90064a6cb2":
+  nombre: Viña Montes
+  place_id: ChIJFyn_XrJ8ZJYRsmxKBpBPMyA
+  direccion: I-350, Santa Cruz, O'Higgins
+  website: http://www.monteswines.com/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x96647dc44f3a8df7:0xb35714c48cd887d4":
+  nombre: Viña VIK
+  place_id: ChIJ9406T8R9ZJYR1IfYjMQUV7M
+  direccion: Millahue, San Vicente de Tagua Tagua, O'Higgins
+  website: http://www.vikwine.com/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9669b56835bbf073:0xe8eb5afb02268e1e":
+  nombre: MDS Casino Talcahuano
+  place_id: ChIJc_C7NWi1aZYRHo4mAvta6-g
+  direccion: Calle A 909, Talcahuano - Brisas del Sol, Talcahuano, Bío Bío
+  website: http://www.mdscasinos.com/tho/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9669b5745f460495:0x1bf5dd96a8168e34":
+  nombre: Mallplaza Trébol
+  place_id: ChIJlQRGX3S1aZYRNI4WqJbd9Rs
+  direccion: Av. Pdte. Jorge Alessandri Rodriguez 3177, 4300818 Talcahuano, Bío Bío
+  website: https://www.mallplaza.com/cl/trebol
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9669b70931adf5c1:0x7cf97abbec3978e0":
+  nombre: Colegio Pinares
+  place_id: ChIJwfWtMQm3aZYR4Hg57Lt6-Xw
+  direccion: Cam. A Chiguayante 5583, 4100145 Chiguayante, Bío Bío
+  website: https://www.colegiopinares.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9669c9750e05f23f:0xde0e4b9d6c0a1578":
+  nombre: Arauco Premium Outlet San Pedro
+  place_id: ChIJP_IFDnXJaZYReBUKbJ1LDt4
+  direccion: San Pedro de la Paz, Bío Bío
+  website: https://www.araucopremiumoutletsanpedro.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x967d31344d6b4a79:0xa43d41927fdba388":
+  nombre: Parque Farellones
+  place_id: ChIJeUprTTQxfZYRiKPbf5JBPaQ
+  direccion: Cam. Valle Nevado 1800, Lo Barnechea, Región Metropolitana
+  website: http://www.parquesdefarellones.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x96881c5345c1530f:0xc7845b37de0dba50":
+  nombre: Enjoy Santiago / Los Andes
+  place_id: ChIJD1PBRVMciJYRULoN3jdbhMc
+  direccion: KMT 53, Autop. los Libertadores, Valparaíso, Rinconada, Valparaíso
+  website: https://www.enjoy.cl/santiago
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9689dd05d8dfdc99:0xa9253c80179485cd":
+  nombre: The Mackay School
+  place_id: ChIJmdzf2AXdiZYRzYWUF4A8Jak
+  direccion: Vicuña Mackenna 700, 2540197 Viña del Mar, Valparaíso
+  website: http://www.mackay.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9689ddc274293141:0x9641abdaace2877d":
+  nombre: Mall Marina
+  place_id: ChIJQTEpdMLdiZYRfYfirNqrQZY
+  direccion: '& - 14 Nte. 821, Av. Libertad 1348, Viña del Mar, Valparaíso'
+  website: http://www.mallmarina.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9689dde15d0eccc9:0x611b39fc55f52bbd":
+  nombre: Centro Médico y Dental RedSalud Viña del Mar
+  place_id: ChIJycwOXeHdiZYRvSv1Vfw5G2E
+  direccion: 3 Nte. 464, 2520276 Viña del Mar, Valparaíso
+  website: https://www.redsalud.cl/sucursales/redsalud-vina-del-mar?utm_source=google&utm_medium=organic&utm_campaign=google-business-profile
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9689dde4b53e197d:0xe0f829de8c974a2d":
+  nombre: Casino de Viña del Mar
+  place_id: ChIJfRk-teTdiZYRLUqXjN4p-OA
+  direccion: Av. San Martín 199, 2520179 Viña del Mar, Valparaíso
+  website: http://www.enjoy.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9691c9433dd04d4d:0x347855101016b030":
+  nombre: Arauco Premium Outlet Coquimbo
+  place_id: ChIJTU3QPUPJkZYRMLAWEBBVeDQ
+  direccion: Camino La Cantera 2325, 1803566 Coquimbo
+  website: https://www.araucopremiumoutletcoquimbo.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9691ca51d90f3163:0xd42bcf9c19a56701":
+  nombre: Mallplaza La Serena
+  place_id: ChIJYzEP2VHKkZYRAWelGZzPK9Q
+  direccion: Alberto Solari 1400, La Serena, Coquimbo
+  website: https://www.mallplaza.com/cl/laserena
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9691cbf2be9032b5:0xc2ddeaebd21751c9":
+  nombre: Patio Outlet Peñuelas de Coquimbo
+  place_id: ChIJtTKQvvLLkZYRyVEX0uvq3cI
+  direccion: Esquina Regimiento Arica, Ruta 5, 1780000 La Serena, Coquimbo
+  website: https://xn--patiooutletpeuelas-z0b.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x969819802dd62103:0x7a6b1c24608e7149":
+  nombre: Minera Candelaria
+  place_id: ChIJAyHWLYAZmJYRSXGOYCQca3o
+  direccion: Tierra Amarilla, Atacama
+  pais: Chile
+  consultado: '2026-11-17'
+"0x9699a3f50404f747:0x82bffc00d693f47f":
+  nombre: Minera Caserones
+  place_id: ChIJR_cEBPWjmZYRf_ST1gD8v4I
+  direccion: Tierra Amarilla, Atacama
+  website: http://www.caserones.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x96ae2afed2a1af8b:0x207faa408d1aa325":
+  nombre: Jumbo
+  place_id: ChIJi6-h0v4qrpYRJaMajUCqfyA
+  direccion: Av. Pedro Aguirre Cerda 9400, Antofagasta
+  website: https://www.jumbo.cl/
+  pais: Chile
+  consultado: '2026-11-17'
+"0x96afd53bc5f5200d:0xa9c2092bc2677f54":
+  nombre: Mallplaza Antofagasta
+  place_id: ChIJDSD1xTvVr5YRVH9nwisJwqk
+  direccion: Av. Balmaceda 2355, Antofagasta
+  website: https://www.mallplaza.com/cl/antofagasta
+  pais: Chile
+  consultado: '2026-11-17'
+"0xbdb2637084e85de5:0x34d88aa766e35d4b":
+  nombre: Dreams Punta Arenas
+  place_id: ChIJ5V3ohHBjsr0RS13jZqeK2DQ
+  direccion: O'higgins 1235, Punta Arenas, Magallanes y la Antártica Chilena
+  pais: Chile
+  consultado: '2026-11-17'

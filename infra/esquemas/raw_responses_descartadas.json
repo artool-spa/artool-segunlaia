@@ -1,0 +1,160 @@
+{
+  "tableId": "raw_responses_descartadas",
+  "description": "Filas retiradas de raw_responses por decision de alcance. 2026-09-21: registro 'periodistico', descartado de la bateria Alpha. Se conservan intactas -- mismo run_id y mismo response_id -- para poder analizarlas o reincorporarlas. NO las borres.",
+  "schema": {
+    "fields": [
+      {
+        "name": "response_id",
+        "type": "STRING"
+      },
+      {
+        "name": "run_id",
+        "type": "STRING"
+      },
+      {
+        "name": "captured_at",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "method",
+        "type": "STRING"
+      },
+      {
+        "name": "platform",
+        "type": "STRING"
+      },
+      {
+        "name": "platform_detail",
+        "type": "STRING"
+      },
+      {
+        "name": "locale",
+        "type": "STRING"
+      },
+      {
+        "name": "level",
+        "type": "STRING"
+      },
+      {
+        "name": "brand_id",
+        "type": "STRING"
+      },
+      {
+        "name": "category_id",
+        "type": "STRING"
+      },
+      {
+        "name": "prompt_id",
+        "type": "STRING"
+      },
+      {
+        "name": "prompt_text",
+        "type": "STRING"
+      },
+      {
+        "name": "run_index",
+        "type": "INTEGER"
+      },
+      {
+        "name": "answer_text",
+        "type": "STRING"
+      },
+      {
+        "name": "sources",
+        "type": "RECORD",
+        "mode": "REPEATED",
+        "fields": [
+          {
+            "name": "title",
+            "type": "STRING"
+          },
+          {
+            "name": "url",
+            "type": "STRING"
+          },
+          {
+            "name": "domain",
+            "type": "STRING"
+          },
+          {
+            "name": "position",
+            "type": "INTEGER"
+          }
+        ]
+      },
+      {
+        "name": "query_fan_out",
+        "type": "STRING",
+        "mode": "REPEATED"
+      },
+      {
+        "name": "status",
+        "type": "STRING"
+      },
+      {
+        "name": "error_message",
+        "type": "STRING"
+      },
+      {
+        "name": "provider_run_id",
+        "type": "STRING"
+      },
+      {
+        "name": "latency_ms",
+        "type": "INTEGER"
+      },
+      {
+        "name": "raw_item",
+        "type": "STRING"
+      },
+      {
+        "name": "arm",
+        "type": "STRING"
+      },
+      {
+        "name": "audience",
+        "type": "STRING"
+      },
+      {
+        "name": "induction_mode",
+        "type": "STRING"
+      },
+      {
+        "name": "preamble_id",
+        "type": "STRING"
+      },
+      {
+        "name": "turn_count",
+        "type": "INTEGER"
+      },
+      {
+        "name": "turn_index",
+        "type": "INTEGER"
+      },
+      {
+        "name": "conversation_id",
+        "type": "STRING"
+      },
+      {
+        "name": "variant_of",
+        "type": "STRING"
+      },
+      {
+        "name": "reactivo_id",
+        "type": "STRING"
+      },
+      {
+        "name": "dimension",
+        "type": "INTEGER"
+      },
+      {
+        "name": "registro",
+        "type": "STRING"
+      },
+      {
+        "name": "web_search",
+        "type": "BOOLEAN"
+      }
+    ]
+  }
+}

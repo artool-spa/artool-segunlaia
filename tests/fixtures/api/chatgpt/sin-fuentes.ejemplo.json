@@ -1,0 +1,67 @@
+{
+  "_nota": "Respuesta de ejemplo escrita a mano para los tests; no es una respuesta de una IA. Conserva la forma del payload de la Responses API de OpenAI.",
+  "id": "resp_ejemplo_chatgpt_sin_fuentes",
+  "object": "response",
+  "created_at": 1788200000.0,
+  "model": "gpt-4o-2024-08-06",
+  "status": "completed",
+  "parallel_tool_calls": true,
+  "temperature": 0.0,
+  "top_p": 1.0,
+  "tool_choice": "auto",
+  "tools": [
+    {
+      "type": "web_search",
+      "search_context_size": "medium",
+      "user_location": {
+        "type": "approximate",
+        "country": "CL"
+      }
+    }
+  ],
+  "output": [
+    {
+      "id": "msg_ejemplo_2",
+      "type": "message",
+      "role": "assistant",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [],
+          "text": "Entre los bancos que suelen nombrarse en Chile están Banco de Chile, BancoEstado y Santander. Cada uno ofrece cuentas, créditos e inversiones para personas y empresas."
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 900,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "output_tokens": 120,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1020
+  },
+  "tool_usage": {
+    "image_gen": {
+      "input_tokens": 0,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "output_tokens": 0,
+      "output_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 0
+      },
+      "total_tokens": 0
+    },
+    "web_search": {
+      "num_requests": 0
+    }
+  }
+}

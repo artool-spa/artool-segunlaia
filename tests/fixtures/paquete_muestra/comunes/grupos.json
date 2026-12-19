@@ -1,0 +1,23 @@
+{
+ "del_grupo": {
+  "alfa-ficticia": [
+   "beta-ficticia",
+   "delta-ficticia",
+   "omega-ficticia"
+  ],
+  "beta-ficticia": [
+   "alfa-ficticia",
+   "delta-ficticia",
+   "omega-ficticia"
+  ]
+ },
+ "nombres": {
+  "alfa-ficticia": "Alfa Ficticia",
+  "beta-ficticia": "Beta Ficticia",
+  "delta-ficticia": "Delta Ficticia",
+  "omega-ficticia": "Grupo Ficticio Omega"
+ },
+ "sin_oficiales": [
+  "delta-ficticia"
+ ]
+}

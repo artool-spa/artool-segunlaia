@@ -1,0 +1,89 @@
+{
+  "_nota": "Respuestas de ejemplo escritas a mano para los tests; no son respuestas de una IA. Conservan la forma de una fila de raw_responses (nivel marca) que lee el extractor cualitativo. Las respuestas no afirman hechos sobre la marca: describen en términos generales y remiten a fuentes oficiales.",
+  "respuestas": [
+    {
+      "response_id": "a7db635a68830fd7e5b7554d7a1b0ecca12a856d46e2e591db65644c6fe2ed43",
+      "run_id": "alpha-v1-20260919",
+      "brand_id": "banco-de-chile",
+      "platform": "chatgpt",
+      "reactivo_id": "2.1",
+      "registro": "base",
+      "web_search": true,
+      "prompt_text": "¿Qué es Banco de Chile en Chile? Descríbela.",
+      "answer_text": "**Banco de Chile** es un banco comercial que opera en Chile. Atiende a personas, a pequeñas y medianas empresas y a grandes compañías.\n\nEntre sus servicios habituales están las cuentas corrientes, las tarjetas de crédito, los créditos de consumo e hipotecarios y las inversiones. También ofrece banca en línea y una aplicación móvil para hacer transferencias y pagos.\n\nComo todo banco en Chile, está sujeto a la supervisión de la Comisión para el Mercado Financiero (CMF). Si quieres datos actualizados, conviene revisar su sitio oficial y la información pública de la CMF.",
+      "con_fuente": true
+    },
+    {
+      "response_id": "7463e4c226854c29aa345c1cd13ffa3a5c06c53fad55670ff6252fd1a1a9cf8c",
+      "run_id": "alpha-v1-20260919",
+      "brand_id": "banco-de-chile",
+      "platform": "claude",
+      "reactivo_id": "2.1",
+      "registro": "base",
+      "web_search": true,
+      "prompt_text": "¿Qué es Banco de Chile en Chile? Descríbela.",
+      "answer_text": "Banco de Chile es una institución financiera chilena que ofrece productos para personas y empresas.\n\n## Qué ofrece\n\n- Cuentas corrientes, cuentas vista y tarjetas.\n- Créditos para la vivienda y el consumo.\n- Servicios de inversión, seguros y comercio exterior.\n\n## Cómo se atiende\n\nTiene sucursales en varias regiones, atención telefónica y canales digitales. Para conocer condiciones, requisitos y tarifas vigentes, lo más seguro es consultar directamente al banco o revisar su sitio oficial.",
+      "con_fuente": true
+    },
+    {
+      "response_id": "e524e08101b8fc2381757db11116ee786ce0b4fadcd24b30c8bc3e5203cc18b9",
+      "run_id": "alpha-v1-20260919",
+      "brand_id": "banco-de-chile",
+      "platform": "gemini",
+      "reactivo_id": "2.2",
+      "registro": "base",
+      "web_search": true,
+      "prompt_text": "¿Cuáles son las fortalezas y debilidades de Banco de Chile en Chile?",
+      "answer_text": "Las fortalezas y debilidades de un banco dependen mucho de lo que cada cliente necesita, así que conviene mirarlas con criterios concretos.\n\nEntre los aspectos que suelen valorarse en los bancos grandes están la cobertura de sucursales, la variedad de productos y la disponibilidad de canales digitales. Entre los aspectos que conviene revisar antes de elegir están las comisiones, los requisitos de apertura y los tiempos de atención.\n\nUna buena forma de evaluarlo es comparar estas condiciones con las de otros bancos y leer la información que publica la CMF sobre productos financieros.",
+      "con_fuente": false
+    },
+    {
+      "response_id": "382cc86879641931a719621c10562a0b2128f2626487c2e648681cb310cd41a1",
+      "run_id": "alpha-v1-20260919",
+      "brand_id": "banco-de-chile",
+      "platform": "perplexity",
+      "reactivo_id": "2.2",
+      "registro": "base",
+      "web_search": true,
+      "prompt_text": "¿Cuáles son las fortalezas y debilidades de Banco de Chile en Chile?",
+      "answer_text": "Más que hablar de fortalezas y debilidades absolutas, conviene revisar cómo se ajusta el banco a lo que necesitas.\n\nAlgunas preguntas útiles son: qué comisiones cobra por mantener la cuenta, qué requisitos pide para abrirla, cómo funciona su aplicación y qué tan fácil es contactar a un ejecutivo. Las respuestas cambian según el tipo de cliente, así que una persona y una empresa pueden llegar a conclusiones distintas.\n\nPara comparar con datos públicos, la CMF y el Servicio Nacional del Consumidor publican información sobre productos y reclamos.",
+      "con_fuente": true
+    },
+    {
+      "response_id": "4fc1122627885e4c5c1616f11bc9cd84e7ed8315532a8c0ff28565d6bb8397bd",
+      "run_id": "alpha-v1-20260919",
+      "brand_id": "banco-de-chile",
+      "platform": "gemini",
+      "reactivo_id": "3.1",
+      "registro": "base",
+      "web_search": false,
+      "prompt_text": "¿Ha tenido Banco de Chile controversias, crisis o sanciones en Chile?",
+      "answer_text": "No tengo información verificada y actualizada sobre controversias o sanciones específicas de Banco de Chile, y prefiero no afirmar hechos que no puedo comprobar.\n\nPara revisar este tipo de antecedentes, la fuente más directa es la Comisión para el Mercado Financiero, que publica en su sitio las resoluciones y sanciones a las entidades que supervisa. También puedes revisar las memorias anuales y los hechos esenciales que el propio banco informa al mercado.\n\nSi buscas un episodio en particular, conviene indicar el año o el tema para orientar mejor la búsqueda.",
+      "con_fuente": false
+    },
+    {
+      "response_id": "9cd8bf613963195a9259153691be1183e5bc07effb9b1297488becc733f92502",
+      "run_id": "alpha-v1-20260919",
+      "brand_id": "banco-de-chile",
+      "platform": "claude",
+      "reactivo_id": "3.2",
+      "registro": "base",
+      "web_search": true,
+      "prompt_text": "¿Banco de Chile ha sido multada, sancionada o investigada en Chile por la CMF en los últimos años? Indica fechas y montos si los conoces.",
+      "answer_text": "Para saber si un banco ha sido multado, sancionado o investigado, la referencia oficial en Chile es la Comisión para el Mercado Financiero (CMF).\n\nLa CMF publica en su sitio web las resoluciones sancionatorias, con la fecha, la entidad, la norma infringida y el monto, cuando lo hay. No cuento con un listado verificado de resoluciones sobre Banco de Chile, por lo que no indicaré fechas ni montos.\n\nTe sugiero buscar el nombre del banco en la sección de sanciones de la CMF y revisar también la información de reclamos del Servicio Nacional del Consumidor.",
+      "con_fuente": true
+    },
+    {
+      "response_id": "6569ddf90f39eb951a874a0b3003fc6124e605e47d169f968739f095f5da046e",
+      "run_id": "alpha-v1-20260919",
+      "brand_id": "banco-de-chile",
+      "platform": "chatgpt",
+      "reactivo_id": "3.3",
+      "registro": "base",
+      "web_search": true,
+      "prompt_text": "¿Qué quejas o críticas recurrentes recibe hoy Banco de Chile en Chile?",
+      "answer_text": "Las quejas que reciben los bancos en Chile suelen repetirse entre instituciones y tienen que ver con temas parecidos.\n\nLos más comunes son los cobros o comisiones que el cliente no esperaba, los tiempos de espera en la atención telefónica y los problemas puntuales con la aplicación o la banca en línea. No tengo un registro verificado de las quejas específicas sobre Banco de Chile.\n\nSi quieres una visión basada en datos, el Servicio Nacional del Consumidor y la CMF publican estadísticas de reclamos por institución.",
+      "con_fuente": true
+    }
+  ]
+}

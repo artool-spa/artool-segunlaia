@@ -1,0 +1,9 @@
+{
+  "_nota": "Respuesta de ejemplo escrita a mano para los tests; no es una respuesta de una IA. Conserva la forma del payload de SerpApi (google_ai_mode). Es el `answer_text` de una fila de `raw_responses`. La primera tarjeta apunta a un lugar de Estados Unidos (Cambridge College) en una respuesta sobre colegios de Chile.",
+  "response_id": "ejemplo-colegios-1",
+  "run_id": "ejemplo",
+  "category_id": "colegios",
+  "reactivo_id": "1.3",
+  "platform": "google_ai_mode",
+  "answer_text": "Algunos colegios particulares que suelen aparecer en las consultas sobre este tema son:\n\nLlamar[Cómo llegar](https://www.google.com/maps/dir//500+Rutherford+Ave,+Charlestown,+MA+02129,+Estados+Unidos/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x89e3775af30affc3:0xff85e6afc8a41a4?entry=s)[Sitio web](https://www.google.com/goto?url=EJEMPLO-GOTO-COLEGIO-0)Colegio con programa bilingüe.\n\nLlamar[Cómo llegar](https://www.google.com/maps/dir//Av.+Ejemplo+100,+Las+Condes/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x9662c9a000000002:0x0000000000000002?entry=s)[Sitio web](https://www.google.com/goto?url=EJEMPLO-GOTO-COLEGIO-1)Colegio particular con enseñanza básica y media."
+}

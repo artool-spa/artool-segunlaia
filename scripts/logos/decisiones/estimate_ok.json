@@ -1,0 +1,29 @@
+{
+"clinica-alemana":{"confianza":"alta","nota":null},
+"clinica-u-de-los-andes":{"confianza":"alta","nota":null},
+"unired":{"confianza":"alta","nota":null},
+
+"alvi":{"confianza":"media","nota":"favicon.ico del propio dominio: es la insignia de la marca, pero a resolucion de icono"},
+"amazon-chile":{"confianza":"media","nota":"favicon.ico del propio dominio: isotipo a resolucion de icono, sin logotipo"},
+"becker":{"confianza":"media","nota":"icono entregado por el servicio de favicons de DuckDuckGo; marca correcta a resolucion de icono"},
+"clinica-indisa":{"confianza":"media","nota":"logotipo de la linea 'Clinica de Familia', no el corporativo de Indisa"},
+"dr-simi":{"confianza":"media","nota":"icono entregado por el servicio de favicons de DuckDuckGo: es la mascota de la marca, no su logotipo"},
+"klap":{"confianza":"media","nota":"icono entregado por el servicio de favicons de DuckDuckGo; isotipo sin logotipo"},
+"starken":{"confianza":"media","nota":"icono entregado por el servicio de favicons de Google; isotipo sin logotipo"},
+"super-pollo":{"confianza":"media","nota":"icono entregado por el servicio de favicons de Google; logotipo correcto a resolucion de icono"},
+
+"aguas-andinas":{"confianza":"estimada","nota":"icono entregado por el servicio de favicons de DuckDuckGo para aguasandinas.cl. NO se confirmo que sea la marca: no se pudo leer el logotipo del sitio, que arma el header por JavaScript"},
+"cerveza-escudo":{"confianza":"estimada","nota":"icono entregado por el servicio de favicons de Google. NO se confirmo contra el logotipo publicado de la marca"},
+"chilquinta":{"confianza":"estimada","nota":"icono entregado por el servicio de favicons de Google. NO se confirmo que sea la marca; el sitio arma el header por JavaScript"},
+"correos-de-chile":{"confianza":"estimada","nota":"icono entregado por el servicio de favicons de Google. NO se confirmo contra el logotipo publicado; el sitio esta tras captcha de Radware"},
+"cumbres":{"confianza":"estimada","nota":"icono entregado por el servicio de favicons de DuckDuckGo. NO se confirmo que sea la marca"},
+"fintual":{"confianza":"estimada","nota":"favicon.ico del propio dominio. NO se confirmo contra el logotipo publicado de la marca"},
+"greenland-school":{"confianza":"estimada","nota":"icono entregado por el servicio de favicons de Google; ilegible a tamano de panel. NO se confirmo que sea el escudo del colegio"},
+"inacap":{"confianza":"estimada","nota":"icono entregado por el servicio de favicons de Google. NO se confirmo contra el logotipo publicado; el sitio arma el header por JavaScript"},
+"isapre-banmedica":{"confianza":"estimada","nota":"icono entregado por el servicio de favicons de DuckDuckGo. NO se confirmo contra el logotipo publicado; el header responde 403"},
+"isapre-colmena":{"confianza":"estimada","nota":"icono entregado por el servicio de favicons de DuckDuckGo. NO se confirmo contra el logotipo publicado"},
+"isapre-vida-tres":{"confianza":"estimada","nota":"icono entregado por el servicio de favicons de DuckDuckGo. NO se confirmo contra el logotipo publicado; el header responde 403"},
+"montes":{"confianza":"estimada","nota":"icono entregado por el servicio de favicons de Google. NO se confirmo contra el logotipo publicado de la vina"},
+"monticello":{"confianza":"estimada","nota":"icono entregado por el servicio de favicons de Google. NO se confirmo que sea la marca"},
+"mts":{"confianza":"estimada","nota":"icono entregado por el servicio de favicons de Google. NO se confirmo contra el logotipo publicado; el header responde 403"}
+}

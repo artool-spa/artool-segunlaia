@@ -1,0 +1,38 @@
+# ALCANCE DECLARADO POR SUPERFICIE
+#
+# Qué parte del universo se le pidió a cada superficie. **Declarado, no
+# derivado de lo observado**, por la misma razón que `n_runs.yaml`: desde los
+# datos, una superficie que arrancó acotada a propósito es INDISTINGUIBLE de
+# un barrido interrumpido. Las dos tienen filas de un nivel y ninguna del
+# otro.
+#
+# Es la distinción `omitido` / `faltante` que la maqueta aplica a cada celda,
+# subida al nivel de la superficie entera. Lo que queda fuera del alcance no
+# es dato ausente: es una pregunta que nadie pidió hacer todavía.
+#
+# UNA SUPERFICIE QUE NO APARECE ACÁ TIENE ALCANCE COMPLETO. No hay lista de
+# superficies "normales": la ausencia es el caso general, y por eso agregar
+# la séptima superficie no obliga a tocar este archivo.
+#
+# Claves admitidas por superficie (todas opcionales):
+#   levels     — niveles pedidos. Por defecto, todos.
+#   registros  — registros pedidos. Por defecto, todos los activos.
+#   n_runs     — repeticiones pedidas, por nivel. Por defecto, `n_runs.yaml`.
+#   motivo     — por qué está acotado. OBLIGATORIO si hay recorte: un alcance
+#                sin motivo es indistinguible de un olvido.
+#   fuente     — quién lo decidió, para poder re-preguntar.
+#   declarado  — cuándo se supo. Una restricción sin fecha no se puede
+#                auditar contra lo que el barrido hizo después.
+
+copilot/scraped:
+  levels: [category]
+  registros: [base]
+  n_runs:
+    category: 1
+  motivo: >-
+    Arranque acotado por decisión de producto: todas las preguntas de
+    categoría, partiendo por el registro base. Los demás niveles y registros
+    se incorporan cuando el producto lo indique. No es un barrido
+    interrumpido — es el alcance que se pidió.
+  fuente: "El equipo, vía el frente del barrido"
+  declarado: 2026-09-22

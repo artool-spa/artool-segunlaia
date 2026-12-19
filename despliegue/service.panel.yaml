@@ -1,0 +1,66 @@
+# Manifiesto de Cloud Run (Knative) del panel «Según la IA».
+#
+# Declara el estado completo del servicio: `gcloud run services replace`
+# deja fuera lo que no está acá. Los valores `mi-proyecto`,
+# `mi-dominio.example`, `ejemplo.org` y `completa-con-…` son marcadores: se
+# cambian por los del proyecto propio. La imagen (`<LO-PONE-EL-PIPELINE>`)
+# la pone el build. Cómo desplegarlo y qué es cada variable:
+# `docs/INSTALACION.md`, secciones 8 y 9 y «Variables de entorno».
+#
+# `ingress: internal-and-cloud-load-balancing` deja entrar solo el tráfico
+# del balanceador. El tope de instancias de la revisión (`maxScale: '1'`)
+# es también un tope de gasto.
+
+apiVersion: serving.knative.dev/v1
+kind: Service
+metadata:
+  name: segunlaia-panel
+  labels:
+    cloud.googleapis.com/location: southamerica-west1
+  annotations:
+    run.googleapis.com/ingress: internal-and-cloud-load-balancing
+    run.googleapis.com/maxScale: '3'
+    run.googleapis.com/minScale: '1'
+spec:
+  template:
+    metadata:
+      annotations:
+        autoscaling.knative.dev/maxScale: '1'
+        autoscaling.knative.dev/minScale: '0'
+        run.googleapis.com/startup-cpu-boost: 'true'
+    spec:
+      serviceAccountName: panel-sa@mi-proyecto.iam.gserviceaccount.com
+      containers:
+        - image: 'southamerica-west1-docker.pkg.dev/mi-proyecto/segunlaia/panel:<LO-PONE-EL-PIPELINE>'
+          ports:
+            - name: http1
+              containerPort: 8080
+          env:
+            - name: RUN_ID
+              value: beta-v1-20261119
+            - name: MATCHER_VERSION
+              value: alias-v13+u-fc4e80278f08
+            - name: ESCENARIO_PESOS
+              value: E
+            - name: BUCKET_DE_LOGOS
+              value: mi-proyecto-recursos
+            - name: ROLES_GCP_PROJECT
+              value: mi-proyecto
+            - name: GCP_PROJECT
+              value: mi-proyecto
+            - name: BQ_PROJECT
+              value: mi-proyecto
+            - name: FIREBASE_PROJECT_ID
+              value: mi-proyecto
+            - name: FIREBASE_API_KEY
+              value: completa-con-la-api-key-de-tu-app-web-de-firebase
+            - name: FIREBASE_APP_ID
+              value: completa-con-el-id-de-tu-app-web-de-firebase
+            - name: FIREBASE_MESSAGING_SENDER_ID
+              value: completa-con-el-sender-id-de-tu-app-web-de-firebase
+            - name: FIREBASE_AUTH_DOMINIOS
+              value: segunlaia.mi-dominio.example,previa.segunlaia.mi-dominio.example
+            - name: DOMINIO_PERMITIDO
+              value: ejemplo.org
+            - name: ADMIN_DE_ARRANQUE
+              value: administrador@ejemplo.org

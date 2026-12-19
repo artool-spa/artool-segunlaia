@@ -1,0 +1,13 @@
+{
+  "_synthetic": true,
+  "_synthetic_reason": "Caso sin contenido (text_blocks/reconstructed_markdown vacíos) — status debe quedar 'empty'. Construido, no observado en una llamada real.",
+  "search_metadata": {
+    "id": "serpapi-synthetic-vacio",
+    "status": "Success"
+  },
+  "text_blocks": [],
+  "reconstructed_markdown": "",
+  "references": [],
+  "related_questions": [],
+  "subsequent_request_token": "FICTICIO-09-xxxxx"
+}

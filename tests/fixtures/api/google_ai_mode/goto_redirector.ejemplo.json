@@ -1,0 +1,88 @@
+{
+  "_nota": "Respuesta de ejemplo escrita a mano para los tests; no es una respuesta de una IA. Conserva la forma del payload de SerpApi (google_ai_mode). Las fuentes llegan como redirector de Google (`/goto`) o como ficha de lugar (`/searchviewer/`); el sitio citado solo está en `source_icon`.",
+  "search_metadata": {
+    "id": "ejemplo0000000000000000000004",
+    "status": "Success",
+    "created_at": "2026-01-01 00:00:00 UTC",
+    "processed_at": "2026-01-01 00:00:00 UTC",
+    "total_time_taken": 1.0
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "hl": "es-419",
+    "gl": "cl",
+    "location_requested": "Santiago, Santiago Metropolitan Region, Chile",
+    "location_used": "Santiago,Santiago Metropolitan Region,Chile",
+    "device": "desktop",
+    "continuable": true,
+    "q": "¿Cuáles son las principales clínicas privadas en Chile?"
+  },
+  "subsequent_request_token": "FICTICIO-TOKEN-GOTO",
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "En Santiago hay varias clínicas privadas. Algunas de las que se nombran con frecuencia son:",
+      "reference_indexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "Clínica Alemana"
+        },
+        {
+          "snippet": "Clínica Universidad de los Andes"
+        },
+        {
+          "snippet": "RedSalud"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "Guía de clínicas en Santiago",
+      "source": "ejemplo.org",
+      "link": "https://www.google.com/goto?url=EJEMPLO-GOTO-0",
+      "snippet": "Página de ejemplo con un listado de clínicas.",
+      "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.ejemplo.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    },
+    {
+      "index": 1,
+      "title": "Clínicas de Chile: Inicio",
+      "source": "Clínicas de Chile",
+      "link": "https://www.google.com/goto?url=EJEMPLO-GOTO-1",
+      "snippet": "Sitio de la asociación gremial Clínicas de Chile.",
+      "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.clinicasdechile.cl&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    },
+    {
+      "index": 2,
+      "title": "Clínicas de Santiago - X",
+      "source": "X",
+      "link": "https://www.google.com/goto?url=EJEMPLO-GOTO-2",
+      "snippet": "Publicación de ejemplo.",
+      "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAA"
+    },
+    {
+      "index": 3,
+      "title": "Clínica Universidad de los Andes",
+      "source": "Google",
+      "link": "https://www.google.com/searchviewer/10?svid=EJEMPLO-LUGAR-1",
+      "snippet": "Ficha de lugar de ejemplo.",
+      "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.google.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    },
+    {
+      "index": 4,
+      "title": "Clínicas RedSalud",
+      "source": "RedSalud",
+      "link": "https://www.google.com/goto?url=EJEMPLO-GOTO-4",
+      "snippet": "Sitio de RedSalud.",
+      "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.redsalud.cl&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    }
+  ],
+  "reconstructed_markdown": "En Santiago hay varias clínicas privadas. Algunas de las que se nombran con frecuencia son: [0] [1]\n\n- Clínica Alemana\n- Clínica Universidad de los Andes\n- RedSalud\n\n\n### References\n\n[0] [Guía de clínicas en Santiago](https://www.google.com/goto?url=EJEMPLO-GOTO-0) — Página de ejemplo con un listado de clínicas.\n\n[1] [Clínicas de Chile: Inicio](https://www.google.com/goto?url=EJEMPLO-GOTO-1) — Sitio de la asociación gremial Clínicas de Chile.\n\n[2] [Clínicas de Santiago - X](https://www.google.com/goto?url=EJEMPLO-GOTO-2) — Publicación de ejemplo.\n\n[3] [Clínica Universidad de los Andes](https://www.google.com/searchviewer/10?svid=EJEMPLO-LUGAR-1) — Ficha de lugar de ejemplo.\n\n[4] [Clínicas RedSalud](https://www.google.com/goto?url=EJEMPLO-GOTO-4) — Sitio de RedSalud.\n"
+}

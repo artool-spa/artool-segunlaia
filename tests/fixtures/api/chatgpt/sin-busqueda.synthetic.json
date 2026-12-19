@@ -1,0 +1,19 @@
+{
+  "_synthetic": true,
+  "_synthetic_reason": "Fase 2 POC 1.1 (D18, modo sin búsqueda / corrida 2): la Chat Completions API (client.chat.completions.create) nunca se ha llamado de verdad en este proyecto (search=True usa Responses API). Payload construido para validar contra openai.types.chat.ChatCompletion.model_validate() del SDK instalado (3.6.0), no inventado a mano. REEMPLAZAR por una captura real si se corre un smoke del modo sin búsqueda.",
+  "id": "chatcmpl-synthetic-01",
+  "object": "chat.completion",
+  "created": 1735689600,
+  "model": "gpt-4o-2024-08-06",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "Los principales bancos en Chile son el Banco de Chile, BancoEstado y Banco Santander."
+      }
+    }
+  ],
+  "usage": {"prompt_tokens": 20, "completion_tokens": 24, "total_tokens": 44}
+}

@@ -1,0 +1,9 @@
+# Qué es documentación para el CI. Un patrón por línea; `#` abre un comentario.
+# Un cambio cuyos archivos coinciden TODOS con alguno de estos patrones no corre
+# la suite completa en Actions.
+#
+# Sintaxis: `*` no cruza `/`; `**` sí. Las rutas son relativas a la raíz.
+#
+# Conservador a propósito: solo `.md`, y solo en la raíz y en `docs/`.
+*.md
+docs/*.md

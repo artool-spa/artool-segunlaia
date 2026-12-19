@@ -1,0 +1,79 @@
+# Panel de PRODUCTO de Según la IA («Según la IA») — `segunlaia.mi-dominio.example/panel`.
+#
+# Esto es el producto —rankings, fichas y drill-down hasta la respuesta de
+# cada LLM—.
+#
+# Runtime FIJADO a 3.12 (perfil de stack: en 3.13 la imagen base tuvo
+# SSLZeroReturnError contra *.googleapis.com).
+FROM python:3.12-slim
+
+WORKDIR /app
+
+COPY pyproject.toml ./
+# SOLO lo que el panel importa, no `segunlaia/` completo. Con la
+# carpeta entera, cada cambio del scoring o del extractor
+# contaba como insumo de esta imagen y ponía rojo el control de imagen
+# desactualizada si el panel no se redesplegaba en 24 h, sin que el panel
+# hubiera cambiado.
+# La lista sale de la clausura de imports de `segunlaia.api.panel.__main__`,
+# imports perezosos incluidos (p. ej. `panel.feedback`), y la vigila
+# `tests/api/panel/test_copy_selectivo.py`: si el panel importa un módulo
+# que no está acá, el test falla en vez de dejar una imagen que no arranca.
+COPY segunlaia/__init__.py segunlaia/proyecto.py segunlaia/clasificacion_fuentes.py segunlaia/config.py \
+     segunlaia/entorno.py segunlaia/fuentes_oficiales.py segunlaia/lugares_ai_mode.py \
+     segunlaia/models.py \
+     segunlaia/redirectores.py segunlaia/universo_version.py ./segunlaia/
+COPY segunlaia/api/__init__.py segunlaia/api/auth.py \
+     segunlaia/api/errors.py segunlaia/api/firebase.py \
+     segunlaia/api/proxy_de_login.py \
+     segunlaia/api/roles.py segunlaia/api/rotulo_del_indice.py \
+     ./segunlaia/api/
+COPY segunlaia/api/panel/ ./segunlaia/api/panel/
+# El validador del paquete de datos: lo importa el modo paquete del panel
+# (`panel/paquete/`), que no arranca en Cloud Run pero vive en el mismo árbol.
+COPY segunlaia/paquete_de_datos/__init__.py segunlaia/paquete_de_datos/esquema.py \
+     ./segunlaia/paquete_de_datos/
+COPY segunlaia/cualitativa/__init__.py segunlaia/cualitativa/consolidar.py \
+     segunlaia/cualitativa/taxonomia.py ./segunlaia/cualitativa/
+COPY segunlaia/api/maqueta/__init__.py segunlaia/api/maqueta/universe.py \
+     segunlaia/api/maqueta/alcance_superficies.yaml \
+     segunlaia/api/maqueta/cortes_entrenamiento.yaml \
+     segunlaia/api/maqueta/n_runs.yaml \
+     segunlaia/api/maqueta/visibilidad.yaml ./segunlaia/api/maqueta/
+COPY segunlaia/scoring/__init__.py segunlaia/scoring/ai_mode.py \
+     segunlaia/scoring/dimensiones.py segunlaia/scoring/formula.py \
+     segunlaia/scoring/grupos.py \
+     segunlaia/scoring/listas.py segunlaia/scoring/matching.py \
+     segunlaia/scoring/menciones.py segunlaia/scoring/ruido.py \
+     segunlaia/scoring/pesos.py \
+     ./segunlaia/scoring/
+COPY data/ ./data/
+# Los logos de las marcas. Van al contexto EXPLÍCITAMENTE porque no viven
+# dentro de `segunlaia/`: los produce otro dominio en `assets/logos/`.
+COPY assets/ ./assets/
+
+# SOLO dependencias base, sin extras. Gotcha del stack: un extra de
+# `pyproject` que este Dockerfile no instale **degrada en silencio** —el
+# sistema arranca en modo degradado y responde 200, así que el despliegue
+# parece sano—. Hoy el único extra es `dev` (pytest), que no va a la imagen.
+RUN pip install --no-cache-dir .
+
+# Se verifica en el build en vez de confiar. Sin el front, el panel arranca
+# igual y sirve una cáscara vacía; sin los logos, sirve un monograma por marca. Los
+# dos son modos de falla que NO se notan mirando la pantalla —los dos tienen
+# un fallback que funciona, así que nada se ve roto—. Por eso se comprueban
+# acá.
+RUN test -f segunlaia/api/panel/static/index.html \
+ && test -f segunlaia/api/panel/static/app.js \
+ && test -f segunlaia/api/panel/static/citas.js \
+ && test -f segunlaia/api/panel/static/styles.css \
+ && test -f data/brand_logos.yaml \
+ && test -d assets/logos \
+ && test "$(ls assets/logos | wc -l)" -gt 0
+
+ENV PORT=8080 \
+    LOGOS_DIR=assets/logos \
+    BRAND_LOGOS=data/brand_logos.yaml
+EXPOSE 8080
+
+ENTRYPOINT ["python", "-m", "segunlaia.api.panel"]

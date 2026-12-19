@@ -1,0 +1,32 @@
+# Imagen del Cloud Run Job `captura` (batería Alpha, `despliegue/Dockerfile.captura`).
+#
+# Se lanza a mano y SOLO desde un commit empujado a origin (la etiqueta es el
+# SHA; un binario sin respaldo en origin no se puede reconstruir):
+#
+#   SHA=$(git rev-parse HEAD); git merge-base --is-ancestor $SHA origin/<rama>
+#   gcloud builds submit --project=mi-proyecto --region=southamerica-west1 \
+#     --config=despliegue/cloudbuild.captura.yaml --substitutions=_SHA=$SHA \
+#     --service-account=projects/mi-proyecto/serviceAccounts/build-sa@mi-proyecto.iam.gserviceaccount.com .
+#
+# `_PROYECTO` y `_REPOSITORIO` permiten construir en otro proyecto.
+substitutions:
+  _PROYECTO: mi-proyecto
+  _REPOSITORIO: imagenes
+  _SHA: ''
+steps:
+  - id: verificar-sha
+    name: gcr.io/cloud-builders/docker
+    entrypoint: bash
+    args: ['-c', 'test -n "${_SHA}" || { echo "falta _SHA"; exit 1; }']
+  - id: construir
+    name: gcr.io/cloud-builders/docker
+    args:
+      - build
+      - --file=despliegue/Dockerfile.captura
+      - --label=org.opencontainers.image.revision=${_SHA}
+      - --tag=southamerica-west1-docker.pkg.dev/${_PROYECTO}/${_REPOSITORIO}/captura:${_SHA}
+      - .
+images:
+  - southamerica-west1-docker.pkg.dev/${_PROYECTO}/${_REPOSITORIO}/captura:${_SHA}
+options:
+  logging: CLOUD_LOGGING_ONLY

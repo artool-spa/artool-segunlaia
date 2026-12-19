@@ -1,0 +1,54 @@
+{
+  "tableId": "polaridad_decision",
+  "schema": {
+    "fields": [
+      {
+        "name": "ancla_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "sha256(run_id|response_id|brand_id|pos_char). La MISMA clave que los veredictos y que polaridad_revision. Sobrevive a un repoblado de alias: por eso el trabajo de la persona no se pierde cuando se regenera `menciones`."
+      },
+      {
+        "name": "run_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "PREDICADO OBLIGATORIO. La corrida a la que pertenece el ancla. Esta REDUNDANTE con lo que ya vive dentro del hash de ancla_id, pero un sha256 es de UNA SOLA VIA: el run_id esta adentro y no se puede leer. Lo aprendimos en supresiones: sin esta columna, una decision de OTRA corrida entra en el conjunto de esta."
+      },
+      {
+        "name": "polaridad",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "'positivo' | 'neutral' | 'negativo' | 'mixto'. LOS CUATRO REALES: 'pendiente' NO es un valor valido aca. 'pendiente' significa que los jueces no llegaron a mayoria, y una persona que no se decide simplemente no escribe la fila. La vista DESCARTA una fila con polaridad fuera de estos cuatro y cae al consenso, asi que un valor mal escrito se ve como decidida_por='consenso' teniendo fila: para encontrarlas, hacer anti-join de esta tabla contra la vista filtrando decidida_por='humano'. ES REQUIRED TAMBIEN EN UNA FILA RETIRADA: para deshacer NO se manda una polaridad vacia ni 'pendiente', se manda estado='retirada' con la etiqueta que se esta retirando. Ver `estado`."
+      },
+      {
+        "name": "estado",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "'decidida' = la etiqueta de esta fila MANDA. 'retirada' = la persona se desdijo y el ancla VUELVE AL CONSENSO de los jueces: en la vista sale decidida_por='consenso' y polaridad = polaridad_juez. POR QUE EXISTE: 'pendiente' no sirve para deshacer —es un hecho de LOS JUECES (no llegaron a mayoria), no una accion de una persona— y ademas no funcionaba: la vista descarta una polaridad fuera de dominio antes de elegir la mas reciente, asi que escribir 'pendiente' dejaba la decision anterior publicada y la persona creia haberla deshecho. Esa proteccion se mantiene; lo que cambio es que ahora hay una forma VALIDA de retirar. UNA FILA RETIRADA CONSERVA SU POLARIDAD A PROPOSITO: dice QUE se retiro, que es historia del caso. Para leerla, filtrar por estado='retirada' en esta tabla — en la vista no se ve, porque la vista publica lo que cuenta. Mismo rol que `estado` en polaridad_revision, y por eso las dos tablas son simetricas."
+      },
+      {
+        "name": "revisor",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Quien decidio. Es parte del dato: una etiqueta de oro sin autor no se puede auditar despues."
+      },
+      {
+        "name": "motivo",
+        "type": "STRING",
+        "description": "Texto libre de la persona. Donde se descubre la clase que falta: si varios motivos dicen lo mismo, el prompt del juez tiene un hueco, no la persona."
+      },
+      {
+        "name": "decidido_en",
+        "type": "TIMESTAMP",
+        "mode": "REQUIRED",
+        "description": "Momento de la decision. **Es el desempate de ultima-gana**: la vista toma la fila mas reciente por ancla_id. Si dos filas comparten timestamp al microsegundo el orden queda indefinido, asi que el escritor no debe reusar un timestamp entre dos decisiones del mismo ancla. Vale igual para una retirada: una retirada es una fila mas y gana por ser la mas reciente, no por ser una retirada."
+      }
+    ]
+  },
+  "clustering": {
+    "fields": [
+      "run_id",
+      "ancla_id"
+    ]
+  }
+}

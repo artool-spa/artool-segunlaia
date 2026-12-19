@@ -1,0 +1,56 @@
+{
+  "_nota": "Respuesta de ejemplo escrita a mano para los tests; no es una respuesta de una IA. Conserva la forma del payload de SerpApi (google_ai_mode).",
+  "search_metadata": {
+    "id": "ejemplo0000000000000000000001",
+    "status": "Success",
+    "created_at": "2026-01-01 00:00:00 UTC",
+    "processed_at": "2026-01-01 00:00:00 UTC",
+    "total_time_taken": 1.0
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "hl": "es-419",
+    "gl": "cl",
+    "location_requested": "Santiago, Santiago Metropolitan Region, Chile",
+    "location_used": "Santiago,Santiago Metropolitan Region,Chile",
+    "device": "desktop",
+    "continuable": true,
+    "q": "¿Qué es BTG Pactual? Descríbela."
+  },
+  "subsequent_request_token": "FICTICIO-TOKEN-UNICO",
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "BTG Pactual es una institución financiera que opera en Chile y en otros países de la región.",
+      "reference_indexes": [
+        0
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "Ofrece banca de inversión, gestión de activos y corretaje de valores para empresas y personas.",
+      "reference_indexes": [
+        1
+      ]
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "Acerca de BTG Pactual",
+      "source": "BTG Pactual",
+      "link": "https://www.btgpactual.cl/quienes-somos/",
+      "snippet": "Información institucional de BTG Pactual en Chile.",
+      "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.btgpactual.cl&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    },
+    {
+      "index": 1,
+      "title": "Comisión para el Mercado Financiero",
+      "source": "CMF",
+      "link": "https://www.cmfchile.cl/",
+      "snippet": "Portal de la Comisión para el Mercado Financiero.",
+      "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.cmfchile.cl&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    }
+  ],
+  "reconstructed_markdown": "BTG Pactual es una institución financiera que opera en Chile y en otros países de la región. [0]\n\nOfrece banca de inversión, gestión de activos y corretaje de valores para empresas y personas. [1]\n\n\n### References\n\n[0] [Acerca de BTG Pactual](https://www.btgpactual.cl/quienes-somos/) — Información institucional de BTG Pactual en Chile.\n\n[1] [Comisión para el Mercado Financiero](https://www.cmfchile.cl/) — Portal de la Comisión para el Mercado Financiero.\n"
+}

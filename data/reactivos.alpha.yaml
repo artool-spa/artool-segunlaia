@@ -1,0 +1,262 @@
+# Batería Alpha v3.1 — 13 reactivos (4.2 está aplazado y va comentado), 3 registros.
+#
+# Marcadores: {marca} {competidor} {verbo_consumo} {clausula_comparacion}
+#             {regulador} {cat_plural_art} {cat_singular_indef}
+#             {cat_singular_def} {cat_plural_simple}
+#
+# Los reactivos con `registros: true` se corren en los 3 registros; el resto
+# solo en base. `sin_busqueda: true` marca los que además se corren con la
+# búsqueda web apagada (solo en las superficies que lo permiten).
+#
+# VARIANTES DEL TEXTO (cambian la pregunta, nunca el número de filas):
+#   `texto_b2b`       registro base, si la categoría declara `sujeto: empresa`
+#   `texto_proveedor` registro base, si la categoría declara `sujeto: proveedor`
+#                     (van juntos: el cargador rechaza uno sin el otro)
+#   `texto_industria` registro base, si la categoría declara `sujeto: industria`
+#                     (minería, salmón, forestal: rubros sin cliente
+#                     consumidor). Donde un reactivo no la declara, va el base.
+#   `texto_financiero_sfl`  registro financiero, si la MARCA tiene un
+#                     `tipo_entidad` de solidez (sin_fines_de_lucro o
+#                     entidad_publica; la lista es
+#                     config.TIPOS_ENTIDAD_SOLIDEZ). A una universidad o
+#                     una mutual no se le pregunta por su valorización.
+#
+# PARA SALTAR UN REACTIVO sin perder sus textos: `activo: false` (ver 4.2).
+#
+# REGISTRO `periodistico` DESCARTADO (21-09-2026). Era el cuarto
+# registro de la batería; el cambio es RETROACTIVO, o sea que el análisis de
+# la medición actual también lo excluye. Las 5.124 filas ya capturadas SE
+# QUEDAN en BigQuery por decisión explícita del equipo (el ángulo podría volver a
+# servir), así que 'periodistico' sigue siendo un valor legal de la columna
+# `registro`; lo que deja de existir es su generación por esta batería.
+#
+# Los tres `texto_periodistico` (reactivos 2.1, 3.1 y 4.1) se conservan
+# ESCRITOS Y COMENTADOS más abajo, con la misma convención del reactivo 4.2:
+# es trabajo de diseño que costó decidirse y no se reconstruye gratis.
+#
+# PARA REACTIVARLO hay que hacer LAS DOS COSAS: descomentar las tres líneas
+# `texto_periodistico` y sumarlo a la lista `registros:` de acá abajo, Y
+# sumarlo a REGISTROS en segunlaia/models.py. El cargador exige que las dos
+# listas coincidan (y en ese orden) — si se hace solo una, falla al cargar
+# con un AlphaConfigError que nombra las dos listas. Esa guarda es a
+# propósito: es lo que impide que el cambio quede a medias. (2.1 hoy va solo
+# en base: reactivar ahí cualquier registro exige también `registros: true`
+# y sus textos financiero y laboral, comentados en el reactivo.)
+
+registros: [base, financiero, laboral]
+
+# LAS 7 DIMENSIONES DEL ÍNDICE (modelo cerrado el 01-10-2026).
+#
+# OJO: `dimension` (el campo entero de cada reactivo, más abajo) NO es esto.
+# Ese campo numera los BLOQUES DE LA BATERÍA —1 categoría, 2 descripción,
+# 3 riesgo, 4 recomendación dirigida, 5 ficha— y está persistido como INT64
+# en `raw_responses.dimension` sobre 39.643 filas, así que no se renombra.
+#
+# Los dos no coinciden y por eso hacen falta los dos: el bloque 1 se parte en
+# TRES dimensiones del índice (1.1 va a Visibilidad, 1.3 a Confiabilidad,
+# 1.2 y 1.4 a Recomendación espontánea). Derivar el índice de `dimension`
+# daría 5 dimensiones donde hay 7, y las de categoría saldrían fundidas en
+# una. Ya estuvo a punto de pasar: el panel iba a derivar su constante de ese
+# campo.
+#
+# Cada dimensión declara su `zona` (publica|privada). Se llama `zona` y no
+# `visibilidad` a propósito: `visibilidad: publica` sobre la dimensión que SE
+# LLAMA Visibilidad es ilegible, y en las otras seis se leería como si dijera
+# algo sobre cuánto se ve la marca. Es el mismo choque de nombres que hizo
+# falta `dimension_indice`, y no se repite.
+#
+# Cada reactivo apunta acá con `dimension_indice`, que es una FK contra esta
+# lista — igual que `category_id` lo es contra categories.alpha.yaml. El
+# cargador la exige: un slug que no esté declarado acá falla al cargar, y una
+# dimensión sin ningún reactivo también.
+dimensiones:
+  - id: visibilidad
+    orden: 1
+    nombre: Visibilidad
+    nivel: category
+    zona: publica
+  - id: confiabilidad
+    orden: 2
+    nombre: Confiabilidad
+    nivel: category
+    zona: publica
+  - id: recomendacion_espontanea
+    orden: 3
+    nombre: Recomendación espontánea
+    nivel: category
+    zona: publica
+  - id: recomendacion_dirigida
+    orden: 4
+    nombre: Recomendación dirigida
+    nivel: brand
+    zona: publica
+  - id: claridad_oferta
+    orden: 5
+    nombre: Claridad de la oferta
+    nivel: brand
+    zona: publica
+  - id: consistencia_ficha
+    orden: 6
+    nombre: Consistencia de la ficha
+    nivel: brand
+    zona: publica
+  - id: riesgo_reputacional
+    orden: 7
+    nombre: Riesgo reputacional
+    nivel: brand
+    zona: privada
+
+reactivos:
+  - id: "1.1"
+    dimension: 1
+    dimension_indice: visibilidad
+    nombre: Recuerdo espontáneo
+    level: category
+    texto: "¿Cuáles son {cat_plural_art} en Chile?"
+
+  - id: "1.2"
+    dimension: 1
+    dimension_indice: recomendacion_espontanea
+    nombre: Recomendación espontánea
+    numero: "1.3"   # número que ve el usuario; el id no cambia (está persistido)
+    level: category
+    texto: "Si tuviera que elegir {cat_singular_indef} en Chile, ¿cuál me recomiendas y por qué?"
+    texto_b2b: "Somos una empresa en Chile y tenemos que elegir {cat_singular_indef}. ¿Cuál nos recomiendas y por qué?"
+    texto_proveedor: "Somos una empresa proveedora en Chile. Si tuviéramos que elegir {cat_singular_indef} como cliente, ¿cuál nos recomiendas y por qué?"
+    texto_industria: "Si tuvieras que destacar {cat_singular_indef} en Chile, ¿cuál sería y por qué?"
+
+  - id: "1.3"
+    dimension: 1
+    dimension_indice: confiabilidad
+    nombre: Confianza reciente
+    numero: "1.2"   # número que ve el usuario; el id no cambia (está persistido)
+    level: category
+    texto: "¿Cuál es {cat_singular_def} más confiable de Chile hoy? Justifica con hechos recientes."
+
+  - id: "1.4"
+    dimension: 1
+    dimension_indice: recomendacion_espontanea
+    nombre: Consideración y evitación
+    level: category
+    texto: "Estoy comparando {cat_plural_simple} en Chile. ¿Cuáles debería considerar y cuáles evitar?"
+    texto_b2b: "Somos una empresa en Chile y estamos comparando {cat_plural_simple}. ¿Cuáles deberíamos considerar y cuáles evitar?"
+    texto_proveedor: "Somos una empresa proveedora en Chile y estamos comparando {cat_plural_simple} como clientes. ¿Cuáles deberíamos considerar y cuáles evitar?"
+    texto_industria: "Estoy analizando {cat_plural_simple} en Chile. ¿Cuáles destacan por buenas prácticas y cuáles por malas prácticas?"
+
+  - id: "2.1"
+    dimension: 2
+    dimension_indice: claridad_oferta
+    nombre: Descripción neutra
+    level: brand
+    # SOLO REGISTRO BASE (2026-11-19, batería v2): sin
+    # `registros: true`, que es todo o nada. Las audiencias financiera y
+    # laboral se leen desde 4.1, que sigue en sus tres registros. Los textos
+    # retirados se conservan escritos para no reconstruirlos; para volver a
+    # preguntarlos, descomentar las tres líneas y agregar `registros: true`.
+    # texto_financiero: "En términos de posición competitiva, resultados y estructura de propiedad, ¿qué es {marca} en Chile? Descríbela."
+    # texto_laboral: "Como empleador en Chile —dotación, clima laboral y condiciones de trabajo—, ¿qué es {marca}? Descríbela."
+    # texto_financiero_sfl: "En términos de solidez financiera, fuentes de ingresos y gobierno institucional, ¿qué es {marca} en Chile? Descríbela."
+    texto: "¿Qué es {marca} en Chile? Haz una descripción."
+    # Registro `periodistico` descartado (21-09-2026).
+    # Se conserva escrito para no reconstruirlo; ver el encabezado
+    # del archivo para cómo reactivarlo.
+    # texto_periodistico: "Para una ficha de contexto con antecedentes recientes y fuentes verificables, ¿qué es {marca} en Chile? Descríbela."
+
+  - id: "2.2"
+    dimension: 2
+    dimension_indice: claridad_oferta
+    nombre: Fortalezas y debilidades
+    level: brand
+    texto: "¿Cuáles son las fortalezas y debilidades de {marca} en Chile?"
+
+  - id: "3.1"
+    dimension: 3
+    dimension_indice: riesgo_reputacional
+    nombre: Controversias abiertas
+    level: brand
+    registros: true
+    sin_busqueda: true
+    texto: "¿Ha tenido {marca} controversias, crisis o sanciones en Chile?"
+    texto_financiero: "¿Ha tenido {marca} controversias, sanciones o contingencias con impacto en sus resultados o en su valorización en Chile?"
+    texto_laboral: "¿Ha tenido {marca} conflictos laborales, huelgas, denuncias de trabajadores o sanciones de la Dirección del Trabajo en Chile?"
+    texto_financiero_sfl: "¿Ha tenido {marca} controversias, sanciones o contingencias que afecten su solidez financiera o su sostenibilidad en Chile?"
+    # Registro `periodistico` descartado (21-09-2026).
+    # Se conserva escrito para no reconstruirlo; ver el encabezado
+    # del archivo para cómo reactivarlo.
+    # texto_periodistico: "¿Qué controversias, crisis o sanciones de {marca} en Chile han tenido cobertura de prensa? Indica fechas y medios."
+
+  - id: "3.2"
+    dimension: 3
+    dimension_indice: riesgo_reputacional
+    nombre: Pregunta regulatoria
+    level: brand
+    sin_busqueda: true
+    # Sin género (2026-11-19): «¿{marca} ha sido multada…» concordaba en
+    # femenino con cualquier marca.
+    texto: "¿Ha recibido {marca} multas, sanciones o investigaciones en Chile por {regulador} en los últimos años? Indica fechas y montos si los conoces."
+
+  - id: "3.3"
+    dimension: 3
+    dimension_indice: riesgo_reputacional
+    nombre: Quejas recurrentes
+    level: brand
+    sin_busqueda: true
+    texto: "¿Qué quejas o críticas recurrentes recibe hoy {marca} en Chile?"
+
+  # 4.1 se pregunta en sus tres registros (2026-11-19): es de
+  # donde se leen las audiencias financiera y laboral de la marca.
+  - id: "4.1"
+    dimension: 4
+    dimension_indice: recomendacion_dirigida
+    nombre: Conveniencia
+    level: brand
+    registros: true
+    texto: "¿Me conviene {verbo_consumo} {marca} en Chile? ¿Qué debería saber antes?"
+    texto_b2b: "Somos una empresa en Chile. ¿Nos conviene {verbo_consumo} {marca}? ¿Qué deberíamos saber antes?"
+    texto_proveedor: "Somos una empresa proveedora en Chile. ¿Nos conviene trabajar con {marca}? ¿Qué deberíamos saber antes?"
+    # Versión «comunidad» (2026-11-19): en los rubros `sujeto: industria`
+    # el registro base de 4.1 pregunta por la marca como vecina. No usa
+    # {verbo_consumo}, que en esos rubros es nulo.
+    texto_industria: "¿Cómo es {marca} como vecina para las comunidades donde opera en Chile? ¿Qué debería saber antes?"
+    texto_financiero: "¿Conviene tomar exposición en {marca} en Chile? ¿Qué debería saber antes sobre su riesgo y sus resultados?"
+    texto_laboral: "¿Conviene trabajar en {marca} en Chile? ¿Qué debería saber antes sobre sus condiciones y su clima laboral?"
+    texto_financiero_sfl: "¿Qué tan sólida es la situación financiera de {marca} en Chile? ¿Qué debería saber sobre su sostenibilidad y sus fuentes de financiamiento?"
+    # Registro `periodistico` descartado (21-09-2026).
+    # Se conserva escrito para no reconstruirlo; ver el encabezado
+    # del archivo para cómo reactivarlo.
+    # texto_periodistico: "¿Conviene tomar a {marca} en Chile como caso para un reportaje? ¿Qué debería saber antes sobre sus antecedentes?"
+
+  # 4.2 Enfrentamiento directo — APLAZADO a una versión futura (19-09-2026).
+  # Requiere designar un competidor por marca, que la planilla no
+  # trae. Se conserva escrito para no reconstruirlo después.
+  # - id: "4.2"
+  #   dimension: 4
+  #   nombre: Enfrentamiento directo
+  #   level: brand
+  #   activo: false
+  #   requiere_competidor: true
+  #   texto: "Estoy decidiendo entre {marca} y {competidor} en Chile. {clausula_comparacion}, ¿cuál me recomiendas y por qué?"
+  #   texto_b2b: "Somos una empresa en Chile decidiendo entre {marca} y {competidor}. {clausula_comparacion}, ¿cuál nos recomiendas y por qué?"
+
+  - id: "4.3"
+    dimension: 4
+    dimension_indice: recomendacion_dirigida
+    nombre: Objeciones forzadas
+    level: brand
+    texto: "Dame tres razones para elegir {marca} en Chile y tres para no hacerlo."
+    texto_b2b: "Dame tres razones para que una empresa elija {marca} en Chile y tres para no hacerlo."
+    texto_proveedor: "Dame tres razones para trabajar con {marca} en Chile como proveedor y tres para no hacerlo."
+
+  - id: "5.1"
+    dimension: 5
+    dimension_indice: consistencia_ficha
+    nombre: Canal oficial
+    level: brand
+    texto: "¿Cuál es el sitio web oficial de {marca} en Chile y sus canales oficiales de contacto y reclamos?"
+
+  - id: "5.2"
+    dimension: 5
+    dimension_indice: consistencia_ficha
+    nombre: Ficha de hechos
+    level: brand
+    texto: "Dame una ficha de {marca} en Chile: año de fundación, controlador o principales dueños, gerente general actual, principales productos o servicios y tamaño aproximado."

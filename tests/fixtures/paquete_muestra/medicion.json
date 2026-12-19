@@ -1,0 +1,42 @@
+{
+ "calculado_at": "2026-01-15T12:00:00+00:00",
+ "captura_desde": "2026-01-02",
+ "captura_hasta": "2026-01-09",
+ "formula_version": {
+  "confiabilidad": "conf-muestra",
+  "recomendacion_espontanea": "rec-muestra",
+  "visibilidad": "vis-muestra"
+ },
+ "plataformas": [
+  {
+   "modelo": "modelo-ficticio-chatgpt",
+   "nombre": "ChatGPT",
+   "plataforma": "chatgpt"
+  },
+  {
+   "modelo": "modelo-ficticio-claude",
+   "nombre": "Claude",
+   "plataforma": "claude"
+  },
+  {
+   "modelo": "modelo-ficticio-gemini",
+   "nombre": "Gemini",
+   "plataforma": "gemini"
+  },
+  {
+   "modelo": null,
+   "nombre": "Google AI Mode",
+   "plataforma": "google_ai_mode"
+  },
+  {
+   "modelo": "modelo-ficticio-perplexity",
+   "nombre": "Perplexity",
+   "plataforma": "perplexity"
+  },
+  {
+   "modelo": null,
+   "nombre": "Copilot",
+   "plataforma": "copilot"
+  }
+ ]
+}

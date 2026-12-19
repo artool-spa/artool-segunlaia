@@ -1,0 +1,6477 @@
+{
+ "_": "Generado por `python segunlaia/api/panel/tinta_de_logo.py <dir-de-activos>`. Son MEDIDAS, no veredictos: el fondo se decide al leer, con los umbrales de tinta_de_logo.py. `fijados` sale del campo `fondo` de data/brand_logos.yaml y gana sobre la medida. No se edita a mano.",
+ "contraste_minimo": 1.8,
+ "alfa_minima": 32,
+ "fondo_claro": "#f6f7f9",
+ "fondo_oscuro": "#22262c",
+ "fondo_noche": "#0d1218",
+ "tinta_minima_noche": 0.7,
+ "luminancia_casi_blanca": 225,
+ "activos": {
+  "24-horas.png": {
+   "tinta": 40771,
+   "claro": 0.8043,
+   "oscuro": 0.9878,
+   "blanco": 0.1836,
+   "noche": 0.9888
+  },
+  "7up.png": {
+   "tinta": 11862,
+   "claro": 0.9548,
+   "oscuro": 0.9831,
+   "blanco": 0.001,
+   "noche": 0.9824
+  },
+  "99minutos.png": {
+   "tinta": 14687,
+   "claro": 0.918,
+   "oscuro": 0.4851,
+   "blanco": 0.0,
+   "noche": 0.4861
+  },
+  "aach.oscuro.png": {
+   "tinta": 23459,
+   "claro": 0.0,
+   "oscuro": 0.9563,
+   "blanco": 0.8965,
+   "noche": 0.9566
+  },
+  "aach.png": {
+   "tinta": 23459,
+   "claro": 0.9643,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "ab-inbev-chile.oscuro.png": {
+   "tinta": 19209,
+   "claro": 0.0272,
+   "oscuro": 0.9727,
+   "blanco": 0.6995,
+   "noche": 0.9733
+  },
+  "ab-inbev-chile.png": {
+   "tinta": 19209,
+   "claro": 0.7591,
+   "oscuro": 0.2435,
+   "blanco": 0.0,
+   "noche": 0.2437
+  },
+  "abastible.oscuro.png": {
+   "tinta": 18972,
+   "claro": 0.9565,
+   "oscuro": 0.945,
+   "blanco": 0.0,
+   "noche": 0.9507
+  },
+  "abastible.png": {
+   "tinta": 18972,
+   "claro": 0.9735,
+   "oscuro": 0.4157,
+   "blanco": 0.0,
+   "noche": 0.4762
+  },
+  "abbott-chile.oscuro.png": {
+   "tinta": 15895,
+   "claro": 0.925,
+   "oscuro": 0.9166,
+   "blanco": 0.0,
+   "noche": 0.9246
+  },
+  "abbott-chile.png": {
+   "tinta": 15895,
+   "claro": 0.946,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "abc.png": {
+   "tinta": 78832,
+   "claro": 0.8432,
+   "oscuro": 0.9887,
+   "blanco": 0.1512,
+   "noche": 0.9888
+  },
+  "abif.png": {
+   "tinta": 64512,
+   "claro": 0.5748,
+   "oscuro": 0.9891,
+   "blanco": 0.0,
+   "noche": 0.9916
+  },
+  "accenture-chile.oscuro.png": {
+   "tinta": 14936,
+   "claro": 0.0477,
+   "oscuro": 0.9515,
+   "blanco": 0.8351,
+   "noche": 0.9521
+  },
+  "accenture-chile.png": {
+   "tinta": 14936,
+   "claro": 0.9638,
+   "oscuro": 0.044,
+   "blanco": 0.0,
+   "noche": 0.0443
+  },
+  "acciona-energia.png": {
+   "tinta": 21386,
+   "claro": 0.9667,
+   "oscuro": 0.3389,
+   "blanco": 0.0,
+   "noche": 0.3437
+  },
+  "achs.png": {
+   "tinta": 63332,
+   "claro": 0.8792,
+   "oscuro": 0.9981,
+   "blanco": 0.1107,
+   "noche": 0.9983
+  },
+  "acid-labs.png": {
+   "tinta": 3029,
+   "claro": 0.7755,
+   "oscuro": 0.4813,
+   "blanco": 0.0221,
+   "noche": 0.5751
+  },
+  "aconcagua.png": {
+   "tinta": 341,
+   "claro": 0.5894,
+   "oscuro": 0.7507,
+   "blanco": 0.0381,
+   "noche": 0.7595
+  },
+  "acuenta.png": {
+   "tinta": 97271,
+   "claro": 0.6859,
+   "oscuro": 0.987,
+   "blanco": 0.3036,
+   "noche": 0.9988
+  },
+  "adexus.png": {
+   "tinta": 18519,
+   "claro": 0.8822,
+   "oscuro": 0.965,
+   "blanco": 0.0063,
+   "noche": 0.9648
+  },
+  "adidas-chile.oscuro.png": {
+   "tinta": 48818,
+   "claro": 0.0,
+   "oscuro": 0.9974,
+   "blanco": 1.0,
+   "noche": 0.9973
+  },
+  "adidas-chile.png": {
+   "tinta": 48818,
+   "claro": 0.9963,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "adn-radio.oscuro.png": {
+   "tinta": 15220,
+   "claro": 0.2917,
+   "oscuro": 0.9482,
+   "blanco": 0.6857,
+   "noche": 0.9482
+  },
+  "adn-radio.png": {
+   "tinta": 15220,
+   "claro": 0.9605,
+   "oscuro": 0.2759,
+   "blanco": 0.0,
+   "noche": 0.2793
+  },
+  "aerolineas-argentinas.png": {
+   "tinta": 6651,
+   "claro": 0.7237,
+   "oscuro": 0.9445,
+   "blanco": 0.031,
+   "noche": 0.9415
+  },
+  "aeromexico.png": {
+   "tinta": 20609,
+   "claro": 0.9844,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "aerovias-dap.png": {
+   "tinta": 9299,
+   "claro": 0.8967,
+   "oscuro": 0.2574,
+   "blanco": 0.0004,
+   "noche": 0.2895
+  },
+  "aes-andes.oscuro.png": {
+   "tinta": 19228,
+   "claro": 0.6352,
+   "oscuro": 0.9691,
+   "blanco": 0.2736,
+   "noche": 0.9706
+  },
+  "aes-andes.png": {
+   "tinta": 19228,
+   "claro": 0.9033,
+   "oscuro": 0.6985,
+   "blanco": 0.0,
+   "noche": 0.7003
+  },
+  "aes.png": {
+   "tinta": 58838,
+   "claro": 0.8876,
+   "oscuro": 0.9776,
+   "blanco": 0.0,
+   "noche": 0.9792
+  },
+  "afp-capital.oscuro.png": {
+   "tinta": 16304,
+   "claro": 0.9185,
+   "oscuro": 0.9067,
+   "blanco": 0.0,
+   "noche": 0.9126
+  },
+  "afp-capital.png": {
+   "tinta": 16304,
+   "claro": 0.9471,
+   "oscuro": 0.0597,
+   "blanco": 0.0,
+   "noche": 0.214
+  },
+  "afp-cuprum.oscuro.png": {
+   "tinta": 16920,
+   "claro": 0.1036,
+   "oscuro": 0.9421,
+   "blanco": 0.8505,
+   "noche": 0.9416
+  },
+  "afp-cuprum.png": {
+   "tinta": 16920,
+   "claro": 0.8822,
+   "oscuro": 0.5923,
+   "blanco": 0.0,
+   "noche": 0.7503
+  },
+  "afp-habitat.png": {
+   "tinta": 21733,
+   "claro": 0.963,
+   "oscuro": 0.87,
+   "blanco": 0.0,
+   "noche": 0.8804
+  },
+  "afp-modelo.png": {
+   "tinta": 50639,
+   "claro": 0.8688,
+   "oscuro": 0.9632,
+   "blanco": 0.1077,
+   "noche": 0.9899
+  },
+  "afp-planvital.png": {
+   "tinta": 20736,
+   "claro": 0.9961,
+   "oscuro": 1.0,
+   "blanco": 0.0,
+   "noche": 1.0
+  },
+  "afp-provida.oscuro.png": {
+   "tinta": 16986,
+   "claro": 0.2225,
+   "oscuro": 0.9758,
+   "blanco": 0.6257,
+   "noche": 0.976
+  },
+  "afp-provida.png": {
+   "tinta": 16986,
+   "claro": 0.8194,
+   "oscuro": 0.369,
+   "blanco": 0.0,
+   "noche": 0.3702
+  },
+  "afp-uno.oscuro.png": {
+   "tinta": 30792,
+   "claro": 0.9188,
+   "oscuro": 0.9773,
+   "blanco": 0.0679,
+   "noche": 0.9805
+  },
+  "afp-uno.png": {
+   "tinta": 30792,
+   "claro": 0.9848,
+   "oscuro": 0.9665,
+   "blanco": 0.0,
+   "noche": 0.9696
+  },
+  "ag-cajas.png": {
+   "tinta": 815,
+   "claro": 0.8245,
+   "oscuro": 0.1706,
+   "blanco": 0.0,
+   "noche": 0.2454
+  },
+  "agrosuper.png": {
+   "tinta": 30575,
+   "claro": 0.9763,
+   "oscuro": 0.9375,
+   "blanco": 0.001,
+   "noche": 0.9431
+  },
+  "aguas-andinas.png": {
+   "tinta": 54756,
+   "claro": 0.6645,
+   "oscuro": 0.9252,
+   "blanco": 0.2701,
+   "noche": 0.9638
+  },
+  "aguas-antofagasta.png": {
+   "tinta": 8674,
+   "claro": 0.732,
+   "oscuro": 0.7536,
+   "blanco": 0.0342,
+   "noche": 0.9262
+  },
+  "aguas-araucania.png": {
+   "tinta": 15836,
+   "claro": 0.9617,
+   "oscuro": 0.9238,
+   "blanco": 0.0,
+   "noche": 0.9275
+  },
+  "aguas-cordillera.png": {
+   "tinta": 9867,
+   "claro": 0.876,
+   "oscuro": 0.643,
+   "blanco": 0.0092,
+   "noche": 0.6656
+  },
+  "aguas-del-altiplano.png": {
+   "tinta": 18016,
+   "claro": 0.9586,
+   "oscuro": 0.9211,
+   "blanco": 0.0,
+   "noche": 0.9255
+  },
+  "aguas-del-valle.png": {
+   "tinta": 4340,
+   "claro": 0.5007,
+   "oscuro": 0.8539,
+   "blanco": 0.1205,
+   "noche": 0.8698
+  },
+  "aguas-magallanes.png": {
+   "tinta": 14280,
+   "claro": 0.9546,
+   "oscuro": 0.9054,
+   "blanco": 0.0,
+   "noche": 0.9167
+  },
+  "aguas-manquehue.png": {
+   "tinta": 4992,
+   "claro": 0.8634,
+   "oscuro": 0.9131,
+   "blanco": 0.006,
+   "noche": 0.9287
+  },
+  "aiep.png": {
+   "tinta": 42677,
+   "claro": 0.983,
+   "oscuro": 0.4439,
+   "blanco": 0.0,
+   "noche": 0.4441
+  },
+  "air-canada.png": {
+   "tinta": 10604,
+   "claro": 0.8905,
+   "oscuro": 0.9779,
+   "blanco": 0.0152,
+   "noche": 0.9758
+  },
+  "air-france.png": {
+   "tinta": 5610,
+   "claro": 0.9463,
+   "oscuro": 0.2709,
+   "blanco": 0.0,
+   "noche": 0.8387
+  },
+  "albemarle-chile.oscuro.png": {
+   "tinta": 8787,
+   "claro": 0.9091,
+   "oscuro": 1.0,
+   "blanco": 0.0263,
+   "noche": 1.0
+  },
+  "albemarle-chile.png": {
+   "tinta": 8787,
+   "claro": 0.9644,
+   "oscuro": 0.9682,
+   "blanco": 0.0,
+   "noche": 0.9682
+  },
+  "alibaba.png": {
+   "tinta": 20273,
+   "claro": 0.9714,
+   "oscuro": 0.9556,
+   "blanco": 0.0,
+   "noche": 0.9595
+  },
+  "aliexpress.png": {
+   "tinta": 9048,
+   "claro": 0.9271,
+   "oscuro": 0.9883,
+   "blanco": 0.0482,
+   "noche": 0.9903
+  },
+  "almagro.oscuro.png": {
+   "tinta": 8782,
+   "claro": 0.0,
+   "oscuro": 0.882,
+   "blanco": 0.7192,
+   "noche": 0.8836
+  },
+  "almagro.png": {
+   "tinta": 8782,
+   "claro": 0.907,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "almaviva.png": {
+   "tinta": 5826,
+   "claro": 0.7298,
+   "oscuro": 0.6092,
+   "blanco": 0.0242,
+   "noche": 0.6335
+  },
+  "alsea-chile.oscuro.png": {
+   "tinta": 24451,
+   "claro": 0.0,
+   "oscuro": 0.9619,
+   "blanco": 0.9029,
+   "noche": 0.9629
+  },
+  "alsea-chile.png": {
+   "tinta": 24451,
+   "claro": 0.9703,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "alvi.png": {
+   "tinta": 16175,
+   "claro": 0.7195,
+   "oscuro": 0.5702,
+   "blanco": 0.0904,
+   "noche": 0.9708
+  },
+  "amazon-chile.png": {
+   "tinta": 19948,
+   "claro": 0.9347,
+   "oscuro": 0.9888,
+   "blanco": 0.04,
+   "noche": 0.9898
+  },
+  "ambrosoli.png": {
+   "tinta": 22940,
+   "claro": 0.9514,
+   "oscuro": 0.8578,
+   "blanco": 0.0,
+   "noche": 0.8716
+  },
+  "amcham-chile.png": {
+   "tinta": 3526,
+   "claro": 0.8917,
+   "oscuro": 0.0981,
+   "blanco": 0.0,
+   "noche": 0.1109
+  },
+  "america-movil.png": {
+   "tinta": 10415,
+   "claro": 0.8903,
+   "oscuro": 0.2215,
+   "blanco": 0.0001,
+   "noche": 0.237
+  },
+  "american-airlines.png": {
+   "tinta": 4804,
+   "claro": 0.7721,
+   "oscuro": 0.9055,
+   "blanco": 0.0508,
+   "noche": 0.9417
+  },
+  "ameris.oscuro.png": {
+   "tinta": 18100,
+   "claro": 0.2955,
+   "oscuro": 0.9353,
+   "blanco": 0.5238,
+   "noche": 0.9372
+  },
+  "ameris.png": {
+   "tinta": 18100,
+   "claro": 0.869,
+   "oscuro": 0.3677,
+   "blanco": 0.0,
+   "noche": 0.3693
+  },
+  "andesgear.oscuro.png": {
+   "tinta": 16148,
+   "claro": 0.0,
+   "oscuro": 0.9645,
+   "blanco": 0.9139,
+   "noche": 0.9648
+  },
+  "andesgear.png": {
+   "tinta": 16148,
+   "claro": 0.971,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "anglo-american-chile.oscuro.png": {
+   "tinta": 12620,
+   "claro": 0.0,
+   "oscuro": 0.9529,
+   "blanco": 0.8731,
+   "noche": 0.9537
+  },
+  "anglo-american-chile.png": {
+   "tinta": 12620,
+   "claro": 0.9627,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "antofagasta-minerals.oscuro.png": {
+   "tinta": 10619,
+   "claro": 0.4343,
+   "oscuro": 0.9756,
+   "blanco": 0.2675,
+   "noche": 0.9766
+  },
+  "antofagasta-minerals.png": {
+   "tinta": 10619,
+   "claro": 0.747,
+   "oscuro": 0.6519,
+   "blanco": 0.0,
+   "noche": 0.6532
+  },
+  "aquachile.oscuro.png": {
+   "tinta": 7200,
+   "claro": 0.0,
+   "oscuro": 0.7887,
+   "blanco": 0.4982,
+   "noche": 0.7932
+  },
+  "aquachile.png": {
+   "tinta": 7200,
+   "claro": 0.8389,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "aramco-chile.oscuro.png": {
+   "tinta": 19088,
+   "claro": 0.9649,
+   "oscuro": 0.9569,
+   "blanco": 0.0,
+   "noche": 0.9596
+  },
+  "aramco-chile.png": {
+   "tinta": 58528,
+   "claro": 0.8169,
+   "oscuro": 1.0,
+   "blanco": 0.1749,
+   "noche": 1.0
+  },
+  "arauco-premium-outlet.oscuro.png": {
+   "tinta": 10749,
+   "claro": 0.3139,
+   "oscuro": 0.8693,
+   "blanco": 0.659,
+   "noche": 0.8697
+  },
+  "arauco-premium-outlet.png": {
+   "tinta": 10749,
+   "claro": 0.8418,
+   "oscuro": 0.3318,
+   "blanco": 0.0989,
+   "noche": 0.3333
+  },
+  "arauco.oscuro.png": {
+   "tinta": 24453,
+   "claro": 0.0,
+   "oscuro": 0.9836,
+   "blanco": 0.9445,
+   "noche": 0.9839
+  },
+  "arauco.png": {
+   "tinta": 24453,
+   "claro": 0.9868,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "arcos-dorados.png": {
+   "tinta": 5743,
+   "claro": 0.39,
+   "oscuro": 0.4867,
+   "blanco": 0.0,
+   "noche": 0.4886
+  },
+  "ariztia.png": {
+   "tinta": 72410,
+   "claro": 0.6268,
+   "oscuro": 0.8347,
+   "blanco": 0.3491,
+   "noche": 0.8375
+  },
+  "artool.png": {
+   "tinta": 15849,
+   "claro": 0.8503,
+   "oscuro": 0.6187,
+   "blanco": 0.0003,
+   "noche": 0.6256
+  },
+  "asech.png": {
+   "tinta": 20845,
+   "claro": 0.675,
+   "oscuro": 0.9741,
+   "blanco": 0.0448,
+   "noche": 0.9729
+  },
+  "asics.png": {
+   "tinta": 29071,
+   "claro": 0.9899,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "asimet.png": {
+   "tinta": 6430,
+   "claro": 0.8577,
+   "oscuro": 0.4112,
+   "blanco": 0.0048,
+   "noche": 0.4747
+  },
+  "asociacion-de-afp.png": {
+   "tinta": 9435,
+   "claro": 0.8812,
+   "oscuro": 0.6999,
+   "blanco": 0.0036,
+   "noche": 0.72
+  },
+  "astrazeneca.png": {
+   "tinta": 3013,
+   "claro": 0.537,
+   "oscuro": 0.5387,
+   "blanco": 0.0076,
+   "noche": 0.8271
+  },
+  "audi-chile.oscuro.png": {
+   "tinta": 37206,
+   "claro": 0.0,
+   "oscuro": 0.9929,
+   "blanco": 1.0,
+   "noche": 0.9921
+  },
+  "audi-chile.png": {
+   "tinta": 37206,
+   "claro": 0.9891,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "australis-seafoods.oscuro.png": {
+   "tinta": 15148,
+   "claro": 0.0,
+   "oscuro": 0.9108,
+   "blanco": 0.7526,
+   "noche": 0.9125
+  },
+  "australis-seafoods.png": {
+   "tinta": 15148,
+   "claro": 0.9366,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "authentic-brands.png": {
+   "tinta": 19290,
+   "claro": 0.9601,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "avianca.png": {
+   "tinta": 9032,
+   "claro": 0.9601,
+   "oscuro": 0.9707,
+   "blanco": 0.001,
+   "noche": 0.9711
+  },
+  "aviva-parque-acuatico.png": {
+   "tinta": 16139,
+   "claro": 0.4947,
+   "oscuro": 0.8626,
+   "blanco": 0.3448,
+   "noche": 0.8927
+  },
+  "aws.png": {
+   "tinta": 9699,
+   "claro": 0.9198,
+   "oscuro": 0.3283,
+   "blanco": 0.0002,
+   "noche": 0.3302
+  },
+  "bain-chile.png": {
+   "tinta": 18781,
+   "claro": 0.8476,
+   "oscuro": 1.0,
+   "blanco": 0.0587,
+   "noche": 1.0
+  },
+  "baker-mckenzie-chile.png": {
+   "tinta": 6796,
+   "claro": 0.8808,
+   "oscuro": 0.8924,
+   "blanco": 0.0031,
+   "noche": 0.9033
+  },
+  "baker-tilly-chile.png": {
+   "tinta": 17122,
+   "claro": 0.969,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "baltica.png": {
+   "tinta": 25080,
+   "claro": 0.731,
+   "oscuro": 0.4251,
+   "blanco": 0.2402,
+   "noche": 0.4419
+  },
+  "banchile-inversiones.png": {
+   "tinta": 30158,
+   "claro": 0.0,
+   "oscuro": 0.9533,
+   "blanco": 0.9062,
+   "noche": 0.9538
+  },
+  "banco-consorcio.oscuro.png": {
+   "tinta": 65536,
+   "claro": 0.8452,
+   "oscuro": 1.0,
+   "blanco": 0.1449,
+   "noche": 1.0
+  },
+  "banco-consorcio.png": {
+   "tinta": 65536,
+   "claro": 0.8452,
+   "oscuro": 0.1795,
+   "blanco": 0.1449,
+   "noche": 0.1843
+  },
+  "banco-de-chile.oscuro.png": {
+   "tinta": 45487,
+   "claro": 0.9419,
+   "oscuro": 0.9364,
+   "blanco": 0.0,
+   "noche": 0.9397
+  },
+  "banco-de-chile.png": {
+   "tinta": 45487,
+   "claro": 0.9634,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "banco-falabella.oscuro.png": {
+   "tinta": 30590,
+   "claro": 0.6045,
+   "oscuro": 0.9595,
+   "blanco": 0.2358,
+   "noche": 0.9624
+  },
+  "banco-falabella.png": {
+   "tinta": 30590,
+   "claro": 0.8198,
+   "oscuro": 0.6252,
+   "blanco": 0.0,
+   "noche": 0.633
+  },
+  "banco-internacional.png": {
+   "tinta": 19112,
+   "claro": 0.9117,
+   "oscuro": 0.9486,
+   "blanco": 0.0116,
+   "noche": 0.9602
+  },
+  "banco-ripley.oscuro.png": {
+   "tinta": 18029,
+   "claro": 0.9136,
+   "oscuro": 0.954,
+   "blanco": 0.0305,
+   "noche": 0.9597
+  },
+  "banco-ripley.png": {
+   "tinta": 18029,
+   "claro": 0.9361,
+   "oscuro": 0.2041,
+   "blanco": 0.0,
+   "noche": 0.8781
+  },
+  "banco-security.png": {
+   "tinta": 13262,
+   "claro": 0.9548,
+   "oscuro": 0.1009,
+   "blanco": 0.0047,
+   "noche": 0.5972
+  },
+  "bancoestado.oscuro.png": {
+   "tinta": 187146,
+   "claro": 0.3563,
+   "oscuro": 0.9968,
+   "blanco": 0.6417,
+   "noche": 0.9962
+  },
+  "bancoestado.png": {
+   "tinta": 187146,
+   "claro": 0.831,
+   "oscuro": 0.5168,
+   "blanco": 0.1585,
+   "noche": 0.5168
+  },
+  "barros-errazuriz.oscuro.png": {
+   "tinta": 6465,
+   "claro": 0.0,
+   "oscuro": 0.908,
+   "blanco": 0.8068,
+   "noche": 0.9118
+  },
+  "barros-errazuriz.png": {
+   "tinta": 6465,
+   "claro": 0.9319,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "bayer.png": {
+   "tinta": 36901,
+   "claro": 0.2567,
+   "oscuro": 0.8767,
+   "blanco": 0.6073,
+   "noche": 0.8805
+  },
+  "bcg.png": {
+   "tinta": 4204,
+   "claro": 0.8635,
+   "oscuro": 0.8573,
+   "blanco": 0.0012,
+   "noche": 0.8701
+  },
+  "bci-pagos.png": {
+   "tinta": 20115,
+   "claro": 0.9408,
+   "oscuro": 0.6024,
+   "blanco": 0.0,
+   "noche": 0.6087
+  },
+  "bci-seguros.oscuro.png": {
+   "tinta": 12508,
+   "claro": 0.2793,
+   "oscuro": 0.9656,
+   "blanco": 0.6456,
+   "noche": 0.9667
+  },
+  "bci-seguros.png": {
+   "tinta": 12508,
+   "claro": 0.9609,
+   "oscuro": 0.3343,
+   "blanco": 0.0,
+   "noche": 0.3359
+  },
+  "bci.oscuro.png": {
+   "tinta": 46899,
+   "claro": 0.3305,
+   "oscuro": 0.9872,
+   "blanco": 0.5904,
+   "noche": 0.9881
+  },
+  "bci.png": {
+   "tinta": 46899,
+   "claro": 0.9197,
+   "oscuro": 0.3985,
+   "blanco": 0.0,
+   "noche": 0.3994
+  },
+  "bdo.png": {
+   "tinta": 9267,
+   "claro": 0.6479,
+   "oscuro": 0.4,
+   "blanco": 0.0113,
+   "noche": 0.4165
+  },
+  "becker.oscuro.png": {
+   "tinta": 20736,
+   "claro": 0.8812,
+   "oscuro": 0.9874,
+   "blanco": 0.0837,
+   "noche": 0.9948
+  },
+  "becker.png": {
+   "tinta": 20736,
+   "claro": 0.8812,
+   "oscuro": 0.2287,
+   "blanco": 0.0837,
+   "noche": 0.9787
+  },
+  "benedictino.png": {
+   "tinta": 3593,
+   "claro": 0.7061,
+   "oscuro": 0.8895,
+   "blanco": 0.0629,
+   "noche": 0.926
+  },
+  "besalco.png": {
+   "tinta": 62376,
+   "claro": 0.7521,
+   "oscuro": 0.2943,
+   "blanco": 0.2332,
+   "noche": 0.3057
+  },
+  "bethia.png": {
+   "tinta": 12423,
+   "claro": 0.0033,
+   "oscuro": 0.7051,
+   "blanco": 0.503,
+   "noche": 0.7097
+  },
+  "betterfly.oscuro.png": {
+   "tinta": 23407,
+   "claro": 0.0,
+   "oscuro": 0.9652,
+   "blanco": 0.9291,
+   "noche": 0.9657
+  },
+  "betterfly.png": {
+   "tinta": 23407,
+   "claro": 0.971,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "bhp-chile.png": {
+   "tinta": 63911,
+   "claro": 0.9943,
+   "oscuro": 0.9862,
+   "blanco": 0.0,
+   "noche": 0.9866
+  },
+  "bice-inversiones.oscuro.png": {
+   "tinta": 5118,
+   "claro": 0.0,
+   "oscuro": 0.8869,
+   "blanco": 0.771,
+   "noche": 0.8886
+  },
+  "bice-inversiones.png": {
+   "tinta": 5118,
+   "claro": 0.9211,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "bice.png": {
+   "tinta": 442,
+   "claro": 0.7398,
+   "oscuro": 0.5588,
+   "blanco": 0.0,
+   "noche": 0.6131
+  },
+  "bilz-y-pap.png": {
+   "tinta": 19625,
+   "claro": 0.5668,
+   "oscuro": 0.8768,
+   "blanco": 0.1476,
+   "noche": 0.8873
+  },
+  "biobiochile.oscuro.png": {
+   "tinta": 8863,
+   "claro": 0.5907,
+   "oscuro": 0.9211,
+   "blanco": 0.3468,
+   "noche": 0.9253
+  },
+  "biobiochile.png": {
+   "tinta": 8863,
+   "claro": 0.9421,
+   "oscuro": 0.3429,
+   "blanco": 0.0,
+   "noche": 0.8223
+  },
+  "blue-express.oscuro.png": {
+   "tinta": 40721,
+   "claro": 0.9313,
+   "oscuro": 0.9533,
+   "blanco": 0.0264,
+   "noche": 0.9562
+  },
+  "blue-express.png": {
+   "tinta": 40721,
+   "claro": 0.9486,
+   "oscuro": 0.1362,
+   "blanco": 0.0261,
+   "noche": 0.1371
+  },
+  "blumar.oscuro.png": {
+   "tinta": 29033,
+   "claro": 0.0,
+   "oscuro": 0.9484,
+   "blanco": 0.861,
+   "noche": 0.9508
+  },
+  "blumar.png": {
+   "tinta": 29033,
+   "claro": 0.9601,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "bmw-chile.oscuro.png": {
+   "tinta": 27263,
+   "claro": 0.3337,
+   "oscuro": 0.9877,
+   "blanco": 0.6605,
+   "noche": 0.9873
+  },
+  "bmw-chile.png": {
+   "tinta": 27263,
+   "claro": 0.6806,
+   "oscuro": 0.9484,
+   "blanco": 0.293,
+   "noche": 0.9526
+  },
+  "bnp-paribas-cardif.png": {
+   "tinta": 4799,
+   "claro": 0.8952,
+   "oscuro": 0.5207,
+   "blanco": 0.0027,
+   "noche": 0.5432
+  },
+  "bofill-mir.png": {
+   "tinta": 7459,
+   "claro": 0.9283,
+   "oscuro": 0.0206,
+   "blanco": 0.0001,
+   "noche": 0.0442
+  },
+  "british-airways.png": {
+   "tinta": 2304,
+   "claro": 0.816,
+   "oscuro": 0.7266,
+   "blanco": 0.0,
+   "noche": 0.7652
+  },
+  "bsale.png": {
+   "tinta": 18962,
+   "claro": 0.935,
+   "oscuro": 0.8964,
+   "blanco": 0.0,
+   "noche": 0.9063
+  },
+  "btg-pactual-chile.oscuro.png": {
+   "tinta": 12931,
+   "claro": 0.9221,
+   "oscuro": 0.9149,
+   "blanco": 0.0074,
+   "noche": 0.9221
+  },
+  "btg-pactual-chile.png": {
+   "tinta": 12931,
+   "claro": 0.9632,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "budweiser-chile.png": {
+   "tinta": 48288,
+   "claro": 0.8411,
+   "oscuro": 0.9627,
+   "blanco": 0.123,
+   "noche": 0.9828
+  },
+  "buin-zoo.png": {
+   "tinta": 4031,
+   "claro": 0.2612,
+   "oscuro": 0.9112,
+   "blanco": 0.0662,
+   "noche": 0.9117
+  },
+  "buk.oscuro.png": {
+   "tinta": 27682,
+   "claro": 0.9654,
+   "oscuro": 0.9642,
+   "blanco": 0.0,
+   "noche": 0.9649
+  },
+  "buk.png": {
+   "tinta": 27682,
+   "claro": 0.9763,
+   "oscuro": 0.9457,
+   "blanco": 0.0,
+   "noche": 0.9543
+  },
+  "bupa-chile.oscuro.png": {
+   "tinta": 32976,
+   "claro": 0.4861,
+   "oscuro": 0.9794,
+   "blanco": 0.4702,
+   "noche": 0.9795
+  },
+  "bupa-chile.png": {
+   "tinta": 32976,
+   "claro": 0.915,
+   "oscuro": 0.5527,
+   "blanco": 0.0601,
+   "noche": 0.5527
+  },
+  "burger-king-chile.png": {
+   "tinta": 51049,
+   "claro": 0.6245,
+   "oscuro": 0.9972,
+   "blanco": 0.3366,
+   "noche": 0.9973
+  },
+  "buscalibre.oscuro.png": {
+   "tinta": 12069,
+   "claro": 0.2441,
+   "oscuro": 0.8219,
+   "blanco": 0.4002,
+   "noche": 0.8273
+  },
+  "buscalibre.png": {
+   "tinta": 12069,
+   "claro": 0.8717,
+   "oscuro": 0.2207,
+   "blanco": 0.0,
+   "noche": 0.2242
+  },
+  "buses-bio-bio.png": {
+   "tinta": 4739,
+   "claro": 0.892,
+   "oscuro": 0.1498,
+   "blanco": 0.0019,
+   "noche": 0.2735
+  },
+  "buses-hualpen.png": {
+   "tinta": 3909,
+   "claro": 0.7999,
+   "oscuro": 0.9481,
+   "blanco": 0.0448,
+   "noche": 0.945
+  },
+  "buses-jac.png": {
+   "tinta": 8177,
+   "claro": 0.0,
+   "oscuro": 0.9758,
+   "blanco": 0.8661,
+   "noche": 0.9754
+  },
+  "buses-vule.png": {
+   "tinta": 5827,
+   "claro": 0.7038,
+   "oscuro": 0.4697,
+   "blanco": 0.0287,
+   "noche": 0.6163
+  },
+  "byd-chile.png": {
+   "tinta": 30907,
+   "claro": 0.973,
+   "oscuro": 0.9234,
+   "blanco": 0.0,
+   "noche": 0.9367
+  },
+  "cabify.png": {
+   "tinta": 28431,
+   "claro": 0.9817,
+   "oscuro": 0.9438,
+   "blanco": 0.0,
+   "noche": 0.9482
+  },
+  "cachantun.png": {
+   "tinta": 7692,
+   "claro": 0.9249,
+   "oscuro": 0.1113,
+   "blanco": 0.0012,
+   "noche": 0.2341
+  },
+  "caja-18-septiembre.oscuro.png": {
+   "tinta": 47066,
+   "claro": 0.6996,
+   "oscuro": 0.9843,
+   "blanco": 0.0336,
+   "noche": 0.9904
+  },
+  "caja-18-septiembre.png": {
+   "tinta": 47066,
+   "claro": 0.9607,
+   "oscuro": 0.5062,
+   "blanco": 0.0328,
+   "noche": 0.5069
+  },
+  "caja-la-araucana.png": {
+   "tinta": 3782,
+   "claro": 0.7316,
+   "oscuro": 0.6214,
+   "blanco": 0.0,
+   "noche": 0.7337
+  },
+  "caja-los-andes.png": {
+   "tinta": 23498,
+   "claro": 0.9305,
+   "oscuro": 0.9171,
+   "blanco": 0.0,
+   "noche": 0.9233
+  },
+  "caja-los-heroes.oscuro.png": {
+   "tinta": 20926,
+   "claro": 0.4536,
+   "oscuro": 0.9365,
+   "blanco": 0.5137,
+   "noche": 0.9376
+  },
+  "caja-los-heroes.png": {
+   "tinta": 20926,
+   "claro": 0.9415,
+   "oscuro": 0.054,
+   "blanco": 0.0,
+   "noche": 0.1282
+  },
+  "canada-dry.png": {
+   "tinta": 22435,
+   "claro": 0.7213,
+   "oscuro": 0.9725,
+   "blanco": 0.178,
+   "noche": 0.973
+  },
+  "canal-13.png": {
+   "tinta": 39054,
+   "claro": 0.9876,
+   "oscuro": 0.9812,
+   "blanco": 0.0,
+   "noche": 0.9821
+  },
+  "carey.oscuro.png": {
+   "tinta": 11852,
+   "claro": 0.0,
+   "oscuro": 0.9524,
+   "blanco": 0.8853,
+   "noche": 0.9529
+  },
+  "carey.png": {
+   "tinta": 11852,
+   "claro": 0.9616,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "cariola.oscuro.png": {
+   "tinta": 17202,
+   "claro": 0.9372,
+   "oscuro": 0.9599,
+   "blanco": 0.0461,
+   "noche": 0.9632
+  },
+  "cariola.png": {
+   "tinta": 17202,
+   "claro": 0.9641,
+   "oscuro": 0.1466,
+   "blanco": 0.0,
+   "noche": 0.1477
+  },
+  "carozzi.png": {
+   "tinta": 20651,
+   "claro": 0.9766,
+   "oscuro": 0.9284,
+   "blanco": 0.0,
+   "noche": 0.9362
+  },
+  "casa-silva.png": {
+   "tinta": 11516,
+   "claro": 0.8559,
+   "oscuro": 0.2912,
+   "blanco": 0.0085,
+   "noche": 0.3164
+  },
+  "casacostanera.png": {
+   "tinta": 2920,
+   "claro": 0.8726,
+   "oscuro": 0.0017,
+   "blanco": 0.0007,
+   "noche": 0.0065
+  },
+  "casas-del-bosque.png": {
+   "tinta": 4541,
+   "claro": 0.471,
+   "oscuro": 0.6935,
+   "blanco": 0.0134,
+   "noche": 0.7219
+  },
+  "casillero-del-diablo.oscuro.png": {
+   "tinta": 18192,
+   "claro": 0.0,
+   "oscuro": 0.9529,
+   "blanco": 0.8846,
+   "noche": 0.9533
+  },
+  "casillero-del-diablo.png": {
+   "tinta": 18192,
+   "claro": 0.9675,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "cchc.png": {
+   "tinta": 16779,
+   "claro": 0.9255,
+   "oscuro": 0.823,
+   "blanco": 0.0,
+   "noche": 0.8363
+  },
+  "ccs.png": {
+   "tinta": 4581,
+   "claro": 0.8289,
+   "oscuro": 0.5283,
+   "blanco": 0.0138,
+   "noche": 0.9197
+  },
+  "ccu.oscuro.png": {
+   "tinta": 9806,
+   "claro": 0.0,
+   "oscuro": 0.9917,
+   "blanco": 1.0,
+   "noche": 0.9915
+  },
+  "ccu.png": {
+   "tinta": 9806,
+   "claro": 0.988,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "cec-curico.oscuro.png": {
+   "tinta": 27304,
+   "claro": 0.1504,
+   "oscuro": 0.9566,
+   "blanco": 0.6181,
+   "noche": 0.9578
+  },
+  "cec-curico.png": {
+   "tinta": 17292,
+   "claro": 0.7618,
+   "oscuro": 0.5891,
+   "blanco": 0.0,
+   "noche": 0.6593
+  },
+  "cecinas-llanquihue.png": {
+   "tinta": 2708,
+   "claro": 0.4701,
+   "oscuro": 0.9756,
+   "blanco": 0.0558,
+   "noche": 0.9841
+  },
+  "celeo-redes.png": {
+   "tinta": 29474,
+   "claro": 0.9193,
+   "oscuro": 0.8934,
+   "blanco": 0.0003,
+   "noche": 0.9494
+  },
+  "cenco-malls.oscuro.png": {
+   "tinta": 7439,
+   "claro": 0.788,
+   "oscuro": 0.8289,
+   "blanco": 0.0985,
+   "noche": 0.834
+  },
+  "cenco-malls.png": {
+   "tinta": 7439,
+   "claro": 0.8911,
+   "oscuro": 0.5506,
+   "blanco": 0.0647,
+   "noche": 0.561
+  },
+  "cencosud.png": {
+   "tinta": 18690,
+   "claro": 0.0169,
+   "oscuro": 0.9596,
+   "blanco": 0.8869,
+   "noche": 0.9598
+  },
+  "cenia.png": {
+   "tinta": 12737,
+   "claro": 0.8584,
+   "oscuro": 0.4142,
+   "blanco": 0.0,
+   "noche": 0.4392
+  },
+  "central-mayorista.png": {
+   "tinta": 6351,
+   "claro": 0.8753,
+   "oscuro": 0.9342,
+   "blanco": 0.0211,
+   "noche": 0.9391
+  },
+  "cermaq-chile.oscuro.png": {
+   "tinta": 18661,
+   "claro": 0.9545,
+   "oscuro": 0.9505,
+   "blanco": 0.0,
+   "noche": 0.954
+  },
+  "cermaq-chile.png": {
+   "tinta": 18661,
+   "claro": 0.9794,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "cerveza-austral.oscuro.png": {
+   "tinta": 42861,
+   "claro": 0.1417,
+   "oscuro": 0.8587,
+   "blanco": 0.6662,
+   "noche": 0.8667
+  },
+  "cerveza-austral.png": {
+   "tinta": 42861,
+   "claro": 0.918,
+   "oscuro": 0.0963,
+   "blanco": 0.0,
+   "noche": 0.1032
+  },
+  "cerveza-cristal.png": {
+   "tinta": 81032,
+   "claro": 0.3115,
+   "oscuro": 0.909,
+   "blanco": 0.1458,
+   "noche": 0.9246
+  },
+  "cerveza-escudo.png": {
+   "tinta": 64408,
+   "claro": 0.8847,
+   "oscuro": 0.779,
+   "blanco": 0.0647,
+   "noche": 0.779
+  },
+  "cge.png": {
+   "tinta": 41257,
+   "claro": 0.9173,
+   "oscuro": 0.1631,
+   "blanco": 0.0505,
+   "noche": 0.1776
+  },
+  "changan.png": {
+   "tinta": 17137,
+   "claro": 0.9286,
+   "oscuro": 0.1375,
+   "blanco": 0.0065,
+   "noche": 0.8677
+  },
+  "chery-chile.oscuro.png": {
+   "tinta": 8044,
+   "claro": 0.0,
+   "oscuro": 0.8824,
+   "blanco": 0.8119,
+   "noche": 0.8836
+  },
+  "chery-chile.png": {
+   "tinta": 8044,
+   "claro": 0.8971,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "chevrolet-chile.oscuro.png": {
+   "tinta": 36573,
+   "claro": 0.1321,
+   "oscuro": 0.9991,
+   "blanco": 0.2397,
+   "noche": 0.9992
+  },
+  "chevrolet-chile.png": {
+   "tinta": 36573,
+   "claro": 0.5607,
+   "oscuro": 0.5146,
+   "blanco": 0.0278,
+   "noche": 0.5148
+  },
+  "chilemat.png": {
+   "tinta": 40967,
+   "claro": 0.9741,
+   "oscuro": 0.9462,
+   "blanco": 0.0,
+   "noche": 0.9493
+  },
+  "chilevision.png": {
+   "tinta": 65536,
+   "claro": 0.8505,
+   "oscuro": 1.0,
+   "blanco": 0.1449,
+   "noche": 1.0
+  },
+  "chilexpress.oscuro.png": {
+   "tinta": 15507,
+   "claro": 0.0,
+   "oscuro": 0.9868,
+   "blanco": 1.0,
+   "noche": 0.9859
+  },
+  "chilexpress.png": {
+   "tinta": 15507,
+   "claro": 0.9813,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "chilquinta.oscuro.png": {
+   "tinta": 17768,
+   "claro": 0.0,
+   "oscuro": 0.9863,
+   "blanco": 1.0,
+   "noche": 0.9845
+  },
+  "chilquinta.png": {
+   "tinta": 17768,
+   "claro": 0.9362,
+   "oscuro": 0.8766,
+   "blanco": 0.0,
+   "noche": 0.8989
+  },
+  "chubb.png": {
+   "tinta": 2101,
+   "claro": 0.8672,
+   "oscuro": 0.07,
+   "blanco": 0.0309,
+   "noche": 0.1066
+  },
+  "cial-alimentos.png": {
+   "tinta": 45053,
+   "claro": 0.8385,
+   "oscuro": 0.9987,
+   "blanco": 0.1419,
+   "noche": 0.9991
+  },
+  "ciper.oscuro.png": {
+   "tinta": 18130,
+   "claro": 0.0,
+   "oscuro": 0.9736,
+   "blanco": 0.9216,
+   "noche": 0.9738
+  },
+  "ciper.png": {
+   "tinta": 18130,
+   "claro": 0.9321,
+   "oscuro": 0.0764,
+   "blanco": 0.0331,
+   "noche": 0.0764
+  },
+  "circus-chile.png": {
+   "tinta": 359,
+   "claro": 0.8942,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "cisco.png": {
+   "tinta": 6499,
+   "claro": 0.8832,
+   "oscuro": 0.9635,
+   "blanco": 0.0,
+   "noche": 0.9637
+  },
+  "claro-vicuna-valenzuela.png": {
+   "tinta": 3360,
+   "claro": 0.8902,
+   "oscuro": 1.0,
+   "blanco": 0.0464,
+   "noche": 1.0
+  },
+  "claro-y-cia.oscuro.png": {
+   "tinta": 3979,
+   "claro": 0.0,
+   "oscuro": 0.8934,
+   "blanco": 0.769,
+   "noche": 0.8942
+  },
+  "claro-y-cia.png": {
+   "tinta": 3979,
+   "claro": 0.9068,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "claro.oscuro.png": {
+   "tinta": 51579,
+   "claro": 0.8885,
+   "oscuro": 0.9949,
+   "blanco": 0.095,
+   "noche": 0.9952
+  },
+  "claro.png": {
+   "tinta": 51579,
+   "claro": 0.8901,
+   "oscuro": 0.8931,
+   "blanco": 0.095,
+   "noche": 0.9713
+  },
+  "clinica-alemana.png": {
+   "tinta": 16367,
+   "claro": 0.969,
+   "oscuro": 0.9292,
+   "blanco": 0.0,
+   "noche": 0.9336
+  },
+  "clinica-andes-salud-puerto-montt.png": {
+   "tinta": 29294,
+   "claro": 0.9384,
+   "oscuro": 0.0976,
+   "blanco": 0.038,
+   "noche": 0.8963
+  },
+  "clinica-bupa-santiago.png": {
+   "tinta": 24526,
+   "claro": 0.9251,
+   "oscuro": 0.9373,
+   "blanco": 0.0394,
+   "noche": 0.9419
+  },
+  "clinica-ciudad-del-mar.png": {
+   "tinta": 2698,
+   "claro": 0.7639,
+   "oscuro": 0.5434,
+   "blanco": 0.0241,
+   "noche": 0.6105
+  },
+  "clinica-davila.png": {
+   "tinta": 16527,
+   "claro": 0.9817,
+   "oscuro": 0.9719,
+   "blanco": 0.0,
+   "noche": 0.9725
+  },
+  "clinica-indisa.png": {
+   "tinta": 65536,
+   "claro": 0.9232,
+   "oscuro": 1.0,
+   "blanco": 0.0626,
+   "noche": 1.0
+  },
+  "clinica-las-condes.oscuro.png": {
+   "tinta": 19473,
+   "claro": 0.8549,
+   "oscuro": 0.9462,
+   "blanco": 0.0024,
+   "noche": 0.9498
+  },
+  "clinica-las-condes.png": {
+   "tinta": 19473,
+   "claro": 0.9757,
+   "oscuro": 0.208,
+   "blanco": 0.0,
+   "noche": 0.2086
+  },
+  "clinica-puerto-montt.png": {
+   "tinta": 9397,
+   "claro": 0.8617,
+   "oscuro": 0.7593,
+   "blanco": 0.0346,
+   "noche": 0.7679
+  },
+  "clinica-sanatorio-aleman.png": {
+   "tinta": 4636,
+   "claro": 0.6441,
+   "oscuro": 0.9189,
+   "blanco": 0.0,
+   "noche": 0.9202
+  },
+  "clinica-santa-maria.oscuro.png": {
+   "tinta": 13447,
+   "claro": 0.5175,
+   "oscuro": 0.927,
+   "blanco": 0.4427,
+   "noche": 0.9337
+  },
+  "clinica-santa-maria.png": {
+   "tinta": 13447,
+   "claro": 0.9284,
+   "oscuro": 0.8077,
+   "blanco": 0.0,
+   "noche": 0.8169
+  },
+  "clinica-u-de-los-andes.oscuro.png": {
+   "tinta": 20307,
+   "claro": 0.0,
+   "oscuro": 0.9441,
+   "blanco": 1.0,
+   "noche": 0.9401
+  },
+  "clinica-u-de-los-andes.png": {
+   "tinta": 20307,
+   "claro": 0.8926,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.1275
+  },
+  "club-u-catolica.png": {
+   "tinta": 9605,
+   "claro": 0.2051,
+   "oscuro": 0.9746,
+   "blanco": 0.7321,
+   "noche": 0.9778
+  },
+  "club-u-de-chile.oscuro.png": {
+   "tinta": 33147,
+   "claro": 0.5999,
+   "oscuro": 0.696,
+   "blanco": 0.3755,
+   "noche": 0.6999
+  },
+  "club-u-de-chile.png": {
+   "tinta": 33147,
+   "claro": 0.603,
+   "oscuro": 0.6072,
+   "blanco": 0.3746,
+   "noche": 0.6121
+  },
+  "cma-cgm.png": {
+   "tinta": 16031,
+   "claro": 0.9789,
+   "oscuro": 0.2897,
+   "blanco": 0.0,
+   "noche": 0.2925
+  },
+  "cmp.png": {
+   "tinta": 11136,
+   "claro": 0.8998,
+   "oscuro": 0.9594,
+   "blanco": 0.0003,
+   "noche": 0.9624
+  },
+  "cmpc.oscuro.png": {
+   "tinta": 23717,
+   "claro": 0.294,
+   "oscuro": 0.9904,
+   "blanco": 0.703,
+   "noche": 0.9906
+  },
+  "cmpc.png": {
+   "tinta": 23717,
+   "claro": 0.9867,
+   "oscuro": 0.9402,
+   "blanco": 0.0,
+   "noche": 0.9458
+  },
+  "cms-carey-allende.png": {
+   "tinta": 2268,
+   "claro": 0.5106,
+   "oscuro": 0.7593,
+   "blanco": 0.0243,
+   "noche": 0.8051
+  },
+  "cnc.png": {
+   "tinta": 8522,
+   "claro": 0.8174,
+   "oscuro": 0.5621,
+   "blanco": 0.0244,
+   "noche": 0.5804
+  },
+  "cnn-chile.png": {
+   "tinta": 13454,
+   "claro": 0.9405,
+   "oscuro": 1.0,
+   "blanco": 0.0082,
+   "noche": 1.0
+  },
+  "coca-cola.png": {
+   "tinta": 28943,
+   "claro": 0.972,
+   "oscuro": 0.9246,
+   "blanco": 0.0,
+   "noche": 0.9319
+  },
+  "cocha.oscuro.png": {
+   "tinta": 17738,
+   "claro": 0.0,
+   "oscuro": 0.9578,
+   "blanco": 0.8849,
+   "noche": 0.9583
+  },
+  "cocha.png": {
+   "tinta": 17738,
+   "claro": 0.9703,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "codelco.png": {
+   "tinta": 16168,
+   "claro": 0.9625,
+   "oscuro": 0.9265,
+   "blanco": 0.0,
+   "noche": 0.9292
+  },
+  "codiner.png": {
+   "tinta": 33081,
+   "claro": 0.0,
+   "oscuro": 0.944,
+   "blanco": 0.8177,
+   "noche": 0.9447
+  },
+  "coelcha.png": {
+   "tinta": 27417,
+   "claro": 0.5671,
+   "oscuro": 0.9035,
+   "blanco": 0.1201,
+   "noche": 0.9257
+  },
+  "cognita-chile.oscuro.png": {
+   "tinta": 15040,
+   "claro": 0.043,
+   "oscuro": 0.99,
+   "blanco": 0.9561,
+   "noche": 0.9906
+  },
+  "cognita-chile.png": {
+   "tinta": 15040,
+   "claro": 0.9834,
+   "oscuro": 0.0422,
+   "blanco": 0.0,
+   "noche": 0.043
+  },
+  "colbun.oscuro.png": {
+   "tinta": 16477,
+   "claro": 0.8795,
+   "oscuro": 0.9139,
+   "blanco": 0.0,
+   "noche": 0.9182
+  },
+  "colbun.png": {
+   "tinta": 16477,
+   "claro": 0.8795,
+   "oscuro": 0.6193,
+   "blanco": 0.0,
+   "noche": 0.6237
+  },
+  "colegio-aleman-santiago.oscuro.png": {
+   "tinta": 23190,
+   "claro": 0.6094,
+   "oscuro": 0.8318,
+   "blanco": 0.3247,
+   "noche": 0.843
+  },
+  "colegio-aleman-santiago.png": {
+   "tinta": 23190,
+   "claro": 0.8411,
+   "oscuro": 0.6973,
+   "blanco": 0.0,
+   "noche": 0.7289
+  },
+  "collahuasi.png": {
+   "tinta": 643,
+   "claro": 0.9145,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "colloky.png": {
+   "tinta": 29289,
+   "claro": 0.9089,
+   "oscuro": 0.1349,
+   "blanco": 0.074,
+   "noche": 0.1426
+  },
+  "colo-colo.oscuro.png": {
+   "tinta": 15990,
+   "claro": 0.859,
+   "oscuro": 0.6415,
+   "blanco": 0.0275,
+   "noche": 0.6582
+  },
+  "colo-colo.png": {
+   "tinta": 15990,
+   "claro": 0.8795,
+   "oscuro": 0.4522,
+   "blanco": 0.0172,
+   "noche": 0.4772
+  },
+  "colun.oscuro.png": {
+   "tinta": 27447,
+   "claro": 0.5259,
+   "oscuro": 0.9796,
+   "blanco": 0.4459,
+   "noche": 0.981
+  },
+  "colun.png": {
+   "tinta": 27447,
+   "claro": 0.7022,
+   "oscuro": 0.8354,
+   "blanco": 0.2516,
+   "noche": 0.8433
+  },
+  "conapyme.png": {
+   "tinta": 27459,
+   "claro": 0.5454,
+   "oscuro": 0.5104,
+   "blanco": 0.079,
+   "noche": 0.5207
+  },
+  "concha-y-toro.oscuro.png": {
+   "tinta": 12894,
+   "claro": 0.0,
+   "oscuro": 0.9278,
+   "blanco": 0.8388,
+   "noche": 0.9289
+  },
+  "concha-y-toro.png": {
+   "tinta": 12894,
+   "claro": 0.9392,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "condor-bus.png": {
+   "tinta": 464,
+   "claro": 0.6681,
+   "oscuro": 0.8685,
+   "blanco": 0.0043,
+   "noche": 0.8815
+  },
+  "confuturo.png": {
+   "tinta": 20366,
+   "claro": 0.9274,
+   "oscuro": 0.8444,
+   "blanco": 0.0,
+   "noche": 0.8592
+  },
+  "consejo-minero.png": {
+   "tinta": 11915,
+   "claro": 0.918,
+   "oscuro": 0.6761,
+   "blanco": 0.0141,
+   "noche": 0.6875
+  },
+  "consorcio-seguros.oscuro.png": {
+   "tinta": 13963,
+   "claro": 0.0,
+   "oscuro": 0.9898,
+   "blanco": 1.0,
+   "noche": 0.9876
+  },
+  "consorcio-seguros.png": {
+   "tinta": 23681,
+   "claro": 0.8959,
+   "oscuro": 0.0771,
+   "blanco": 0.0063,
+   "noche": 0.1258
+  },
+  "construmart.png": {
+   "tinta": 22529,
+   "claro": 0.8488,
+   "oscuro": 0.0756,
+   "blanco": 0.0,
+   "noche": 0.0757
+  },
+  "cooke-aquaculture-chile.png": {
+   "tinta": 9409,
+   "claro": 0.9279,
+   "oscuro": 0.1352,
+   "blanco": 0.0061,
+   "noche": 0.1578
+  },
+  "coopelan.png": {
+   "tinta": 19279,
+   "claro": 0.0,
+   "oscuro": 0.9208,
+   "blanco": 0.8304,
+   "noche": 0.9222
+  },
+  "cooperativa.png": {
+   "tinta": 124672,
+   "claro": 0.9708,
+   "oscuro": 1.0,
+   "blanco": 0.0265,
+   "noche": 1.0
+  },
+  "coopeuch.png": {
+   "tinta": 12948,
+   "claro": 0.9651,
+   "oscuro": 0.9218,
+   "blanco": 0.0,
+   "noche": 0.9276
+  },
+  "cooprel.png": {
+   "tinta": 22501,
+   "claro": 0.8571,
+   "oscuro": 0.9395,
+   "blanco": 0.0,
+   "noche": 0.9428
+  },
+  "coors.png": {
+   "tinta": 15034,
+   "claro": 0.8795,
+   "oscuro": 0.5157,
+   "blanco": 0.0354,
+   "noche": 0.5238
+  },
+  "copa-airlines.png": {
+   "tinta": 6414,
+   "claro": 0.802,
+   "oscuro": 0.7189,
+   "blanco": 0.0536,
+   "noche": 0.8748
+  },
+  "copec.png": {
+   "tinta": 2190,
+   "claro": 0.7402,
+   "oscuro": 1.0,
+   "blanco": 0.1589,
+   "noche": 1.0
+  },
+  "copelec.png": {
+   "tinta": 16732,
+   "claro": 0.9651,
+   "oscuro": 0.8872,
+   "blanco": 0.0,
+   "noche": 0.9142
+  },
+  "corona-cerveza.png": {
+   "tinta": 33162,
+   "claro": 0.9733,
+   "oscuro": 0.9236,
+   "blanco": 0.0,
+   "noche": 0.9323
+  },
+  "correos-de-chile.oscuro.png": {
+   "tinta": 11397,
+   "claro": 0.0,
+   "oscuro": 0.979,
+   "blanco": 1.0,
+   "noche": 0.976
+  },
+  "correos-de-chile.png": {
+   "tinta": 11397,
+   "claro": 0.9357,
+   "oscuro": 0.8669,
+   "blanco": 0.0,
+   "noche": 0.882
+  },
+  "cosco-shipping.png": {
+   "tinta": 8087,
+   "claro": 0.8899,
+   "oscuro": 0.4241,
+   "blanco": 0.0,
+   "noche": 0.5788
+  },
+  "costa.png": {
+   "tinta": 28351,
+   "claro": 0.972,
+   "oscuro": 0.9553,
+   "blanco": 0.0,
+   "noche": 0.9603
+  },
+  "cousino-macul.oscuro.png": {
+   "tinta": 15236,
+   "claro": 0.0,
+   "oscuro": 0.9662,
+   "blanco": 1.0,
+   "noche": 0.9634
+  },
+  "cousino-macul.png": {
+   "tinta": 15236,
+   "claro": 0.9295,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "cpc.png": {
+   "tinta": 14416,
+   "claro": 0.9709,
+   "oscuro": 0.1025,
+   "blanco": 0.0051,
+   "noche": 0.1124
+  },
+  "credicorp-capital.png": {
+   "tinta": 1281,
+   "claro": 0.9305,
+   "oscuro": 0.1475,
+   "blanco": 0.0,
+   "noche": 0.1491
+  },
+  "cruz-del-sur.png": {
+   "tinta": 8669,
+   "claro": 0.8988,
+   "oscuro": 0.8217,
+   "blanco": 0.005,
+   "noche": 0.8393
+  },
+  "cruz-verde.png": {
+   "tinta": 27862,
+   "claro": 0.8687,
+   "oscuro": 0.9706,
+   "blanco": 0.0714,
+   "noche": 0.9791
+  },
+  "csav.oscuro.png": {
+   "tinta": 26387,
+   "claro": 0.3084,
+   "oscuro": 0.9004,
+   "blanco": 0.5724,
+   "noche": 0.9082
+  },
+  "csav.png": {
+   "tinta": 26387,
+   "claro": 0.952,
+   "oscuro": 0.2673,
+   "blanco": 0.0,
+   "noche": 0.2741
+  },
+  "cugat.png": {
+   "tinta": 12609,
+   "claro": 0.9331,
+   "oscuro": 0.9867,
+   "blanco": 0.0037,
+   "noche": 0.9858
+  },
+  "cumbres.png": {
+   "tinta": 2109,
+   "claro": 0.8962,
+   "oscuro": 0.8265,
+   "blanco": 0.0,
+   "noche": 0.8369
+  },
+  "cumplo.png": {
+   "tinta": 20446,
+   "claro": 0.8812,
+   "oscuro": 0.9659,
+   "blanco": 0.0,
+   "noche": 0.9682
+  },
+  "curunina.png": {
+   "tinta": 10432,
+   "claro": 0.7606,
+   "oscuro": 0.9781,
+   "blanco": 0.1204,
+   "noche": 0.9776
+  },
+  "ddb-chile.oscuro.png": {
+   "tinta": 46273,
+   "claro": 0.0,
+   "oscuro": 0.9881,
+   "blanco": 0.6895,
+   "noche": 0.9877
+  },
+  "ddb-chile.png": {
+   "tinta": 46273,
+   "claro": 0.6762,
+   "oscuro": 0.3076,
+   "blanco": 0.0,
+   "noche": 0.3076
+  },
+  "decathlon-chile.oscuro.png": {
+   "tinta": 30368,
+   "claro": 0.2594,
+   "oscuro": 0.9802,
+   "blanco": 0.7252,
+   "noche": 0.98
+  },
+  "decathlon-chile.png": {
+   "tinta": 30368,
+   "claro": 0.9741,
+   "oscuro": 0.2593,
+   "blanco": 0.0,
+   "noche": 0.2593
+  },
+  "defontana.png": {
+   "tinta": 10081,
+   "claro": 0.6269,
+   "oscuro": 0.9026,
+   "blanco": 0.0,
+   "noche": 0.9108
+  },
+  "deisa.png": {
+   "tinta": 6130,
+   "claro": 0.0069,
+   "oscuro": 0.9232,
+   "blanco": 0.8031,
+   "noche": 0.924
+  },
+  "deloitte-chile.oscuro.png": {
+   "tinta": 26224,
+   "claro": 0.0213,
+   "oscuro": 0.9762,
+   "blanco": 0.9229,
+   "noche": 0.9763
+  },
+  "deloitte-chile.png": {
+   "tinta": 26224,
+   "claro": 0.9794,
+   "oscuro": 0.0211,
+   "blanco": 0.0,
+   "noche": 0.0212
+  },
+  "delta-air-lines.png": {
+   "tinta": 2155,
+   "claro": 0.942,
+   "oscuro": 0.2418,
+   "blanco": 0.0,
+   "noche": 0.2469
+  },
+  "derco.oscuro.png": {
+   "tinta": 27220,
+   "claro": 0.0,
+   "oscuro": 0.9835,
+   "blanco": 0.9573,
+   "noche": 0.9836
+  },
+  "derco.png": {
+   "tinta": 27220,
+   "claro": 0.9867,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "despegar.oscuro.png": {
+   "tinta": 15102,
+   "claro": 0.9569,
+   "oscuro": 0.9523,
+   "blanco": 0.0,
+   "noche": 0.9558
+  },
+  "despegar.png": {
+   "tinta": 15102,
+   "claro": 0.9767,
+   "oscuro": 0.9019,
+   "blanco": 0.0,
+   "noche": 0.9268
+  },
+  "dhl-chile.png": {
+   "tinta": 57856,
+   "claro": 0.3688,
+   "oscuro": 1.0,
+   "blanco": 0.0,
+   "noche": 1.0
+  },
+  "diario-financiero.oscuro.png": {
+   "tinta": 15197,
+   "claro": 0.7136,
+   "oscuro": 0.8721,
+   "blanco": 0.2645,
+   "noche": 0.876
+  },
+  "diario-financiero.png": {
+   "tinta": 15197,
+   "claro": 0.9662,
+   "oscuro": 0.6137,
+   "blanco": 0.0,
+   "noche": 0.6182
+  },
+  "didi-food.oscuro.png": {
+   "tinta": 13110,
+   "claro": 0.4416,
+   "oscuro": 0.9423,
+   "blanco": 0.4736,
+   "noche": 0.9444
+  },
+  "didi-food.png": {
+   "tinta": 13110,
+   "claro": 0.9568,
+   "oscuro": 0.4365,
+   "blanco": 0.0,
+   "noche": 0.4383
+  },
+  "didi.oscuro.png": {
+   "tinta": 33122,
+   "claro": 0.4646,
+   "oscuro": 0.9926,
+   "blanco": 0.5325,
+   "noche": 0.9906
+  },
+  "didi.png": {
+   "tinta": 33122,
+   "claro": 0.9897,
+   "oscuro": 0.4619,
+   "blanco": 0.0,
+   "noche": 0.4624
+  },
+  "diego-de-almagro.oscuro.png": {
+   "tinta": 18603,
+   "claro": 0.0,
+   "oscuro": 0.95,
+   "blanco": 1.0,
+   "noche": 0.9446
+  },
+  "diego-de-almagro.png": {
+   "tinta": 18603,
+   "claro": 0.8842,
+   "oscuro": 0.6177,
+   "blanco": 0.0,
+   "noche": 0.6709
+  },
+  "directv.png": {
+   "tinta": 3485,
+   "claro": 0.8938,
+   "oscuro": 0.3409,
+   "blanco": 0.0,
+   "noche": 0.3934
+  },
+  "dla-piper-chile.png": {
+   "tinta": 8516,
+   "claro": 0.9566,
+   "oscuro": 0.0102,
+   "blanco": 0.0,
+   "noche": 0.0306
+  },
+  "doggis.png": {
+   "tinta": 124672,
+   "claro": 0.2312,
+   "oscuro": 0.9289,
+   "blanco": 0.0717,
+   "noche": 0.9386
+  },
+  "doite.oscuro.png": {
+   "tinta": 16895,
+   "claro": 0.1216,
+   "oscuro": 0.9695,
+   "blanco": 0.8719,
+   "noche": 0.9673
+  },
+  "doite.png": {
+   "tinta": 16895,
+   "claro": 0.9586,
+   "oscuro": 0.1193,
+   "blanco": 0.0,
+   "noche": 0.1263
+  },
+  "domino.png": {
+   "tinta": 26023,
+   "claro": 0.9521,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "dominos-chile.png": {
+   "tinta": 21096,
+   "claro": 0.9017,
+   "oscuro": 0.9648,
+   "blanco": 0.0644,
+   "noche": 0.9687
+  },
+  "dr-simi.oscuro.png": {
+   "tinta": 51117,
+   "claro": 0.4642,
+   "oscuro": 0.9416,
+   "blanco": 0.2588,
+   "noche": 0.9614
+  },
+  "dr-simi.png": {
+   "tinta": 51117,
+   "claro": 0.6253,
+   "oscuro": 0.7833,
+   "blanco": 0.1249,
+   "noche": 0.8029
+  },
+  "dreams.oscuro.png": {
+   "tinta": 18436,
+   "claro": 0.6778,
+   "oscuro": 0.8805,
+   "blanco": 0.0001,
+   "noche": 0.887
+  },
+  "dreams.png": {
+   "tinta": 18436,
+   "claro": 0.7343,
+   "oscuro": 0.7297,
+   "blanco": 0.0,
+   "noche": 0.7351
+  },
+  "dunkin.png": {
+   "tinta": 30985,
+   "claro": 0.9787,
+   "oscuro": 0.9649,
+   "blanco": 0.0,
+   "noche": 0.9663
+  },
+  "duoc-uc.oscuro.png": {
+   "tinta": 19001,
+   "claro": 0.0,
+   "oscuro": 0.931,
+   "blanco": 0.8312,
+   "noche": 0.9321
+  },
+  "duoc-uc.png": {
+   "tinta": 19001,
+   "claro": 0.9472,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "easton-outlet.png": {
+   "tinta": 65536,
+   "claro": 0.9095,
+   "oscuro": 0.1276,
+   "blanco": 0.0791,
+   "noche": 0.1367
+  },
+  "easy.oscuro.png": {
+   "tinta": 16642,
+   "claro": 0.7083,
+   "oscuro": 0.9794,
+   "blanco": 0.16,
+   "noche": 0.9794
+  },
+  "easy.png": {
+   "tinta": 16642,
+   "claro": 0.8651,
+   "oscuro": 0.8263,
+   "blanco": 0.0489,
+   "noche": 0.8263
+  },
+  "echeverria-izquierdo.png": {
+   "tinta": 22893,
+   "claro": 0.847,
+   "oscuro": 0.9938,
+   "blanco": 0.0837,
+   "noche": 0.9938
+  },
+  "eco-farmacias.png": {
+   "tinta": 38549,
+   "claro": 0.6986,
+   "oscuro": 0.4787,
+   "blanco": 0.2407,
+   "noche": 0.4957
+  },
+  "edelmag.png": {
+   "tinta": 22217,
+   "claro": 0.9638,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "eepa.png": {
+   "tinta": 9046,
+   "claro": 0.9031,
+   "oscuro": 0.8047,
+   "blanco": 0.0119,
+   "noche": 0.936
+  },
+  "efe.png": {
+   "tinta": 34737,
+   "claro": 0.9843,
+   "oscuro": 0.1204,
+   "blanco": 0.0,
+   "noche": 0.1232
+  },
+  "ekono.png": {
+   "tinta": 74752,
+   "claro": 0.3744,
+   "oscuro": 1.0,
+   "blanco": 0.0,
+   "noche": 1.0
+  },
+  "el-libero.oscuro.png": {
+   "tinta": 39519,
+   "claro": 0.0,
+   "oscuro": 0.9657,
+   "blanco": 0.911,
+   "noche": 0.9661
+  },
+  "el-libero.png": {
+   "tinta": 39519,
+   "claro": 0.9689,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "el-mercurio.oscuro.png": {
+   "tinta": 27224,
+   "claro": 0.7851,
+   "oscuro": 0.5502,
+   "blanco": 0.1672,
+   "noche": 0.9681
+  },
+  "el-mercurio.png": {
+   "tinta": 27224,
+   "claro": 0.8347,
+   "oscuro": 0.4881,
+   "blanco": 0.1516,
+   "noche": 0.906
+  },
+  "el-mostrador.oscuro.png": {
+   "tinta": 12247,
+   "claro": 0.1301,
+   "oscuro": 1.0,
+   "blanco": 0.8298,
+   "noche": 1.0
+  },
+  "el-mostrador.png": {
+   "tinta": 12247,
+   "claro": 0.9052,
+   "oscuro": 0.2162,
+   "blanco": 0.0889,
+   "noche": 0.227
+  },
+  "embonor.oscuro.png": {
+   "tinta": 12290,
+   "claro": 0.5092,
+   "oscuro": 0.8174,
+   "blanco": 0.3911,
+   "noche": 0.8478
+  },
+  "embonor.png": {
+   "tinta": 12290,
+   "claro": 0.9023,
+   "oscuro": 0.4289,
+   "blanco": 0.0,
+   "noche": 0.45
+  },
+  "embotelladora-andina.oscuro.png": {
+   "tinta": 9644,
+   "claro": 0.9258,
+   "oscuro": 0.8125,
+   "blanco": 0.0,
+   "noche": 0.8256
+  },
+  "embotelladora-andina.png": {
+   "tinta": 9644,
+   "claro": 0.9258,
+   "oscuro": 0.6835,
+   "blanco": 0.0,
+   "noche": 0.6966
+  },
+  "eme-bus.png": {
+   "tinta": 9138,
+   "claro": 0.8668,
+   "oscuro": 0.9169,
+   "blanco": 0.0005,
+   "noche": 0.941
+  },
+  "emelca.png": {
+   "tinta": 23215,
+   "claro": 0.8462,
+   "oscuro": 0.9312,
+   "blanco": 0.0184,
+   "noche": 0.9353
+  },
+  "emiliana.oscuro.png": {
+   "tinta": 9423,
+   "claro": 0.0,
+   "oscuro": 0.9314,
+   "blanco": 1.0,
+   "noche": 0.9241
+  },
+  "emiliana.png": {
+   "tinta": 9423,
+   "claro": 0.8824,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "emol.oscuro.png": {
+   "tinta": 34993,
+   "claro": 0.168,
+   "oscuro": 0.9901,
+   "blanco": 0.8114,
+   "noche": 0.9905
+  },
+  "emol.png": {
+   "tinta": 34993,
+   "claro": 0.9936,
+   "oscuro": 0.1659,
+   "blanco": 0.0,
+   "noche": 0.1661
+  },
+  "empresas-banmedica.png": {
+   "tinta": 17494,
+   "claro": 0.0,
+   "oscuro": 0.9049,
+   "blanco": 0.7553,
+   "noche": 0.906
+  },
+  "empresas-copec.png": {
+   "tinta": 17017,
+   "claro": 0.9275,
+   "oscuro": 0.8751,
+   "blanco": 0.0,
+   "noche": 0.8845
+  },
+  "enami.png": {
+   "tinta": 434,
+   "claro": 0.788,
+   "oscuro": 0.3134,
+   "blanco": 0.0,
+   "noche": 0.5645
+  },
+  "enel-chile.oscuro.png": {
+   "tinta": 26620,
+   "claro": 0.654,
+   "oscuro": 0.9169,
+   "blanco": 0.0,
+   "noche": 0.9218
+  },
+  "enel-chile.png": {
+   "tinta": 26620,
+   "claro": 0.9403,
+   "oscuro": 0.6172,
+   "blanco": 0.0,
+   "noche": 0.6221
+  },
+  "energy.png": {
+   "tinta": 8670,
+   "claro": 0.9615,
+   "oscuro": 0.0211,
+   "blanco": 0.0,
+   "noche": 0.0215
+  },
+  "engie-chile.png": {
+   "tinta": 33086,
+   "claro": 0.9484,
+   "oscuro": 0.9286,
+   "blanco": 0.0,
+   "noche": 0.9326
+  },
+  "enjoy.png": {
+   "tinta": 980,
+   "claro": 0.9184,
+   "oscuro": 0.0704,
+   "blanco": 0.0,
+   "noche": 0.0714
+  },
+  "entel.oscuro.png": {
+   "tinta": 15533,
+   "claro": 0.9829,
+   "oscuro": 0.9777,
+   "blanco": 0.0,
+   "noche": 0.9798
+  },
+  "entel.png": {
+   "tinta": 15533,
+   "claro": 0.9894,
+   "oscuro": 0.9578,
+   "blanco": 0.0,
+   "noche": 0.9627
+  },
+  "enviame.png": {
+   "tinta": 16105,
+   "claro": 0.0,
+   "oscuro": 0.9534,
+   "blanco": 0.8797,
+   "noche": 0.9543
+  },
+  "erbi.png": {
+   "tinta": 9025,
+   "claro": 0.9161,
+   "oscuro": 0.9028,
+   "blanco": 0.0,
+   "noche": 0.9076
+  },
+  "errazuriz.png": {
+   "tinta": 14217,
+   "claro": 0.6263,
+   "oscuro": 0.7779,
+   "blanco": 0.1735,
+   "noche": 0.786
+  },
+  "escondida.oscuro.png": {
+   "tinta": 29063,
+   "claro": 0.0,
+   "oscuro": 0.971,
+   "blanco": 1.0,
+   "noche": 0.968
+  },
+  "escondida.png": {
+   "tinta": 29063,
+   "claro": 0.9457,
+   "oscuro": 0.0741,
+   "blanco": 0.0,
+   "noche": 0.0779
+  },
+  "espacio-urbano.oscuro.png": {
+   "tinta": 60898,
+   "claro": 0.6722,
+   "oscuro": 0.98,
+   "blanco": 0.3159,
+   "noche": 0.981
+  },
+  "espacio-urbano.png": {
+   "tinta": 60898,
+   "claro": 0.9851,
+   "oscuro": 0.9732,
+   "blanco": 0.0,
+   "noche": 0.9749
+  },
+  "essbio.oscuro.png": {
+   "tinta": 30568,
+   "claro": 0.8749,
+   "oscuro": 0.6026,
+   "blanco": 0.0,
+   "noche": 0.9621
+  },
+  "essbio.png": {
+   "tinta": 30568,
+   "claro": 0.8867,
+   "oscuro": 0.2114,
+   "blanco": 0.0,
+   "noche": 0.9387
+  },
+  "esval.png": {
+   "tinta": 32579,
+   "claro": 0.7884,
+   "oscuro": 0.9038,
+   "blanco": 0.0519,
+   "noche": 0.9128
+  },
+  "etm.png": {
+   "tinta": 4036,
+   "claro": 0.8885,
+   "oscuro": 0.3276,
+   "blanco": 0.0,
+   "noche": 0.6749
+  },
+  "eurofarma.png": {
+   "tinta": 5347,
+   "claro": 0.8016,
+   "oscuro": 0.3626,
+   "blanco": 0.0324,
+   "noche": 0.4324
+  },
+  "evercrisp.png": {
+   "tinta": 1325,
+   "claro": 0.7509,
+   "oscuro": 0.806,
+   "blanco": 0.1283,
+   "noche": 0.8264
+  },
+  "everton.png": {
+   "tinta": 28783,
+   "claro": 0.492,
+   "oscuro": 0.5362,
+   "blanco": 0.1704,
+   "noche": 0.5431
+  },
+  "ex-ante.oscuro.png": {
+   "tinta": 45854,
+   "claro": 0.2895,
+   "oscuro": 0.9751,
+   "blanco": 0.7,
+   "noche": 0.9752
+  },
+  "ex-ante.png": {
+   "tinta": 45854,
+   "claro": 0.9756,
+   "oscuro": 0.2851,
+   "blanco": 0.0,
+   "noche": 0.2861
+  },
+  "explora.oscuro.png": {
+   "tinta": 2656,
+   "claro": 0.0,
+   "oscuro": 0.9567,
+   "blanco": 1.0,
+   "noche": 0.9544
+  },
+  "explora.png": {
+   "tinta": 2656,
+   "claro": 0.939,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "ey-chile.oscuro.png": {
+   "tinta": 15033,
+   "claro": 0.0,
+   "oscuro": 0.9688,
+   "blanco": 0.8144,
+   "noche": 0.9655
+  },
+  "ey-chile.png": {
+   "tinta": 15033,
+   "claro": 0.7612,
+   "oscuro": 0.1838,
+   "blanco": 0.0108,
+   "noche": 0.184
+  },
+  "falabella.png": {
+   "tinta": 16264,
+   "claro": 0.0,
+   "oscuro": 0.9413,
+   "blanco": 0.0,
+   "noche": 0.9431
+  },
+  "falcom.png": {
+   "tinta": 15382,
+   "claro": 0.926,
+   "oscuro": 0.1302,
+   "blanco": 0.0,
+   "noche": 0.1992
+  },
+  "fanta.png": {
+   "tinta": 21552,
+   "claro": 0.6413,
+   "oscuro": 0.4272,
+   "blanco": 0.3378,
+   "noche": 0.9879
+  },
+  "fantasilandia.oscuro.png": {
+   "tinta": 36811,
+   "claro": 0.6911,
+   "oscuro": 0.3468,
+   "blanco": 0.2598,
+   "noche": 0.3529
+  },
+  "fantasilandia.png": {
+   "tinta": 36811,
+   "claro": 0.9769,
+   "oscuro": 0.0256,
+   "blanco": 0.0069,
+   "noche": 0.0316
+  },
+  "farmacias-ahumada.oscuro.png": {
+   "tinta": 23718,
+   "claro": 0.9583,
+   "oscuro": 0.9514,
+   "blanco": 0.0,
+   "noche": 0.9552
+  },
+  "farmacias-ahumada.png": {
+   "tinta": 23718,
+   "claro": 0.9769,
+   "oscuro": 0.5143,
+   "blanco": 0.0,
+   "noche": 0.5152
+  },
+  "farmacias-knop.oscuro.png": {
+   "tinta": 20754,
+   "claro": 0.9112,
+   "oscuro": 0.9199,
+   "blanco": 0.038,
+   "noche": 0.9235
+  },
+  "farmacias-knop.png": {
+   "tinta": 20754,
+   "claro": 0.954,
+   "oscuro": 0.8267,
+   "blanco": 0.0,
+   "noche": 0.851
+  },
+  "farmacias-la-rebaja.png": {
+   "tinta": 75888,
+   "claro": 0.6708,
+   "oscuro": 1.0,
+   "blanco": 0.1722,
+   "noche": 1.0
+  },
+  "fedefruta.png": {
+   "tinta": 4241,
+   "claro": 0.8354,
+   "oscuro": 0.7053,
+   "blanco": 0.0,
+   "noche": 0.7104
+  },
+  "fedetur.png": {
+   "tinta": 4241,
+   "claro": 0.8906,
+   "oscuro": 0.6581,
+   "blanco": 0.005,
+   "noche": 0.8873
+  },
+  "fedex.png": {
+   "tinta": 35646,
+   "claro": 0.9864,
+   "oscuro": 0.3865,
+   "blanco": 0.0,
+   "noche": 0.9425
+  },
+  "ferradanehme.png": {
+   "tinta": 14575,
+   "claro": 0.9767,
+   "oscuro": 0.0176,
+   "blanco": 0.0,
+   "noche": 0.027
+  },
+  "fintoc.png": {
+   "tinta": 20849,
+   "claro": 0.9807,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "fintual.oscuro.png": {
+   "tinta": 13302,
+   "claro": 0.5326,
+   "oscuro": 0.9685,
+   "blanco": 0.004,
+   "noche": 0.9708
+  },
+  "fintual.png": {
+   "tinta": 13302,
+   "claro": 0.5356,
+   "oscuro": 0.8424,
+   "blanco": 0.0,
+   "noche": 0.9608
+  },
+  "flixbus-chile.oscuro.png": {
+   "tinta": 24190,
+   "claro": 0.0,
+   "oscuro": 0.9369,
+   "blanco": 0.8643,
+   "noche": 0.9371
+  },
+  "flixbus-chile.png": {
+   "tinta": 24190,
+   "claro": 0.9541,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "flow.png": {
+   "tinta": 47884,
+   "claro": 0.9906,
+   "oscuro": 0.9758,
+   "blanco": 0.0,
+   "noche": 0.9784
+  },
+  "ford.png": {
+   "tinta": 13915,
+   "claro": 0.7636,
+   "oscuro": 0.2885,
+   "blanco": 0.2017,
+   "noche": 0.299
+  },
+  "foster.png": {
+   "tinta": 4096,
+   "claro": 0.9778,
+   "oscuro": 0.0442,
+   "blanco": 0.0127,
+   "noche": 0.0449
+  },
+  "freeport-chile.oscuro.png": {
+   "tinta": 10819,
+   "claro": 0.0,
+   "oscuro": 0.9443,
+   "blanco": 0.8874,
+   "noche": 0.9448
+  },
+  "freeport-chile.png": {
+   "tinta": 10819,
+   "claro": 0.9507,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "fundamenta.oscuro.png": {
+   "tinta": 21452,
+   "claro": 0.347,
+   "oscuro": 0.9273,
+   "blanco": 0.6031,
+   "noche": 0.926
+  },
+  "fundamenta.png": {
+   "tinta": 21452,
+   "claro": 0.7741,
+   "oscuro": 0.5172,
+   "blanco": 0.1041,
+   "noche": 0.701
+  },
+  "garrigues-chile.png": {
+   "tinta": 1973,
+   "claro": 0.8383,
+   "oscuro": 0.0132,
+   "blanco": 0.0,
+   "noche": 0.146
+  },
+  "gasco.png": {
+   "tinta": 16290,
+   "claro": 0.9618,
+   "oscuro": 0.9217,
+   "blanco": 0.0,
+   "noche": 0.9276
+  },
+  "gassur.png": {
+   "tinta": 83077,
+   "claro": 0.8027,
+   "oscuro": 0.9871,
+   "blanco": 0.1232,
+   "noche": 0.9874
+  },
+  "gasvalpo.png": {
+   "tinta": 20751,
+   "claro": 0.9559,
+   "oscuro": 0.2503,
+   "blanco": 0.0,
+   "noche": 0.2702
+  },
+  "generadoras-de-chile.png": {
+   "tinta": 12818,
+   "claro": 0.647,
+   "oscuro": 0.9511,
+   "blanco": 0.0,
+   "noche": 0.9556
+  },
+  "gespania.png": {
+   "tinta": 3260,
+   "claro": 0.8169,
+   "oscuro": 0.3408,
+   "blanco": 0.0,
+   "noche": 0.3491
+  },
+  "getnet.png": {
+   "tinta": 366,
+   "claro": 0.7814,
+   "oscuro": 0.6585,
+   "blanco": 0.0,
+   "noche": 0.7268
+  },
+  "glencore-chile.oscuro.png": {
+   "tinta": 10360,
+   "claro": 0.0,
+   "oscuro": 0.9786,
+   "blanco": 1.0,
+   "noche": 0.9762
+  },
+  "glencore-chile.png": {
+   "tinta": 10360,
+   "claro": 0.957,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "global66.png": {
+   "tinta": 97792,
+   "claro": 0.9369,
+   "oscuro": 0.9869,
+   "blanco": 0.0589,
+   "noche": 1.0
+  },
+  "gol-linhas-aereas.png": {
+   "tinta": 41952,
+   "claro": 0.988,
+   "oscuro": 0.9812,
+   "blanco": 0.0,
+   "noche": 0.9823
+  },
+  "gold-fields-salares-norte.oscuro.png": {
+   "tinta": 14048,
+   "claro": 0.0,
+   "oscuro": 0.9369,
+   "blanco": 0.853,
+   "noche": 0.9373
+  },
+  "gold-fields-salares-norte.png": {
+   "tinta": 14048,
+   "claro": 0.9475,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "google.png": {
+   "tinta": 23778,
+   "claro": 0.7878,
+   "oscuro": 0.9827,
+   "blanco": 0.0,
+   "noche": 0.9833
+  },
+  "gpg.png": {
+   "tinta": 27918,
+   "claro": 0.9737,
+   "oscuro": 0.3152,
+   "blanco": 0.0,
+   "noche": 0.8411
+  },
+  "grant-thornton-chile.png": {
+   "tinta": 42361,
+   "claro": 0.8647,
+   "oscuro": 0.8249,
+   "blanco": 0.1186,
+   "noche": 0.9268
+  },
+  "greenland-school.png": {
+   "tinta": 44285,
+   "claro": 0.4104,
+   "oscuro": 0.9642,
+   "blanco": 0.5135,
+   "noche": 0.9924
+  },
+  "grunenthal.png": {
+   "tinta": 10169,
+   "claro": 0.782,
+   "oscuro": 0.9443,
+   "blanco": 0.0007,
+   "noche": 0.9447
+  },
+  "grupo-falabella.png": {
+   "tinta": 6751,
+   "claro": 0.8314,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "grupo-imagina.png": {
+   "tinta": 57600,
+   "claro": 0.9683,
+   "oscuro": 0.0417,
+   "blanco": 0.0273,
+   "noche": 0.0443
+  },
+  "gsk.png": {
+   "tinta": 30657,
+   "claro": 0.7946,
+   "oscuro": 0.9934,
+   "blanco": 0.1511,
+   "noche": 0.994
+  },
+  "gtd.oscuro.png": {
+   "tinta": 45852,
+   "claro": 0.0,
+   "oscuro": 0.9898,
+   "blanco": 0.9694,
+   "noche": 0.99
+  },
+  "gtd.png": {
+   "tinta": 45852,
+   "claro": 0.9924,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "guayacan.png": {
+   "tinta": 7829,
+   "claro": 0.9156,
+   "oscuro": 0.3995,
+   "blanco": 0.0,
+   "noche": 0.4403
+  },
+  "guerrero-olivos.png": {
+   "tinta": 3610,
+   "claro": 0.8657,
+   "oscuro": 0.4319,
+   "blanco": 0.0,
+   "noche": 0.4454
+  },
+  "gutierrez-waugh-jimeno-asenjo.png": {
+   "tinta": 4547,
+   "claro": 0.6796,
+   "oscuro": 0.4786,
+   "blanco": 0.0086,
+   "noche": 0.5997
+  },
+  "gwm.png": {
+   "tinta": 16262,
+   "claro": 0.9629,
+   "oscuro": 0.0172,
+   "blanco": 0.0,
+   "noche": 0.0386
+  },
+  "hapag-lloyd.png": {
+   "tinta": 13898,
+   "claro": 0.9758,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "happyland.oscuro.png": {
+   "tinta": 23621,
+   "claro": 0.3475,
+   "oscuro": 0.9857,
+   "blanco": 0.2249,
+   "noche": 0.9861
+  },
+  "happyland.png": {
+   "tinta": 23621,
+   "claro": 0.5917,
+   "oscuro": 0.7451,
+   "blanco": 0.0061,
+   "noche": 0.7451
+  },
+  "hdi-seguros.oscuro.png": {
+   "tinta": 31472,
+   "claro": 0.7907,
+   "oscuro": 0.9139,
+   "blanco": 0.1643,
+   "noche": 0.9296
+  },
+  "hdi-seguros.png": {
+   "tinta": 31472,
+   "claro": 0.939,
+   "oscuro": 0.8033,
+   "blanco": 0.0,
+   "noche": 0.8252
+  },
+  "heineken-chile.png": {
+   "tinta": 16343,
+   "claro": 0.9724,
+   "oscuro": 0.9421,
+   "blanco": 0.0,
+   "noche": 0.9484
+  },
+  "hites.oscuro.png": {
+   "tinta": 36553,
+   "claro": 0.0329,
+   "oscuro": 0.9771,
+   "blanco": 0.9136,
+   "noche": 0.9773
+  },
+  "hites.png": {
+   "tinta": 36553,
+   "claro": 0.9805,
+   "oscuro": 0.033,
+   "blanco": 0.0,
+   "noche": 0.033
+  },
+  "hm-chile.png": {
+   "tinta": 40681,
+   "claro": 0.9862,
+   "oscuro": 0.9506,
+   "blanco": 0.0,
+   "noche": 0.9569
+  },
+  "hospital-clinico-uchile.oscuro.png": {
+   "tinta": 22141,
+   "claro": 0.0,
+   "oscuro": 0.8191,
+   "blanco": 0.6036,
+   "noche": 0.8223
+  },
+  "hospital-clinico-uchile.png": {
+   "tinta": 22141,
+   "claro": 0.8529,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "hospital-del-trabajador.png": {
+   "tinta": 582,
+   "claro": 0.6478,
+   "oscuro": 0.6959,
+   "blanco": 0.0,
+   "noche": 0.701
+  },
+  "houm.png": {
+   "tinta": 29753,
+   "claro": 0.9811,
+   "oscuro": 0.96,
+   "blanco": 0.0,
+   "noche": 0.9632
+  },
+  "hsbc-chile.png": {
+   "tinta": 33025,
+   "claro": 0.7259,
+   "oscuro": 0.8075,
+   "blanco": 0.2603,
+   "noche": 0.8075
+  },
+  "hyundai-chile.oscuro.png": {
+   "tinta": 13009,
+   "claro": 0.9352,
+   "oscuro": 0.9282,
+   "blanco": 0.0,
+   "noche": 0.9308
+  },
+  "hyundai-chile.png": {
+   "tinta": 13009,
+   "claro": 0.9799,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "iansa.png": {
+   "tinta": 4096,
+   "claro": 0.7573,
+   "oscuro": 1.0,
+   "blanco": 0.2212,
+   "noche": 1.0
+  },
+  "iberia.png": {
+   "tinta": 3642,
+   "claro": 0.8539,
+   "oscuro": 0.8852,
+   "blanco": 0.0074,
+   "noche": 0.8957
+  },
+  "ibm.png": {
+   "tinta": 7278,
+   "claro": 0.7777,
+   "oscuro": 0.8397,
+   "blanco": 0.0,
+   "noche": 0.842
+  },
+  "icare.oscuro.png": {
+   "tinta": 17429,
+   "claro": 0.0,
+   "oscuro": 0.9537,
+   "blanco": 0.8865,
+   "noche": 0.9541
+  },
+  "icare.png": {
+   "tinta": 17429,
+   "claro": 0.9637,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "ideal.png": {
+   "tinta": 23665,
+   "claro": 0.3181,
+   "oscuro": 0.9033,
+   "blanco": 0.4669,
+   "noche": 0.9375
+  },
+  "imperial.png": {
+   "tinta": 870,
+   "claro": 0.8437,
+   "oscuro": 0.3793,
+   "blanco": 0.123,
+   "noche": 0.4379
+  },
+  "inacap.png": {
+   "tinta": 18627,
+   "claro": 0.9937,
+   "oscuro": 0.9773,
+   "blanco": 0.0,
+   "noche": 0.9823
+  },
+  "inbrax.oscuro.png": {
+   "tinta": 8416,
+   "claro": 0.0743,
+   "oscuro": 0.9759,
+   "blanco": 0.813,
+   "noche": 0.978
+  },
+  "inbrax.png": {
+   "tinta": 8416,
+   "claro": 0.8725,
+   "oscuro": 0.1681,
+   "blanco": 0.0,
+   "noche": 0.1706
+  },
+  "inchcape.png": {
+   "tinta": 17177,
+   "claro": 0.9633,
+   "oscuro": 0.3168,
+   "blanco": 0.0,
+   "noche": 0.3174
+  },
+  "inditex.png": {
+   "tinta": 25451,
+   "claro": 0.9931,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "indrive.png": {
+   "tinta": 58376,
+   "claro": 0.1836,
+   "oscuro": 0.8235,
+   "blanco": 0.0094,
+   "noche": 0.8249
+  },
+  "ingevec.png": {
+   "tinta": 5375,
+   "claro": 0.8448,
+   "oscuro": 0.8876,
+   "blanco": 0.0002,
+   "noche": 0.8973
+  },
+  "inmobiliaria-actual.png": {
+   "tinta": 34863,
+   "claro": 0.6778,
+   "oscuro": 0.9935,
+   "blanco": 0.3013,
+   "noche": 0.9939
+  },
+  "inmobiliaria-don-julio.png": {
+   "tinta": 7389,
+   "claro": 0.9648,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "integramedica.png": {
+   "tinta": 15553,
+   "claro": 0.9031,
+   "oscuro": 0.8835,
+   "blanco": 0.0386,
+   "noche": 0.8923
+  },
+  "intergas.png": {
+   "tinta": 16927,
+   "claro": 0.918,
+   "oscuro": 0.2975,
+   "blanco": 0.0,
+   "noche": 0.3019
+  },
+  "isa-interchile.png": {
+   "tinta": 3416,
+   "claro": 0.8762,
+   "oscuro": 0.6417,
+   "blanco": 0.0,
+   "noche": 0.7198
+  },
+  "isapre-banmedica.png": {
+   "tinta": 4942,
+   "claro": 0.9468,
+   "oscuro": 0.7572,
+   "blanco": 0.0,
+   "noche": 0.7989
+  },
+  "isapre-colmena.png": {
+   "tinta": 4206,
+   "claro": 0.9536,
+   "oscuro": 0.8276,
+   "blanco": 0.0,
+   "noche": 0.8476
+  },
+  "isapre-consalud.png": {
+   "tinta": 20491,
+   "claro": 0.8633,
+   "oscuro": 0.944,
+   "blanco": 0.0,
+   "noche": 0.9472
+  },
+  "isapre-cruz-blanca.png": {
+   "tinta": 19179,
+   "claro": 0.9163,
+   "oscuro": 0.9117,
+   "blanco": 0.046,
+   "noche": 0.9175
+  },
+  "isapre-esencial.png": {
+   "tinta": 331,
+   "claro": 0.5196,
+   "oscuro": 0.6616,
+   "blanco": 0.0,
+   "noche": 0.6767
+  },
+  "isapre-fundacion.png": {
+   "tinta": 87084,
+   "claro": 0.2833,
+   "oscuro": 0.9909,
+   "blanco": 0.6502,
+   "noche": 0.9997
+  },
+  "isapre-isalud.png": {
+   "tinta": 22854,
+   "claro": 0.954,
+   "oscuro": 0.5714,
+   "blanco": 0.0,
+   "noche": 0.897
+  },
+  "isapre-nueva-masvida.png": {
+   "tinta": 17265,
+   "claro": 0.9648,
+   "oscuro": 0.9026,
+   "blanco": 0.0,
+   "noche": 0.9127
+  },
+  "isapre-vida-tres.png": {
+   "tinta": 3283,
+   "claro": 0.8121,
+   "oscuro": 0.6223,
+   "blanco": 0.0,
+   "noche": 0.6482
+  },
+  "isl.png": {
+   "tinta": 23086,
+   "claro": 0.9616,
+   "oscuro": 0.9147,
+   "blanco": 0.0,
+   "noche": 0.9203
+  },
+  "ist.oscuro.png": {
+   "tinta": 10941,
+   "claro": 0.9114,
+   "oscuro": 0.289,
+   "blanco": 0.0173,
+   "noche": 0.3205
+  },
+  "ist.png": {
+   "tinta": 10941,
+   "claro": 0.9885,
+   "oscuro": 0.1464,
+   "blanco": 0.0066,
+   "noche": 0.178
+  },
+  "itau-chile.oscuro.png": {
+   "tinta": 63012,
+   "claro": 0.8515,
+   "oscuro": 0.9982,
+   "blanco": 0.1389,
+   "noche": 0.9987
+  },
+  "itau-chile.png": {
+   "tinta": 63012,
+   "claro": 0.8521,
+   "oscuro": 0.9927,
+   "blanco": 0.1389,
+   "noche": 0.995
+  },
+  "jet-sur.png": {
+   "tinta": 6652,
+   "claro": 0.7055,
+   "oscuro": 0.7401,
+   "blanco": 0.0334,
+   "noche": 0.758
+  },
+  "jetsmart.oscuro.png": {
+   "tinta": 19990,
+   "claro": 0.9533,
+   "oscuro": 0.9523,
+   "blanco": 0.0087,
+   "noche": 0.9551
+  },
+  "jetsmart.png": {
+   "tinta": 19990,
+   "claro": 0.9829,
+   "oscuro": 0.2153,
+   "blanco": 0.0,
+   "noche": 0.2188
+  },
+  "juan-maestro.oscuro.png": {
+   "tinta": 18120,
+   "claro": 0.5769,
+   "oscuro": 0.8903,
+   "blanco": 0.3685,
+   "noche": 0.9017
+  },
+  "juan-maestro.png": {
+   "tinta": 18120,
+   "claro": 0.9525,
+   "oscuro": 0.5321,
+   "blanco": 0.0,
+   "noche": 0.5437
+  },
+  "jumbo.png": {
+   "tinta": 25203,
+   "claro": 0.8816,
+   "oscuro": 0.9526,
+   "blanco": 0.0866,
+   "noche": 0.9555
+  },
+  "justo.png": {
+   "tinta": 18312,
+   "claro": 0.9786,
+   "oscuro": 0.0057,
+   "blanco": 0.0,
+   "noche": 0.0137
+  },
+  "kaufmann.png": {
+   "tinta": 248,
+   "claro": 0.7702,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "kem.png": {
+   "tinta": 21886,
+   "claro": 0.7909,
+   "oscuro": 0.9155,
+   "blanco": 0.1598,
+   "noche": 0.9166
+  },
+  "kfc-chile.png": {
+   "tinta": 124672,
+   "claro": 0.9945,
+   "oscuro": 1.0,
+   "blanco": 0.0048,
+   "noche": 1.0
+  },
+  "khipu.png": {
+   "tinta": 65536,
+   "claro": 0.881,
+   "oscuro": 1.0,
+   "blanco": 0.1165,
+   "noche": 1.0
+  },
+  "kia-chile.oscuro.png": {
+   "tinta": 30827,
+   "claro": 0.0,
+   "oscuro": 0.9969,
+   "blanco": 1.0,
+   "noche": 0.9967
+  },
+  "kia-chile.png": {
+   "tinta": 30827,
+   "claro": 0.9946,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "kibernum.png": {
+   "tinta": 19081,
+   "claro": 0.9836,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "kidzania.png": {
+   "tinta": 21454,
+   "claro": 0.9759,
+   "oscuro": 0.9816,
+   "blanco": 0.0,
+   "noche": 0.9828
+  },
+  "klap.png": {
+   "tinta": 7943,
+   "claro": 0.8502,
+   "oscuro": 0.9052,
+   "blanco": 0.0,
+   "noche": 0.9139
+  },
+  "klm.png": {
+   "tinta": 11166,
+   "claro": 0.9627,
+   "oscuro": 0.2744,
+   "blanco": 0.0,
+   "noche": 0.2764
+  },
+  "kpmg-chile.png": {
+   "tinta": 81633,
+   "claro": 0.439,
+   "oscuro": 0.6845,
+   "blanco": 0.5137,
+   "noche": 0.7062
+  },
+  "kross.png": {
+   "tinta": 36954,
+   "claro": 0.249,
+   "oscuro": 0.7989,
+   "blanco": 0.5412,
+   "noche": 0.8045
+  },
+  "kunstmann.oscuro.png": {
+   "tinta": 20420,
+   "claro": 0.0,
+   "oscuro": 0.9658,
+   "blanco": 0.9073,
+   "noche": 0.9663
+  },
+  "kunstmann.png": {
+   "tinta": 20420,
+   "claro": 0.9742,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "kushki-chile.oscuro.png": {
+   "tinta": 21200,
+   "claro": 0.0,
+   "oscuro": 0.9732,
+   "blanco": 0.4416,
+   "noche": 0.9737
+  },
+  "kushki-chile.png": {
+   "tinta": 21200,
+   "claro": 0.4619,
+   "oscuro": 0.5133,
+   "blanco": 0.0,
+   "noche": 0.5138
+  },
+  "la-cuarta.png": {
+   "tinta": 21266,
+   "claro": 0.9695,
+   "oscuro": 0.9009,
+   "blanco": 0.0,
+   "noche": 0.9078
+  },
+  "la-red.png": {
+   "tinta": 13232,
+   "claro": 0.9451,
+   "oscuro": 0.9388,
+   "blanco": 0.0,
+   "noche": 0.9404
+  },
+  "la-segunda.png": {
+   "tinta": 21931,
+   "claro": 0.9643,
+   "oscuro": 0.9091,
+   "blanco": 0.0,
+   "noche": 0.9211
+  },
+  "la-tercera.oscuro.png": {
+   "tinta": 15494,
+   "claro": 0.8602,
+   "oscuro": 0.8971,
+   "blanco": 0.0522,
+   "noche": 0.9031
+  },
+  "la-tercera.png": {
+   "tinta": 15494,
+   "claro": 0.9078,
+   "oscuro": 0.8348,
+   "blanco": 0.0434,
+   "noche": 0.8541
+  },
+  "laboratorio-bago.png": {
+   "tinta": 5685,
+   "claro": 0.9567,
+   "oscuro": 0.8338,
+   "blanco": 0.0,
+   "noche": 0.8881
+  },
+  "laboratorio-biosano.png": {
+   "tinta": 5668,
+   "claro": 0.9211,
+   "oscuro": 0.7108,
+   "blanco": 0.0042,
+   "noche": 0.8098
+  },
+  "laboratorio-chile.oscuro.png": {
+   "tinta": 16026,
+   "claro": 0.8803,
+   "oscuro": 0.9037,
+   "blanco": 0.0202,
+   "noche": 0.9126
+  },
+  "laboratorio-chile.png": {
+   "tinta": 16026,
+   "claro": 0.9133,
+   "oscuro": 0.769,
+   "blanco": 0.0197,
+   "noche": 0.7841
+  },
+  "laboratorio-maver.oscuro.png": {
+   "tinta": 7149,
+   "claro": 0.8065,
+   "oscuro": 0.8719,
+   "blanco": 0.0824,
+   "noche": 0.9737
+  },
+  "laboratorio-maver.png": {
+   "tinta": 7149,
+   "claro": 0.8913,
+   "oscuro": 0.8128,
+   "blanco": 0.0383,
+   "noche": 0.9147
+  },
+  "laboratorio-pasteur.png": {
+   "tinta": 19566,
+   "claro": 0.9703,
+   "oscuro": 0.878,
+   "blanco": 0.0,
+   "noche": 0.9001
+  },
+  "laboratorios-andromaco.png": {
+   "tinta": 3588,
+   "claro": 0.6366,
+   "oscuro": 0.7834,
+   "blanco": 0.002,
+   "noche": 0.7957
+  },
+  "lapostolle.png": {
+   "tinta": 4122,
+   "claro": 0.8661,
+   "oscuro": 0.2205,
+   "blanco": 0.0,
+   "noche": 0.2538
+  },
+  "larrainvial.png": {
+   "tinta": 314,
+   "claro": 0.6019,
+   "oscuro": 0.0669,
+   "blanco": 0.0,
+   "noche": 0.1975
+  },
+  "las-ultimas-noticias.oscuro.png": {
+   "tinta": 9280,
+   "claro": 0.4276,
+   "oscuro": 0.9885,
+   "blanco": 0.5724,
+   "noche": 0.9867
+  },
+  "las-ultimas-noticias.png": {
+   "tinta": 9280,
+   "claro": 0.9657,
+   "oscuro": 0.4276,
+   "blanco": 0.0,
+   "noche": 0.4276
+  },
+  "latam.oscuro.png": {
+   "tinta": 14742,
+   "claro": 0.9649,
+   "oscuro": 0.9561,
+   "blanco": 0.0,
+   "noche": 0.9627
+  },
+  "latam.png": {
+   "tinta": 14742,
+   "claro": 0.979,
+   "oscuro": 0.0868,
+   "blanco": 0.0,
+   "noche": 0.0883
+  },
+  "leben.png": {
+   "tinta": 8824,
+   "claro": 0.9394,
+   "oscuro": 0.3806,
+   "blanco": 0.0,
+   "noche": 0.7905
+  },
+  "lider.png": {
+   "tinta": 20023,
+   "claro": 0.6753,
+   "oscuro": 0.9515,
+   "blanco": 0.0,
+   "noche": 0.9546
+  },
+  "limon-soda.png": {
+   "tinta": 20493,
+   "claro": 0.5587,
+   "oscuro": 0.6339,
+   "blanco": 0.2435,
+   "noche": 0.655
+  },
+  "lipigas.oscuro.png": {
+   "tinta": 30961,
+   "claro": 0.3962,
+   "oscuro": 0.9629,
+   "blanco": 0.0211,
+   "noche": 0.9912
+  },
+  "lipigas.png": {
+   "tinta": 30961,
+   "claro": 0.9601,
+   "oscuro": 0.9557,
+   "blanco": 0.0,
+   "noche": 0.984
+  },
+  "lippi.oscuro.png": {
+   "tinta": 5649,
+   "claro": 0.0,
+   "oscuro": 0.9609,
+   "blanco": 1.0,
+   "noche": 0.9591
+  },
+  "lippi.png": {
+   "tinta": 5649,
+   "claro": 0.9449,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "little-caesars-chile.png": {
+   "tinta": 15557,
+   "claro": 0.9481,
+   "oscuro": 0.9174,
+   "blanco": 0.0,
+   "noche": 0.9225
+  },
+  "loncoleche.png": {
+   "tinta": 2264,
+   "claro": 0.6506,
+   "oscuro": 0.803,
+   "blanco": 0.2633,
+   "noche": 0.8322
+  },
+  "lucchetti.png": {
+   "tinta": 48577,
+   "claro": 0.741,
+   "oscuro": 0.9863,
+   "blanco": 0.0987,
+   "noche": 0.9868
+  },
+  "lundin-mining.png": {
+   "tinta": 20832,
+   "claro": 0.9903,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0028
+  },
+  "machbank.oscuro.png": {
+   "tinta": 22238,
+   "claro": 0.0,
+   "oscuro": 0.992,
+   "blanco": 1.0,
+   "noche": 0.9917
+  },
+  "machbank.png": {
+   "tinta": 22238,
+   "claro": 0.9829,
+   "oscuro": 0.9284,
+   "blanco": 0.0,
+   "noche": 0.9347
+  },
+  "maersk.png": {
+   "tinta": 20711,
+   "claro": 0.8567,
+   "oscuro": 0.5456,
+   "blanco": 0.1137,
+   "noche": 0.5456
+  },
+  "maicao.png": {
+   "tinta": 986,
+   "claro": 0.9219,
+   "oscuro": 1.0,
+   "blanco": 0.0081,
+   "noche": 1.0
+  },
+  "mall-paseo-costanera.png": {
+   "tinta": 24275,
+   "claro": 0.8094,
+   "oscuro": 0.6828,
+   "blanco": 0.0262,
+   "noche": 0.9603
+  },
+  "mall-sport.png": {
+   "tinta": 6165,
+   "claro": 0.8076,
+   "oscuro": 0.406,
+   "blanco": 0.0097,
+   "noche": 0.4576
+  },
+  "mallplaza.oscuro.png": {
+   "tinta": 22832,
+   "claro": 0.78,
+   "oscuro": 0.9711,
+   "blanco": 0.2059,
+   "noche": 0.976
+  },
+  "mallplaza.png": {
+   "tinta": 22832,
+   "claro": 0.9838,
+   "oscuro": 0.9403,
+   "blanco": 0.0,
+   "noche": 0.9495
+  },
+  "mampato.png": {
+   "tinta": 8505,
+   "claro": 0.8553,
+   "oscuro": 0.8286,
+   "blanco": 0.0,
+   "noche": 0.8379
+  },
+  "mango.png": {
+   "tinta": 15163,
+   "claro": 0.9796,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "manquecura.oscuro.png": {
+   "tinta": 14989,
+   "claro": 0.8972,
+   "oscuro": 0.4667,
+   "blanco": 0.0387,
+   "noche": 0.4854
+  },
+  "manquecura.png": {
+   "tinta": 14989,
+   "claro": 0.9336,
+   "oscuro": 0.206,
+   "blanco": 0.0168,
+   "noche": 0.2202
+  },
+  "manquehue.png": {
+   "tinta": 275,
+   "claro": 0.6545,
+   "oscuro": 0.0764,
+   "blanco": 0.0,
+   "noche": 0.0764
+  },
+  "mapfre-chile.png": {
+   "tinta": 10079,
+   "claro": 0.9726,
+   "oscuro": 0.9211,
+   "blanco": 0.0,
+   "noche": 0.9265
+  },
+  "marina-del-sol.png": {
+   "tinta": 3431,
+   "claro": 0.0,
+   "oscuro": 0.7692,
+   "blanco": 0.0041,
+   "noche": 0.7767
+  },
+  "marriott.png": {
+   "tinta": 27081,
+   "claro": 0.9817,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "masisa.oscuro.png": {
+   "tinta": 21113,
+   "claro": 0.0,
+   "oscuro": 0.9633,
+   "blanco": 0.9452,
+   "noche": 0.9633
+  },
+  "masisa.png": {
+   "tinta": 21113,
+   "claro": 0.9667,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "mastercard-chile.png": {
+   "tinta": 88961,
+   "claro": 0.9961,
+   "oscuro": 0.9942,
+   "blanco": 0.0,
+   "noche": 0.9947
+  },
+  "matetic.png": {
+   "tinta": 3070,
+   "claro": 0.9329,
+   "oscuro": 0.3332,
+   "blanco": 0.0,
+   "noche": 0.3498
+  },
+  "matrix-consulting.png": {
+   "tinta": 5838,
+   "claro": 0.8962,
+   "oscuro": 0.8455,
+   "blanco": 0.0,
+   "noche": 0.857
+  },
+  "mayorista-10.png": {
+   "tinta": 24489,
+   "claro": 0.944,
+   "oscuro": 0.8894,
+   "blanco": 0.0,
+   "noche": 0.915
+  },
+  "mazda-chile.png": {
+   "tinta": 34480,
+   "claro": 0.9882,
+   "oscuro": 0.977,
+   "blanco": 0.0,
+   "noche": 0.9812
+  },
+  "mccann-chile.oscuro.png": {
+   "tinta": 19712,
+   "claro": 0.889,
+   "oscuro": 0.3248,
+   "blanco": 0.0148,
+   "noche": 0.3509
+  },
+  "mccann-chile.png": {
+   "tinta": 19712,
+   "claro": 0.9895,
+   "oscuro": 0.0884,
+   "blanco": 0.0079,
+   "noche": 0.1144
+  },
+  "mcdonalds-chile.png": {
+   "tinta": 36077,
+   "claro": 0.8683,
+   "oscuro": 0.9321,
+   "blanco": 0.0,
+   "noche": 0.9323
+  },
+  "mckay.png": {
+   "tinta": 1484,
+   "claro": 0.6624,
+   "oscuro": 0.9704,
+   "blanco": 0.25,
+   "noche": 0.9798
+  },
+  "mckinsey.png": {
+   "tinta": 1399,
+   "claro": 0.8863,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "meds.oscuro.png": {
+   "tinta": 18456,
+   "claro": 0.9358,
+   "oscuro": 0.896,
+   "blanco": 0.0,
+   "noche": 0.9012
+  },
+  "meds.png": {
+   "tinta": 18456,
+   "claro": 0.9358,
+   "oscuro": 0.8057,
+   "blanco": 0.0,
+   "noche": 0.8109
+  },
+  "mega.png": {
+   "tinta": 16271,
+   "claro": 0.5828,
+   "oscuro": 0.9659,
+   "blanco": 0.3992,
+   "noche": 1.0
+  },
+  "megalabs.png": {
+   "tinta": 3610,
+   "claro": 0.8626,
+   "oscuro": 0.8981,
+   "blanco": 0.0,
+   "noche": 0.9025
+  },
+  "mercado-libre.png": {
+   "tinta": 25596,
+   "claro": 0.3108,
+   "oscuro": 0.7781,
+   "blanco": 0.3479,
+   "noche": 0.8072
+  },
+  "mercado-pago.png": {
+   "tinta": 36178,
+   "claro": 0.615,
+   "oscuro": 0.7496,
+   "blanco": 0.3746,
+   "noche": 0.7545
+  },
+  "mercado-urbano-tobalaba.png": {
+   "tinta": 43042,
+   "claro": 0.992,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "merck.png": {
+   "tinta": 4447,
+   "claro": 0.9384,
+   "oscuro": 0.9148,
+   "blanco": 0.0,
+   "noche": 0.922
+  },
+  "metbus.png": {
+   "tinta": 5287,
+   "claro": 0.084,
+   "oscuro": 0.9279,
+   "blanco": 0.7708,
+   "noche": 0.9279
+  },
+  "metlife-chile.oscuro.png": {
+   "tinta": 24348,
+   "claro": 0.2807,
+   "oscuro": 0.9841,
+   "blanco": 0.5237,
+   "noche": 0.9846
+  },
+  "metlife-chile.png": {
+   "tinta": 24348,
+   "claro": 0.7881,
+   "oscuro": 0.4654,
+   "blanco": 0.0,
+   "noche": 0.4678
+  },
+  "metro-santiago.oscuro.png": {
+   "tinta": 19992,
+   "claro": 0.2749,
+   "oscuro": 0.9545,
+   "blanco": 0.7086,
+   "noche": 0.9598
+  },
+  "metro-santiago.png": {
+   "tinta": 19992,
+   "claro": 0.9611,
+   "oscuro": 0.26,
+   "blanco": 0.0,
+   "noche": 0.2637
+  },
+  "metrogas.png": {
+   "tinta": 18166,
+   "claro": 0.9719,
+   "oscuro": 0.2393,
+   "blanco": 0.0,
+   "noche": 0.8286
+  },
+  "mg-chile.png": {
+   "tinta": 2818,
+   "claro": 0.5376,
+   "oscuro": 0.5177,
+   "blanco": 0.3875,
+   "noche": 0.522
+  },
+  "michelob-ultra-chile.oscuro.png": {
+   "tinta": 6939,
+   "claro": 0.177,
+   "oscuro": 0.8488,
+   "blanco": 0.4924,
+   "noche": 0.8586
+  },
+  "michelob-ultra-chile.png": {
+   "tinta": 6939,
+   "claro": 0.8913,
+   "oscuro": 0.1665,
+   "blanco": 0.0,
+   "noche": 0.175
+  },
+  "microsoft.png": {
+   "tinta": 9303,
+   "claro": 0.8036,
+   "oscuro": 0.9432,
+   "blanco": 0.0,
+   "noche": 0.9458
+  },
+  "mindfit.png": {
+   "tinta": 13237,
+   "claro": 0.9699,
+   "oscuro": 0.9474,
+   "blanco": 0.0,
+   "noche": 0.9507
+  },
+  "mintlab.png": {
+   "tinta": 6200,
+   "claro": 0.8884,
+   "oscuro": 0.3044,
+   "blanco": 0.0011,
+   "noche": 0.3095
+  },
+  "mitsubishi-motors-chile.oscuro.png": {
+   "tinta": 16933,
+   "claro": 0.5539,
+   "oscuro": 0.9803,
+   "blanco": 0.4382,
+   "noche": 0.9818
+  },
+  "mitsubishi-motors-chile.png": {
+   "tinta": 16933,
+   "claro": 0.9814,
+   "oscuro": 0.5476,
+   "blanco": 0.0,
+   "noche": 0.5495
+  },
+  "moller-perez-cotapos.png": {
+   "tinta": 1441,
+   "claro": 0.8661,
+   "oscuro": 0.5573,
+   "blanco": 0.0,
+   "noche": 0.5677
+  },
+  "moneda.png": {
+   "tinta": 3015,
+   "claro": 0.6056,
+   "oscuro": 0.4697,
+   "blanco": 0.0,
+   "noche": 0.4746
+  },
+  "montes.oscuro.png": {
+   "tinta": 11425,
+   "claro": 0.0339,
+   "oscuro": 1.0,
+   "blanco": 0.9364,
+   "noche": 1.0
+  },
+  "montes.png": {
+   "tinta": 11425,
+   "claro": 1.0,
+   "oscuro": 0.022,
+   "blanco": 0.0,
+   "noche": 0.0289
+  },
+  "monticello.png": {
+   "tinta": 4465,
+   "claro": 0.6815,
+   "oscuro": 0.873,
+   "blanco": 0.0,
+   "noche": 0.8795
+  },
+  "morales-y-besa.oscuro.png": {
+   "tinta": 7635,
+   "claro": 0.0,
+   "oscuro": 0.9329,
+   "blanco": 0.8441,
+   "noche": 0.934
+  },
+  "morales-y-besa.png": {
+   "tinta": 7635,
+   "claro": 0.9421,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "morenita.png": {
+   "tinta": 23247,
+   "claro": 0.8294,
+   "oscuro": 0.9439,
+   "blanco": 0.0977,
+   "noche": 0.964
+  },
+  "movistar.png": {
+   "tinta": 43734,
+   "claro": 0.9912,
+   "oscuro": 0.9773,
+   "blanco": 0.0,
+   "noche": 0.9801
+  },
+  "mowi-chile.png": {
+   "tinta": 5932,
+   "claro": 0.9582,
+   "oscuro": 0.0035,
+   "blanco": 0.0,
+   "noche": 0.793
+  },
+  "msc.png": {
+   "tinta": 36946,
+   "claro": 0.9902,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "msd.png": {
+   "tinta": 6055,
+   "claro": 0.9729,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "mts.png": {
+   "tinta": 65536,
+   "claro": 0.6265,
+   "oscuro": 1.0,
+   "blanco": 0.3401,
+   "noche": 1.0
+  },
+  "multi-x.png": {
+   "tinta": 282,
+   "claro": 0.8156,
+   "oscuro": 0.117,
+   "blanco": 0.0,
+   "noche": 0.2057
+  },
+  "multigremial-nacional.png": {
+   "tinta": 29896,
+   "claro": 0.8832,
+   "oscuro": 0.8585,
+   "blanco": 0.002,
+   "noche": 0.936
+  },
+  "mundo.png": {
+   "tinta": 4674,
+   "claro": 0.8462,
+   "oscuro": 0.9037,
+   "blanco": 0.0,
+   "noche": 0.9202
+  },
+  "mutual-de-seguridad.oscuro.png": {
+   "tinta": 18998,
+   "claro": 0.0,
+   "oscuro": 0.9336,
+   "blanco": 0.1812,
+   "noche": 0.9353
+  },
+  "mutual-de-seguridad.png": {
+   "tinta": 18998,
+   "claro": 0.1072,
+   "oscuro": 0.8992,
+   "blanco": 0.062,
+   "noche": 0.9054
+  },
+  "nestle-chile.oscuro.png": {
+   "tinta": 18280,
+   "claro": 0.177,
+   "oscuro": 0.9689,
+   "blanco": 0.823,
+   "noche": 0.9662
+  },
+  "nestle-chile.png": {
+   "tinta": 18280,
+   "claro": 0.9423,
+   "oscuro": 0.7923,
+   "blanco": 0.0,
+   "noche": 0.8243
+  },
+  "new-balance.png": {
+   "tinta": 64941,
+   "claro": 0.9921,
+   "oscuro": 0.973,
+   "blanco": 0.0,
+   "noche": 0.9759
+  },
+  "nike-chile.oscuro.png": {
+   "tinta": 24052,
+   "claro": 0.0,
+   "oscuro": 0.9953,
+   "blanco": 1.0,
+   "noche": 0.9952
+  },
+  "nike-chile.png": {
+   "tinta": 24052,
+   "claro": 0.9932,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "nissan-chile.oscuro.png": {
+   "tinta": 11305,
+   "claro": 0.0,
+   "oscuro": 0.9746,
+   "blanco": 1.0,
+   "noche": 0.9743
+  },
+  "nissan-chile.png": {
+   "tinta": 11305,
+   "claro": 0.9674,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "norte-verde.png": {
+   "tinta": 3757,
+   "claro": 0.8682,
+   "oscuro": 0.8914,
+   "blanco": 0.0,
+   "noche": 0.9028
+  },
+  "notco.oscuro.png": {
+   "tinta": 18990,
+   "claro": 0.0,
+   "oscuro": 0.9924,
+   "blanco": 1.0,
+   "noche": 0.9899
+  },
+  "notco.png": {
+   "tinta": 18990,
+   "claro": 0.9859,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "novandino.oscuro.png": {
+   "tinta": 15028,
+   "claro": 0.0,
+   "oscuro": 0.9502,
+   "blanco": 0.8532,
+   "noche": 0.9512
+  },
+  "novandino.png": {
+   "tinta": 15028,
+   "claro": 0.9729,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "novartis.png": {
+   "tinta": 4870,
+   "claro": 0.9164,
+   "oscuro": 0.8226,
+   "blanco": 0.0,
+   "noche": 0.8554
+  },
+  "novo-nordisk.png": {
+   "tinta": 4436,
+   "claro": 0.9378,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "ntt-data.png": {
+   "tinta": 3110,
+   "claro": 0.8633,
+   "oscuro": 0.8023,
+   "blanco": 0.0,
+   "noche": 0.8138
+  },
+  "nubox.oscuro.png": {
+   "tinta": 27281,
+   "claro": 0.0547,
+   "oscuro": 0.9271,
+   "blanco": 0.9453,
+   "noche": 0.9257
+  },
+  "nubox.png": {
+   "tinta": 27281,
+   "claro": 0.9717,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "nueva-atacama.png": {
+   "tinta": 16925,
+   "claro": 0.9517,
+   "oscuro": 0.9113,
+   "blanco": 0.0,
+   "noche": 0.9164
+  },
+  "nuevosur.oscuro.png": {
+   "tinta": 19996,
+   "claro": 0.8708,
+   "oscuro": 0.6349,
+   "blanco": 0.0,
+   "noche": 0.9403
+  },
+  "nuevosur.png": {
+   "tinta": 19996,
+   "claro": 0.8928,
+   "oscuro": 0.1802,
+   "blanco": 0.0,
+   "noche": 0.9138
+  },
+  "o2fit.png": {
+   "tinta": 458,
+   "claro": 0.6266,
+   "oscuro": 0.6245,
+   "blanco": 0.0,
+   "noche": 0.655
+  },
+  "ocean-network-express.png": {
+   "tinta": 59572,
+   "claro": 0.9808,
+   "oscuro": 0.9508,
+   "blanco": 0.0,
+   "noche": 0.961
+  },
+  "ogilvy-chile.png": {
+   "tinta": 27862,
+   "claro": 0.9583,
+   "oscuro": 0.9238,
+   "blanco": 0.0,
+   "noche": 0.9297
+  },
+  "omnicom.png": {
+   "tinta": 21373,
+   "claro": 0.9813,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "ontario-teachers.png": {
+   "tinta": 28652,
+   "claro": 0.9752,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "oracle.png": {
+   "tinta": 2393,
+   "claro": 0.8934,
+   "oscuro": 0.8383,
+   "blanco": 0.0,
+   "noche": 0.8454
+  },
+  "ortuzar-vergara-boetsch.png": {
+   "tinta": 2997,
+   "claro": 0.8772,
+   "oscuro": 0.6997,
+   "blanco": 0.0,
+   "noche": 0.7194
+  },
+  "pacific-fitness.png": {
+   "tinta": 831,
+   "claro": 0.4525,
+   "oscuro": 0.8195,
+   "blanco": 0.3285,
+   "noche": 0.8351
+  },
+  "pacific-hydro.png": {
+   "tinta": 22172,
+   "claro": 0.8711,
+   "oscuro": 0.6493,
+   "blanco": 0.0074,
+   "noche": 0.6506
+  },
+  "palestino.png": {
+   "tinta": 24312,
+   "claro": 0.7703,
+   "oscuro": 0.7066,
+   "blanco": 0.1918,
+   "noche": 0.7154
+  },
+  "papa-johns-chile.png": {
+   "tinta": 86183,
+   "claro": 0.5201,
+   "oscuro": 0.9959,
+   "blanco": 0.4659,
+   "noche": 0.9961
+  },
+  "paris.oscuro.png": {
+   "tinta": 45794,
+   "claro": 0.7151,
+   "oscuro": 0.9967,
+   "blanco": 0.2615,
+   "noche": 0.9967
+  },
+  "paris.png": {
+   "tinta": 45794,
+   "claro": 0.9017,
+   "oscuro": 0.8109,
+   "blanco": 0.0811,
+   "noche": 0.8109
+  },
+  "parque-arauco.oscuro.png": {
+   "tinta": 26094,
+   "claro": 0.7771,
+   "oscuro": 0.9713,
+   "blanco": 0.2077,
+   "noche": 0.9718
+  },
+  "parque-arauco.png": {
+   "tinta": 26094,
+   "claro": 0.9753,
+   "oscuro": 0.7675,
+   "blanco": 0.0,
+   "noche": 0.7699
+  },
+  "parque-safari.png": {
+   "tinta": 40213,
+   "claro": 0.8177,
+   "oscuro": 0.9851,
+   "blanco": 0.0,
+   "noche": 0.9871
+  },
+  "patagonia-chile.oscuro.png": {
+   "tinta": 21277,
+   "claro": 0.0,
+   "oscuro": 0.9899,
+   "blanco": 1.0,
+   "noche": 0.9885
+  },
+  "patagonia-chile.png": {
+   "tinta": 21277,
+   "claro": 0.9728,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "patio-outlet.oscuro.png": {
+   "tinta": 24513,
+   "claro": 0.283,
+   "oscuro": 0.9511,
+   "blanco": 0.6954,
+   "noche": 0.9505
+  },
+  "patio-outlet.png": {
+   "tinta": 24513,
+   "claro": 0.9494,
+   "oscuro": 0.2689,
+   "blanco": 0.0,
+   "noche": 0.2689
+  },
+  "payku.png": {
+   "tinta": 29465,
+   "claro": 0.0,
+   "oscuro": 0.973,
+   "blanco": 0.9368,
+   "noche": 0.9733
+  },
+  "paz-corp.png": {
+   "tinta": 56640,
+   "claro": 0.9162,
+   "oscuro": 0.9833,
+   "blanco": 0.0619,
+   "noche": 0.9833
+  },
+  "pedidosya.png": {
+   "tinta": 18385,
+   "claro": 0.985,
+   "oscuro": 0.9452,
+   "blanco": 0.0,
+   "noche": 0.9487
+  },
+  "pedro-juan-diego.png": {
+   "tinta": 11069,
+   "claro": 0.1452,
+   "oscuro": 0.9347,
+   "blanco": 0.7424,
+   "noche": 0.936
+  },
+  "pellegrini-rencoret.png": {
+   "tinta": 1410,
+   "claro": 0.5844,
+   "oscuro": 0.4851,
+   "blanco": 0.0,
+   "noche": 0.522
+  },
+  "penta-vida.oscuro.png": {
+   "tinta": 12067,
+   "claro": 0.4869,
+   "oscuro": 0.9477,
+   "blanco": 0.4942,
+   "noche": 0.949
+  },
+  "penta-vida.png": {
+   "tinta": 12067,
+   "claro": 0.9644,
+   "oscuro": 0.4657,
+   "blanco": 0.0,
+   "noche": 0.4676
+  },
+  "pepsi.png": {
+   "tinta": 19820,
+   "claro": 0.7988,
+   "oscuro": 0.9731,
+   "blanco": 0.1799,
+   "noche": 0.9784
+  },
+  "pepsico.png": {
+   "tinta": 25641,
+   "claro": 0.9904,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "petroprix.png": {
+   "tinta": 20076,
+   "claro": 0.9821,
+   "oscuro": 0.943,
+   "blanco": 0.0,
+   "noche": 0.949
+  },
+  "peugeot.png": {
+   "tinta": 33229,
+   "claro": 0.8414,
+   "oscuro": 0.1948,
+   "blanco": 0.1318,
+   "noche": 0.2004
+  },
+  "pf-alimentos.png": {
+   "tinta": 51486,
+   "claro": 0.1121,
+   "oscuro": 0.9786,
+   "blanco": 0.8685,
+   "noche": 0.979
+  },
+  "pfizer-chile.oscuro.png": {
+   "tinta": 31510,
+   "claro": 0.97,
+   "oscuro": 0.9646,
+   "blanco": 0.0,
+   "noche": 0.9669
+  },
+  "pfizer-chile.png": {
+   "tinta": 31510,
+   "claro": 0.9849,
+   "oscuro": 0.2785,
+   "blanco": 0.0,
+   "noche": 0.2791
+  },
+  "pluss-chile.png": {
+   "tinta": 13341,
+   "claro": 0.7484,
+   "oscuro": 0.844,
+   "blanco": 0.0,
+   "noche": 0.9057
+  },
+  "pollos-tarragona.png": {
+   "tinta": 23398,
+   "claro": 0.9743,
+   "oscuro": 0.9131,
+   "blanco": 0.0,
+   "noche": 0.9211
+  },
+  "porta.oscuro.png": {
+   "tinta": 8100,
+   "claro": 0.0,
+   "oscuro": 0.9915,
+   "blanco": 1.0,
+   "noche": 0.9905
+  },
+  "porta.png": {
+   "tinta": 8100,
+   "claro": 0.9754,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "ppu.png": {
+   "tinta": 6685,
+   "claro": 0.8042,
+   "oscuro": 0.5693,
+   "blanco": 0.0,
+   "noche": 0.5822
+  },
+  "prieto-abogados.oscuro.png": {
+   "tinta": 12110,
+   "claro": 0.2214,
+   "oscuro": 0.9467,
+   "blanco": 0.7328,
+   "noche": 0.9482
+  },
+  "prieto-abogados.png": {
+   "tinta": 12110,
+   "claro": 0.9508,
+   "oscuro": 0.1881,
+   "blanco": 0.0,
+   "noche": 0.2217
+  },
+  "principal.png": {
+   "tinta": 16966,
+   "claro": 0.9676,
+   "oscuro": 0.8172,
+   "blanco": 0.0,
+   "noche": 0.9014
+  },
+  "prisa-media.png": {
+   "tinta": 15828,
+   "claro": 0.4621,
+   "oscuro": 0.95,
+   "blanco": 0.38,
+   "noche": 0.9542
+  },
+  "prolam.png": {
+   "tinta": 263,
+   "claro": 0.8175,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0038
+  },
+  "publimetro.png": {
+   "tinta": 18318,
+   "claro": 0.8861,
+   "oscuro": 0.7339,
+   "blanco": 0.0,
+   "noche": 0.7633
+  },
+  "pucv.oscuro.png": {
+   "tinta": 31299,
+   "claro": 0.8041,
+   "oscuro": 0.85,
+   "blanco": 0.0553,
+   "noche": 0.8736
+  },
+  "pucv.png": {
+   "tinta": 31299,
+   "claro": 0.8545,
+   "oscuro": 0.73,
+   "blanco": 0.0539,
+   "noche": 0.7861
+  },
+  "pullman-bus.oscuro.png": {
+   "tinta": 10502,
+   "claro": 0.9446,
+   "oscuro": 0.9847,
+   "blanco": 0.0526,
+   "noche": 0.9846
+  },
+  "pullman-bus.png": {
+   "tinta": 10502,
+   "claro": 0.9726,
+   "oscuro": 0.0003,
+   "blanco": 0.0,
+   "noche": 0.0006
+  },
+  "puma-chile.oscuro.png": {
+   "tinta": 57852,
+   "claro": 0.0,
+   "oscuro": 0.9997,
+   "blanco": 1.0,
+   "noche": 0.9997
+  },
+  "puma-chile.png": {
+   "tinta": 57852,
+   "claro": 0.9995,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "pumahue.png": {
+   "tinta": 46907,
+   "claro": 0.9105,
+   "oscuro": 0.7152,
+   "blanco": 0.071,
+   "noche": 0.7281
+  },
+  "pwc-chile.oscuro.png": {
+   "tinta": 4343,
+   "claro": 0.1992,
+   "oscuro": 0.9657,
+   "blanco": 0.7886,
+   "noche": 0.965
+  },
+  "pwc-chile.png": {
+   "tinta": 4343,
+   "claro": 0.9544,
+   "oscuro": 0.1888,
+   "blanco": 0.0,
+   "noche": 0.1893
+  },
+  "py-inmobiliaria.png": {
+   "tinta": 36512,
+   "claro": 0.7348,
+   "oscuro": 0.2845,
+   "blanco": 0.2516,
+   "noche": 0.9475
+  },
+  "quillayes.oscuro.png": {
+   "tinta": 15192,
+   "claro": 0.6491,
+   "oscuro": 0.7139,
+   "blanco": 0.0666,
+   "noche": 0.753
+  },
+  "quillayes.png": {
+   "tinta": 15192,
+   "claro": 0.7063,
+   "oscuro": 0.5706,
+   "blanco": 0.0273,
+   "noche": 0.6049
+  },
+  "quinenco.png": {
+   "tinta": 10841,
+   "claro": 0.952,
+   "oscuro": 0.8831,
+   "blanco": 0.0,
+   "noche": 0.8942
+  },
+  "racional.oscuro.png": {
+   "tinta": 11058,
+   "claro": 0.9309,
+   "oscuro": 0.227,
+   "blanco": 0.0102,
+   "noche": 0.2411
+  },
+  "racional.png": {
+   "tinta": 11058,
+   "claro": 1.0,
+   "oscuro": 0.0615,
+   "blanco": 0.0,
+   "noche": 0.0756
+  },
+  "radio-agricultura.oscuro.png": {
+   "tinta": 14299,
+   "claro": 0.0,
+   "oscuro": 0.9588,
+   "blanco": 0.8847,
+   "noche": 0.9593
+  },
+  "radio-agricultura.png": {
+   "tinta": 14299,
+   "claro": 0.9687,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "radio-carolina.oscuro.png": {
+   "tinta": 22090,
+   "claro": 0.7247,
+   "oscuro": 0.6641,
+   "blanco": 0.2149,
+   "noche": 0.6704
+  },
+  "radio-carolina.png": {
+   "tinta": 22090,
+   "claro": 0.9775,
+   "oscuro": 0.411,
+   "blanco": 0.0,
+   "noche": 0.4156
+  },
+  "radio-concierto.png": {
+   "tinta": 51628,
+   "claro": 0.8747,
+   "oscuro": 0.9912,
+   "blanco": 0.1176,
+   "noche": 0.9919
+  },
+  "radio-duna.png": {
+   "tinta": 261,
+   "claro": 0.8161,
+   "oscuro": 0.1916,
+   "blanco": 0.0,
+   "noche": 0.1916
+  },
+  "radio-infinita.png": {
+   "tinta": 25616,
+   "claro": 0.8835,
+   "oscuro": 0.8858,
+   "blanco": 0.0,
+   "noche": 0.892
+  },
+  "radio-pudahuel.oscuro.png": {
+   "tinta": 13401,
+   "claro": 0.2934,
+   "oscuro": 0.9586,
+   "blanco": 0.6864,
+   "noche": 0.9652
+  },
+  "radio-pudahuel.png": {
+   "tinta": 13401,
+   "claro": 0.9706,
+   "oscuro": 0.2773,
+   "blanco": 0.0,
+   "noche": 0.282
+  },
+  "rankmi.oscuro.png": {
+   "tinta": 28621,
+   "claro": 0.7771,
+   "oscuro": 0.976,
+   "blanco": 0.0849,
+   "noche": 0.9788
+  },
+  "rankmi.png": {
+   "tinta": 28621,
+   "claro": 0.7829,
+   "oscuro": 0.6459,
+   "blanco": 0.0848,
+   "noche": 0.6461
+  },
+  "rappi.png": {
+   "tinta": 48079,
+   "claro": 0.9869,
+   "oscuro": 0.9729,
+   "blanco": 0.0,
+   "noche": 0.9747
+  },
+  "reale-seguros.png": {
+   "tinta": 24133,
+   "claro": 0.7203,
+   "oscuro": 0.5528,
+   "blanco": 0.1034,
+   "noche": 0.9368
+  },
+  "red-andes-salud.png": {
+   "tinta": 19510,
+   "claro": 0.9038,
+   "oscuro": 0.1059,
+   "blanco": 0.0372,
+   "noche": 0.912
+  },
+  "red-movilidad.png": {
+   "tinta": 22195,
+   "claro": 0.9762,
+   "oscuro": 0.938,
+   "blanco": 0.0,
+   "noche": 0.9431
+  },
+  "redbus-urbano.png": {
+   "tinta": 2050,
+   "claro": 0.8615,
+   "oscuro": 0.7571,
+   "blanco": 0.0,
+   "noche": 0.778
+  },
+  "redfarma.png": {
+   "tinta": 4467,
+   "claro": 0.8957,
+   "oscuro": 0.1126,
+   "blanco": 0.0007,
+   "noche": 0.2928
+  },
+  "redsalud.png": {
+   "tinta": 14913,
+   "claro": 0.8149,
+   "oscuro": 0.8829,
+   "blanco": 0.0,
+   "noche": 0.8911
+  },
+  "reebok-chile.png": {
+   "tinta": 24357,
+   "claro": 0.988,
+   "oscuro": 0.9607,
+   "blanco": 0.0,
+   "noche": 0.9637
+  },
+  "renta-4.png": {
+   "tinta": 2962,
+   "claro": 0.868,
+   "oscuro": 0.4321,
+   "blanco": 0.0841,
+   "noche": 0.4436
+  },
+  "ripley.oscuro.png": {
+   "tinta": 4264,
+   "claro": 0.0,
+   "oscuro": 0.966,
+   "blanco": 1.0,
+   "noche": 0.9636
+  },
+  "ripley.png": {
+   "tinta": 4264,
+   "claro": 0.9409,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "roche.png": {
+   "tinta": 5909,
+   "claro": 0.9147,
+   "oscuro": 0.8886,
+   "blanco": 0.0,
+   "noche": 0.8974
+  },
+  "rockford.png": {
+   "tinta": 18895,
+   "claro": 0.9732,
+   "oscuro": 0.939,
+   "blanco": 0.0,
+   "noche": 0.9451
+  },
+  "royal-guard.oscuro.png": {
+   "tinta": 31508,
+   "claro": 0.0,
+   "oscuro": 0.9802,
+   "blanco": 0.9495,
+   "noche": 0.9804
+  },
+  "royal-guard.png": {
+   "tinta": 31508,
+   "claro": 0.9845,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "rsm-chile.png": {
+   "tinta": 8559,
+   "claro": 0.9486,
+   "oscuro": 0.916,
+   "blanco": 0.0,
+   "noche": 0.9248
+  },
+  "saam.oscuro.png": {
+   "tinta": 21873,
+   "claro": 0.8878,
+   "oscuro": 0.2189,
+   "blanco": 0.1033,
+   "noche": 0.2192
+  },
+  "saam.png": {
+   "tinta": 21873,
+   "claro": 0.9409,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "sacyr-chile.png": {
+   "tinta": 25163,
+   "claro": 0.9835,
+   "oscuro": 0.4467,
+   "blanco": 0.0,
+   "noche": 0.4475
+  },
+  "saesa.png": {
+   "tinta": 27209,
+   "claro": 0.9846,
+   "oscuro": 0.9427,
+   "blanco": 0.0,
+   "noche": 0.9512
+  },
+  "saic.png": {
+   "tinta": 11224,
+   "claro": 0.9588,
+   "oscuro": 0.9007,
+   "blanco": 0.0,
+   "noche": 0.9089
+  },
+  "salcobrand.png": {
+   "tinta": 52744,
+   "claro": 0.808,
+   "oscuro": 0.9924,
+   "blanco": 0.1398,
+   "noche": 0.993
+  },
+  "salfacorp.oscuro.png": {
+   "tinta": 29704,
+   "claro": 0.9011,
+   "oscuro": 0.8944,
+   "blanco": 0.0243,
+   "noche": 0.9002
+  },
+  "salfacorp.png": {
+   "tinta": 29704,
+   "claro": 0.9488,
+   "oscuro": 0.0476,
+   "blanco": 0.0,
+   "noche": 0.0483
+  },
+  "salmonchile.png": {
+   "tinta": 3538,
+   "claro": 0.8118,
+   "oscuro": 0.8462,
+   "blanco": 0.0,
+   "noche": 0.8556
+  },
+  "salmones-austral.png": {
+   "tinta": 31313,
+   "claro": 0.0,
+   "oscuro": 0.9464,
+   "blanco": 0.8621,
+   "noche": 0.9476
+  },
+  "salmones-aysen.png": {
+   "tinta": 4346,
+   "claro": 0.6691,
+   "oscuro": 0.847,
+   "blanco": 0.0002,
+   "noche": 0.8564
+  },
+  "salmones-camanchaca.png": {
+   "tinta": 11641,
+   "claro": 0.9314,
+   "oscuro": 0.805,
+   "blanco": 0.0,
+   "noche": 0.8303
+  },
+  "sanofi.png": {
+   "tinta": 8340,
+   "claro": 0.9176,
+   "oscuro": 0.9159,
+   "blanco": 0.0,
+   "noche": 0.9275
+  },
+  "santa-carolina.oscuro.png": {
+   "tinta": 9512,
+   "claro": 0.2204,
+   "oscuro": 0.9142,
+   "blanco": 0.7283,
+   "noche": 0.9115
+  },
+  "santa-carolina.png": {
+   "tinta": 9512,
+   "claro": 0.9207,
+   "oscuro": 0.2014,
+   "blanco": 0.0,
+   "noche": 0.2037
+  },
+  "santa-isabel.png": {
+   "tinta": 29302,
+   "claro": 0.9928,
+   "oscuro": 0.9793,
+   "blanco": 0.0,
+   "noche": 0.9814
+  },
+  "santa-rita.oscuro.png": {
+   "tinta": 12459,
+   "claro": 0.0,
+   "oscuro": 0.894,
+   "blanco": 0.7464,
+   "noche": 0.8959
+  },
+  "santa-rita.png": {
+   "tinta": 12459,
+   "claro": 0.9177,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "santander-chile.png": {
+   "tinta": 13421,
+   "claro": 0.9687,
+   "oscuro": 0.903,
+   "blanco": 0.0,
+   "noche": 0.9126
+  },
+  "santiago-college.png": {
+   "tinta": 39722,
+   "claro": 0.3683,
+   "oscuro": 0.8893,
+   "blanco": 0.5243,
+   "noche": 0.9487
+  },
+  "sap.png": {
+   "tinta": 87720,
+   "claro": 0.6044,
+   "oscuro": 0.9945,
+   "blanco": 0.3882,
+   "noche": 0.9973
+  },
+  "sartor.png": {
+   "tinta": 4096,
+   "claro": 0.9846,
+   "oscuro": 0.0569,
+   "blanco": 0.0029,
+   "noche": 0.0649
+  },
+  "saudi-aramco.png": {
+   "tinta": 22213,
+   "claro": 0.962,
+   "oscuro": 0.8684,
+   "blanco": 0.0,
+   "noche": 0.893
+  },
+  "saval.png": {
+   "tinta": 1660,
+   "claro": 0.8837,
+   "oscuro": 0.7307,
+   "blanco": 0.0,
+   "noche": 0.8036
+  },
+  "scotiabank-chile.png": {
+   "tinta": 12774,
+   "claro": 0.9548,
+   "oscuro": 0.905,
+   "blanco": 0.0,
+   "noche": 0.9092
+  },
+  "sencillito.png": {
+   "tinta": 21011,
+   "claro": 0.9574,
+   "oscuro": 0.8293,
+   "blanco": 0.0138,
+   "noche": 0.9456
+  },
+  "shein.oscuro.png": {
+   "tinta": 23111,
+   "claro": 0.0,
+   "oscuro": 0.9409,
+   "blanco": 0.001,
+   "noche": 0.9429
+  },
+  "shein.png": {
+   "tinta": 23111,
+   "claro": 0.7387,
+   "oscuro": 0.2155,
+   "blanco": 0.0003,
+   "noche": 0.2155
+  },
+  "shell-chile.oscuro.png": {
+   "tinta": 35975,
+   "claro": 0.9842,
+   "oscuro": 0.981,
+   "blanco": 0.0,
+   "noche": 0.9829
+  },
+  "shell-chile.png": {
+   "tinta": 35975,
+   "claro": 0.9903,
+   "oscuro": 0.1371,
+   "blanco": 0.0,
+   "noche": 0.9645
+  },
+  "shipit.oscuro.png": {
+   "tinta": 76449,
+   "claro": 0.4856,
+   "oscuro": 0.9951,
+   "blanco": 0.4794,
+   "noche": 0.9952
+  },
+  "shipit.png": {
+   "tinta": 76449,
+   "claro": 0.9591,
+   "oscuro": 0.5228,
+   "blanco": 0.015,
+   "noche": 0.5228
+  },
+  "shippify.png": {
+   "tinta": 17475,
+   "claro": 0.8775,
+   "oscuro": 0.2259,
+   "blanco": 0.0003,
+   "noche": 0.2303
+  },
+  "siena.png": {
+   "tinta": 6903,
+   "claro": 0.9516,
+   "oscuro": 0.0243,
+   "blanco": 0.0,
+   "noche": 0.0246
+  },
+  "sigdo-koppers.png": {
+   "tinta": 11870,
+   "claro": 0.9692,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "skechers-chile.oscuro.png": {
+   "tinta": 17722,
+   "claro": 0.7936,
+   "oscuro": 0.8749,
+   "blanco": 0.1019,
+   "noche": 0.8848
+  },
+  "skechers-chile.png": {
+   "tinta": 17722,
+   "claro": 0.9247,
+   "oscuro": 0.7974,
+   "blanco": 0.0,
+   "noche": 0.8168
+  },
+  "sky-airline.oscuro.png": {
+   "tinta": 47476,
+   "claro": 0.985,
+   "oscuro": 0.9841,
+   "blanco": 0.0031,
+   "noche": 0.9848
+  },
+  "sky-airline.png": {
+   "tinta": 47476,
+   "claro": 0.9922,
+   "oscuro": 0.2005,
+   "blanco": 0.0,
+   "noche": 0.2007
+  },
+  "smapa.png": {
+   "tinta": 11097,
+   "claro": 0.8012,
+   "oscuro": 0.56,
+   "blanco": 0.0,
+   "noche": 0.6176
+  },
+  "smart-fit.oscuro.png": {
+   "tinta": 22924,
+   "claro": 0.0,
+   "oscuro": 0.9774,
+   "blanco": 0.4453,
+   "noche": 0.9775
+  },
+  "smart-fit.png": {
+   "tinta": 22924,
+   "claro": 0.4407,
+   "oscuro": 0.5348,
+   "blanco": 0.0,
+   "noche": 0.5352
+  },
+  "sna.png": {
+   "tinta": 7829,
+   "claro": 0.8055,
+   "oscuro": 0.9323,
+   "blanco": 0.0,
+   "noche": 0.936
+  },
+  "socovesa.oscuro.png": {
+   "tinta": 8890,
+   "claro": 0.0,
+   "oscuro": 0.926,
+   "blanco": 0.8224,
+   "noche": 0.9269
+  },
+  "socovesa.png": {
+   "tinta": 8890,
+   "claro": 0.9421,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "sodimac.oscuro.png": {
+   "tinta": 19235,
+   "claro": 0.7158,
+   "oscuro": 0.9394,
+   "blanco": 0.2313,
+   "noche": 0.9488
+  },
+  "sodimac.png": {
+   "tinta": 19235,
+   "claro": 0.9019,
+   "oscuro": 0.7645,
+   "blanco": 0.0568,
+   "noche": 0.7698
+  },
+  "sofofa.oscuro.png": {
+   "tinta": 13451,
+   "claro": 0.1491,
+   "oscuro": 0.9652,
+   "blanco": 0.7866,
+   "noche": 0.9662
+  },
+  "sofofa.png": {
+   "tinta": 13451,
+   "claro": 0.9733,
+   "oscuro": 0.1445,
+   "blanco": 0.0,
+   "noche": 0.1453
+  },
+  "sol.png": {
+   "tinta": 19908,
+   "claro": 0.7487,
+   "oscuro": 0.8725,
+   "blanco": 0.0802,
+   "noche": 0.8797
+  },
+  "sonami.oscuro.png": {
+   "tinta": 21484,
+   "claro": 0.3316,
+   "oscuro": 1.0,
+   "blanco": 0.5578,
+   "noche": 1.0
+  },
+  "sonami.png": {
+   "tinta": 21484,
+   "claro": 0.9654,
+   "oscuro": 0.3066,
+   "blanco": 0.0033,
+   "noche": 0.3066
+  },
+  "sonapesca.png": {
+   "tinta": 6835,
+   "claro": 0.8954,
+   "oscuro": 0.4038,
+   "blanco": 0.0,
+   "noche": 0.405
+  },
+  "sonda.oscuro.png": {
+   "tinta": 24708,
+   "claro": 0.0,
+   "oscuro": 0.9762,
+   "blanco": 0.9507,
+   "noche": 0.9765
+  },
+  "sonda.png": {
+   "tinta": 24708,
+   "claro": 0.9804,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "soprole.png": {
+   "tinta": 50866,
+   "claro": 0.4527,
+   "oscuro": 0.9914,
+   "blanco": 0.5086,
+   "noche": 0.9914
+  },
+  "southbridge.png": {
+   "tinta": 11828,
+   "claro": 0.9296,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "soyfocus.png": {
+   "tinta": 2873,
+   "claro": 0.9255,
+   "oscuro": 0.0261,
+   "blanco": 0.0,
+   "noche": 0.0261
+  },
+  "sparta.png": {
+   "tinta": 29068,
+   "claro": 0.9745,
+   "oscuro": 0.9628,
+   "blanco": 0.0,
+   "noche": 0.9642
+  },
+  "sportlife.png": {
+   "tinta": 25707,
+   "claro": 0.962,
+   "oscuro": 0.8929,
+   "blanco": 0.0,
+   "noche": 0.8998
+  },
+  "sprite.png": {
+   "tinta": 17996,
+   "claro": 0.4121,
+   "oscuro": 0.9918,
+   "blanco": 0.4424,
+   "noche": 0.9917
+  },
+  "sqm.oscuro.png": {
+   "tinta": 45001,
+   "claro": 0.4436,
+   "oscuro": 0.8299,
+   "blanco": 0.3231,
+   "noche": 0.9113
+  },
+  "sqm.png": {
+   "tinta": 45001,
+   "claro": 0.8102,
+   "oscuro": 0.4812,
+   "blanco": 0.0853,
+   "noche": 0.5611
+  },
+  "starbucks-chile.oscuro.png": {
+   "tinta": 16021,
+   "claro": 0.0112,
+   "oscuro": 0.9703,
+   "blanco": 0.9836,
+   "noche": 0.9693
+  },
+  "starbucks-chile.png": {
+   "tinta": 16021,
+   "claro": 0.9532,
+   "oscuro": 0.0364,
+   "blanco": 0.0,
+   "noche": 0.0491
+  },
+  "starken.png": {
+   "tinta": 21200,
+   "claro": 0.9778,
+   "oscuro": 0.9422,
+   "blanco": 0.0,
+   "noche": 0.9433
+  },
+  "starlink.png": {
+   "tinta": 3279,
+   "claro": 0.9607,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "statkraft.png": {
+   "tinta": 3723,
+   "claro": 0.8891,
+   "oscuro": 0.466,
+   "blanco": 0.0,
+   "noche": 0.466
+  },
+  "stella-artois-chile.png": {
+   "tinta": 9670,
+   "claro": 0.9382,
+   "oscuro": 0.7932,
+   "blanco": 0.0,
+   "noche": 0.8241
+  },
+  "stones.png": {
+   "tinta": 10927,
+   "claro": 0.6198,
+   "oscuro": 0.5297,
+   "blanco": 0.2855,
+   "noche": 0.5363
+  },
+  "subaru-chile.oscuro.png": {
+   "tinta": 56522,
+   "claro": 0.5381,
+   "oscuro": 0.7311,
+   "blanco": 0.3918,
+   "noche": 0.8341
+  },
+  "subaru-chile.png": {
+   "tinta": 56522,
+   "claro": 0.801,
+   "oscuro": 0.4837,
+   "blanco": 0.1196,
+   "noche": 0.5973
+  },
+  "subus-chile.png": {
+   "tinta": 5511,
+   "claro": 0.9479,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "subway-chile.png": {
+   "tinta": 27189,
+   "claro": 0.541,
+   "oscuro": 0.9632,
+   "blanco": 0.0,
+   "noche": 0.9671
+  },
+  "sumup.oscuro.png": {
+   "tinta": 25613,
+   "claro": 0.0,
+   "oscuro": 0.9935,
+   "blanco": 1.0,
+   "noche": 0.993
+  },
+  "sumup.png": {
+   "tinta": 25613,
+   "claro": 0.9847,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "sun-international.png": {
+   "tinta": 7204,
+   "claro": 0.9182,
+   "oscuro": 0.4299,
+   "blanco": 0.0,
+   "noche": 0.4334
+  },
+  "super-pollo.oscuro.png": {
+   "tinta": 57761,
+   "claro": 0.6273,
+   "oscuro": 0.5512,
+   "blanco": 0.3063,
+   "noche": 0.5814
+  },
+  "super-pollo.png": {
+   "tinta": 57761,
+   "claro": 0.7198,
+   "oscuro": 0.4393,
+   "blanco": 0.2376,
+   "noche": 0.4694
+  },
+  "super10.oscuro.png": {
+   "tinta": 39856,
+   "claro": 0.3986,
+   "oscuro": 0.9805,
+   "blanco": 0.5867,
+   "noche": 0.9805
+  },
+  "super10.png": {
+   "tinta": 39856,
+   "claro": 0.8391,
+   "oscuro": 0.9162,
+   "blanco": 0.1262,
+   "noche": 0.929
+  },
+  "sura-chile.png": {
+   "tinta": 4331,
+   "claro": 0.8536,
+   "oscuro": 0.7675,
+   "blanco": 0.0,
+   "noche": 0.797
+  },
+  "suralis.png": {
+   "tinta": 8648,
+   "claro": 0.5128,
+   "oscuro": 0.6806,
+   "blanco": 0.0102,
+   "noche": 0.6851
+  },
+  "suzuki-chile.oscuro.png": {
+   "tinta": 19774,
+   "claro": 0.9469,
+   "oscuro": 0.9386,
+   "blanco": 0.0,
+   "noche": 0.9439
+  },
+  "suzuki-chile.png": {
+   "tinta": 19774,
+   "claro": 0.9696,
+   "oscuro": 0.2304,
+   "blanco": 0.0,
+   "noche": 0.2885
+  },
+  "szot.png": {
+   "tinta": 36564,
+   "claro": 0.2543,
+   "oscuro": 0.8334,
+   "blanco": 0.7206,
+   "noche": 0.8383
+  },
+  "tabsa.png": {
+   "tinta": 19458,
+   "claro": 0.9544,
+   "oscuro": 0.9396,
+   "blanco": 0.0,
+   "noche": 0.9467
+  },
+  "talanx.png": {
+   "tinta": 19972,
+   "claro": 0.9743,
+   "oscuro": 0.0313,
+   "blanco": 0.0,
+   "noche": 0.0313
+  },
+  "tanner.png": {
+   "tinta": 25038,
+   "claro": 0.9759,
+   "oscuro": 0.9516,
+   "blanco": 0.0,
+   "noche": 0.96
+  },
+  "teck-quebrada-blanca.oscuro.png": {
+   "tinta": 46913,
+   "claro": 0.0,
+   "oscuro": 0.9875,
+   "blanco": 0.9685,
+   "noche": 0.9876
+  },
+  "teck-quebrada-blanca.png": {
+   "tinta": 46913,
+   "claro": 0.9893,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "teck.png": {
+   "tinta": 44186,
+   "claro": 0.0,
+   "oscuro": 0.989,
+   "blanco": 0.9635,
+   "noche": 0.9891
+  },
+  "temu.png": {
+   "tinta": 64695,
+   "claro": 0.8496,
+   "oscuro": 0.9988,
+   "blanco": 0.1377,
+   "noche": 0.9988
+  },
+  "tenpo.oscuro.png": {
+   "tinta": 32936,
+   "claro": 0.0,
+   "oscuro": 0.9666,
+   "blanco": 0.8473,
+   "noche": 0.967
+  },
+  "tenpo.png": {
+   "tinta": 32936,
+   "claro": 0.8971,
+   "oscuro": 0.0763,
+   "blanco": 0.0001,
+   "noche": 0.0763
+  },
+  "tesla-chile.png": {
+   "tinta": 10068,
+   "claro": 0.9705,
+   "oscuro": 0.9164,
+   "blanco": 0.0,
+   "noche": 0.9253
+  },
+  "teva.png": {
+   "tinta": 42504,
+   "claro": 0.9391,
+   "oscuro": 0.959,
+   "blanco": 0.0,
+   "noche": 0.9652
+  },
+  "the-clinic.png": {
+   "tinta": 124672,
+   "claro": 0.9684,
+   "oscuro": 0.0388,
+   "blanco": 0.0288,
+   "noche": 0.0395
+  },
+  "the-grange-school.png": {
+   "tinta": 31042,
+   "claro": 0.318,
+   "oscuro": 0.8156,
+   "blanco": 0.6261,
+   "noche": 0.8445
+  },
+  "the-north-face.png": {
+   "tinta": 57582,
+   "claro": 0.9856,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "til-til.oscuro.png": {
+   "tinta": 19993,
+   "claro": 0.2216,
+   "oscuro": 0.8501,
+   "blanco": 0.5223,
+   "noche": 0.8902
+  },
+  "til-til.png": {
+   "tinta": 21293,
+   "claro": 0.6336,
+   "oscuro": 0.7692,
+   "blanco": 0.1985,
+   "noche": 0.793
+  },
+  "toc-biometrics.png": {
+   "tinta": 5863,
+   "claro": 0.9753,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "toku.oscuro.png": {
+   "tinta": 51599,
+   "claro": 0.9955,
+   "oscuro": 0.997,
+   "blanco": 0.0034,
+   "noche": 0.9973
+  },
+  "toku.png": {
+   "tinta": 51599,
+   "claro": 0.9977,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "tottus.png": {
+   "tinta": 20277,
+   "claro": 0.8932,
+   "oscuro": 0.9572,
+   "blanco": 0.0,
+   "noche": 0.9613
+  },
+  "toyota-chile.png": {
+   "tinta": 14778,
+   "claro": 0.9068,
+   "oscuro": 0.9342,
+   "blanco": 0.0013,
+   "noche": 0.9399
+  },
+  "transbank.oscuro.png": {
+   "tinta": 14250,
+   "claro": 0.95,
+   "oscuro": 0.8564,
+   "blanco": 0.0,
+   "noche": 0.8749
+  },
+  "transbank.png": {
+   "tinta": 14250,
+   "claro": 0.95,
+   "oscuro": 0.8061,
+   "blanco": 0.0,
+   "noche": 0.8246
+  },
+  "transelec.oscuro.png": {
+   "tinta": 15071,
+   "claro": 0.9555,
+   "oscuro": 0.9472,
+   "blanco": 0.0,
+   "noche": 0.9508
+  },
+  "transelec.png": {
+   "tinta": 15071,
+   "claro": 0.9775,
+   "oscuro": 0.0627,
+   "blanco": 0.0,
+   "noche": 0.0697
+  },
+  "transmisora-electrica-del-norte.png": {
+   "tinta": 48425,
+   "claro": 0.9903,
+   "oscuro": 0.0267,
+   "blanco": 0.0,
+   "noche": 0.0269
+  },
+  "trendy.png": {
+   "tinta": 31409,
+   "claro": 0.3761,
+   "oscuro": 0.8519,
+   "blanco": 0.5983,
+   "noche": 0.8666
+  },
+  "tresmontes-lucchetti.oscuro.png": {
+   "tinta": 12727,
+   "claro": 0.0,
+   "oscuro": 0.8871,
+   "blanco": 0.7358,
+   "noche": 0.8876
+  },
+  "tresmontes-lucchetti.png": {
+   "tinta": 12715,
+   "claro": 0.8978,
+   "oscuro": 0.6849,
+   "blanco": 0.0,
+   "noche": 0.6967
+  },
+  "tricot.png": {
+   "tinta": 25650,
+   "claro": 0.9853,
+   "oscuro": 0.9442,
+   "blanco": 0.0,
+   "noche": 0.952
+  },
+  "turbus.png": {
+   "tinta": 31145,
+   "claro": 0.9639,
+   "oscuro": 0.9534,
+   "blanco": 0.0,
+   "noche": 0.9581
+  },
+  "tvn.png": {
+   "tinta": 31187,
+   "claro": 0.9897,
+   "oscuro": 0.969,
+   "blanco": 0.0,
+   "noche": 0.9718
+  },
+  "uai.oscuro.png": {
+   "tinta": 38578,
+   "claro": 0.4758,
+   "oscuro": 0.648,
+   "blanco": 0.4839,
+   "noche": 0.659
+  },
+  "uai.png": {
+   "tinta": 38578,
+   "claro": 0.5674,
+   "oscuro": 0.5631,
+   "blanco": 0.3897,
+   "noche": 0.578
+  },
+  "uandes.oscuro.png": {
+   "tinta": 18757,
+   "claro": 0.0063,
+   "oscuro": 0.9451,
+   "blanco": 0.9937,
+   "noche": 0.941
+  },
+  "uandes.png": {
+   "tinta": 18757,
+   "claro": 0.8985,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0008
+  },
+  "uautonoma.oscuro.png": {
+   "tinta": 17549,
+   "claro": 0.7761,
+   "oscuro": 0.9642,
+   "blanco": 0.2047,
+   "noche": 0.9638
+  },
+  "uautonoma.png": {
+   "tinta": 17549,
+   "claro": 0.9277,
+   "oscuro": 0.8046,
+   "blanco": 0.0296,
+   "noche": 0.8128
+  },
+  "uber-eats.oscuro.png": {
+   "tinta": 17461,
+   "claro": 0.541,
+   "oscuro": 0.9736,
+   "blanco": 0.4393,
+   "noche": 0.9739
+  },
+  "uber-eats.png": {
+   "tinta": 17461,
+   "claro": 0.9739,
+   "oscuro": 0.5383,
+   "blanco": 0.0,
+   "noche": 0.5389
+  },
+  "uber.oscuro.png": {
+   "tinta": 35036,
+   "claro": 0.0,
+   "oscuro": 0.9965,
+   "blanco": 1.0,
+   "noche": 0.996
+  },
+  "uber.png": {
+   "tinta": 35036,
+   "claro": 0.9922,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "uc-christus.oscuro.png": {
+   "tinta": 8901,
+   "claro": 0.9237,
+   "oscuro": 0.9108,
+   "blanco": 0.0179,
+   "noche": 0.9138
+  },
+  "uc-christus.png": {
+   "tinta": 8901,
+   "claro": 0.9588,
+   "oscuro": 0.29,
+   "blanco": 0.0,
+   "noche": 0.6624
+  },
+  "uc.png": {
+   "tinta": 15072,
+   "claro": 0.8332,
+   "oscuro": 0.628,
+   "blanco": 0.0,
+   "noche": 0.6588
+  },
+  "udd.png": {
+   "tinta": 124672,
+   "claro": 0.9309,
+   "oscuro": 0.0976,
+   "blanco": 0.0635,
+   "noche": 0.9996
+  },
+  "udec.oscuro.png": {
+   "tinta": 32653,
+   "claro": 0.5951,
+   "oscuro": 0.6732,
+   "blanco": 0.4049,
+   "noche": 0.6939
+  },
+  "udec.png": {
+   "tinta": 32653,
+   "claro": 0.9768,
+   "oscuro": 0.2833,
+   "blanco": 0.0,
+   "noche": 0.3048
+  },
+  "udla.oscuro.png": {
+   "tinta": 29802,
+   "claro": 0.4551,
+   "oscuro": 0.976,
+   "blanco": 0.5378,
+   "noche": 0.9765
+  },
+  "udla.png": {
+   "tinta": 29802,
+   "claro": 0.9701,
+   "oscuro": 0.4496,
+   "blanco": 0.0,
+   "noche": 0.4507
+  },
+  "udp.png": {
+   "tinta": 18559,
+   "claro": 0.9586,
+   "oscuro": 0.8591,
+   "blanco": 0.0,
+   "noche": 0.8675
+  },
+  "ultramar.png": {
+   "tinta": 12031,
+   "claro": 0.5658,
+   "oscuro": 0.5332,
+   "blanco": 0.3888,
+   "noche": 0.8249
+  },
+  "umayor.oscuro.png": {
+   "tinta": 10593,
+   "claro": 0.0,
+   "oscuro": 0.9469,
+   "blanco": 1.0,
+   "noche": 0.944
+  },
+  "umayor.png": {
+   "tinta": 10593,
+   "claro": 0.9018,
+   "oscuro": 0.0003,
+   "blanco": 0.0,
+   "noche": 0.5113
+  },
+  "unab.oscuro.png": {
+   "tinta": 23208,
+   "claro": 0.1226,
+   "oscuro": 0.916,
+   "blanco": 0.8774,
+   "noche": 0.9327
+  },
+  "unab.png": {
+   "tinta": 23208,
+   "claro": 0.9023,
+   "oscuro": 0.0898,
+   "blanco": 0.0,
+   "noche": 0.1104
+  },
+  "under-armour-chile.oscuro.png": {
+   "tinta": 49414,
+   "claro": 0.0,
+   "oscuro": 0.9907,
+   "blanco": 0.9717,
+   "noche": 0.9909
+  },
+  "under-armour-chile.png": {
+   "tinta": 49414,
+   "claro": 0.9932,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "undurraga.oscuro.png": {
+   "tinta": 12373,
+   "claro": 0.0,
+   "oscuro": 0.922,
+   "blanco": 0.8261,
+   "noche": 0.9229
+  },
+  "undurraga.png": {
+   "tinta": 12373,
+   "claro": 0.9324,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "unimarc.png": {
+   "tinta": 39198,
+   "claro": 0.8731,
+   "oscuro": 0.9338,
+   "blanco": 0.1162,
+   "noche": 0.9343
+  },
+  "union-espanola.png": {
+   "tinta": 30614,
+   "claro": 0.6171,
+   "oscuro": 0.5006,
+   "blanco": 0.0192,
+   "noche": 0.5075
+  },
+  "unired.png": {
+   "tinta": 17775,
+   "claro": 0.9302,
+   "oscuro": 0.7898,
+   "blanco": 0.0,
+   "noche": 0.8177
+  },
+  "united-airlines.png": {
+   "tinta": 46580,
+   "claro": 0.6676,
+   "oscuro": 0.3782,
+   "blanco": 0.3152,
+   "noche": 0.9026
+  },
+  "universidad-austral-de-chile.png": {
+   "tinta": 36526,
+   "claro": 0.4855,
+   "oscuro": 0.6849,
+   "blanco": 0.334,
+   "noche": 0.7261
+  },
+  "universidad-de-chile.oscuro.png": {
+   "tinta": 21430,
+   "claro": 0.3795,
+   "oscuro": 0.9119,
+   "blanco": 0.5009,
+   "noche": 0.9301
+  },
+  "universidad-de-chile.png": {
+   "tinta": 21430,
+   "claro": 0.7954,
+   "oscuro": 0.4846,
+   "blanco": 0.0438,
+   "noche": 0.5064
+  },
+  "universidad-de-la-frontera.png": {
+   "tinta": 23788,
+   "claro": 0.4076,
+   "oscuro": 0.6708,
+   "blanco": 0.5475,
+   "noche": 0.6843
+  },
+  "upgrade.png": {
+   "tinta": 16438,
+   "claro": 0.9271,
+   "oscuro": 0.4028,
+   "blanco": 0.0005,
+   "noche": 0.4083
+  },
+  "ups.png": {
+   "tinta": 41472,
+   "claro": 0.5544,
+   "oscuro": 0.4747,
+   "blanco": 0.0,
+   "noche": 0.477
+  },
+  "usach.png": {
+   "tinta": 29670,
+   "claro": 0.7905,
+   "oscuro": 0.9652,
+   "blanco": 0.1396,
+   "noche": 0.9665
+  },
+  "uss.png": {
+   "tinta": 51546,
+   "claro": 0.906,
+   "oscuro": 0.491,
+   "blanco": 0.0392,
+   "noche": 0.5106
+  },
+  "ust.png": {
+   "tinta": 126720,
+   "claro": 0.897,
+   "oscuro": 1.0,
+   "blanco": 0.0535,
+   "noche": 1.0
+  },
+  "utfsm.oscuro.png": {
+   "tinta": 44710,
+   "claro": 0.433,
+   "oscuro": 0.8807,
+   "blanco": 0.3158,
+   "noche": 0.9059
+  },
+  "utfsm.png": {
+   "tinta": 44710,
+   "claro": 0.583,
+   "oscuro": 0.7375,
+   "blanco": 0.1596,
+   "noche": 0.7645
+  },
+  "vector-capital.png": {
+   "tinta": 1802,
+   "claro": 0.8851,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "ventisqueros.png": {
+   "tinta": 2947,
+   "claro": 0.8439,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "veramonte.png": {
+   "tinta": 2413,
+   "claro": 0.9287,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "vida-camara.png": {
+   "tinta": 11751,
+   "claro": 0.9081,
+   "oscuro": 0.8408,
+   "blanco": 0.0,
+   "noche": 0.8551
+  },
+  "vidaintegra.png": {
+   "tinta": 3294,
+   "claro": 0.8986,
+   "oscuro": 0.2113,
+   "blanco": 0.0,
+   "noche": 0.2262
+  },
+  "vina-san-pedro.png": {
+   "tinta": 12005,
+   "claro": 0.3524,
+   "oscuro": 0.8377,
+   "blanco": 0.0037,
+   "noche": 0.8429
+  },
+  "vina-tarapaca.png": {
+   "tinta": 2250,
+   "claro": 0.8262,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "vina-vik.png": {
+   "tinta": 12940,
+   "claro": 0.9577,
+   "oscuro": 0.9134,
+   "blanco": 0.0,
+   "noche": 0.9341
+  },
+  "vinos-de-chile.png": {
+   "tinta": 6542,
+   "claro": 0.8591,
+   "oscuro": 0.1773,
+   "blanco": 0.0121,
+   "noche": 0.1906
+  },
+  "virgin-mobile.png": {
+   "tinta": 15745,
+   "claro": 0.8369,
+   "oscuro": 0.6394,
+   "blanco": 0.1212,
+   "noche": 0.7212
+  },
+  "visa-chile.png": {
+   "tinta": 8171,
+   "claro": 0.9715,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "vital.png": {
+   "tinta": 9088,
+   "claro": 0.9264,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0003
+  },
+  "viu-manent.png": {
+   "tinta": 7013,
+   "claro": 0.9192,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "volkswagen.png": {
+   "tinta": 5429,
+   "claro": 0.0,
+   "oscuro": 0.9298,
+   "blanco": 0.8001,
+   "noche": 0.9315
+  },
+  "volvo-chile.oscuro.png": {
+   "tinta": 34990,
+   "claro": 0.2632,
+   "oscuro": 0.9239,
+   "blanco": 0.435,
+   "noche": 0.9252
+  },
+  "volvo-chile.png": {
+   "tinta": 34990,
+   "claro": 0.3627,
+   "oscuro": 0.8414,
+   "blanco": 0.318,
+   "noche": 0.8515
+  },
+  "vtr.png": {
+   "tinta": 28101,
+   "claro": 0.8259,
+   "oscuro": 0.8776,
+   "blanco": 0.0002,
+   "noche": 0.8842
+  },
+  "w-santiago.png": {
+   "tinta": 566,
+   "claro": 0.8746,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "walmart.png": {
+   "tinta": 24965,
+   "claro": 0.9896,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "watts.png": {
+   "tinta": 50973,
+   "claro": 0.6358,
+   "oscuro": 0.9838,
+   "blanco": 0.337,
+   "noche": 0.9855
+  },
+  "wendys.png": {
+   "tinta": 32752,
+   "claro": 0.2808,
+   "oscuro": 0.8724,
+   "blanco": 0.6462,
+   "noche": 0.9126
+  },
+  "winter.png": {
+   "tinta": 1532,
+   "claro": 0.4621,
+   "oscuro": 0.874,
+   "blanco": 0.1351,
+   "noche": 0.8916
+  },
+  "wom.oscuro.png": {
+   "tinta": 56436,
+   "claro": 0.9841,
+   "oscuro": 0.982,
+   "blanco": 0.0,
+   "noche": 0.983
+  },
+  "wom.png": {
+   "tinta": 56436,
+   "claro": 0.9926,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "wpp.png": {
+   "tinta": 15528,
+   "claro": 0.9349,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "xepelin.png": {
+   "tinta": 8432,
+   "claro": 0.9472,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "yadran.png": {
+   "tinta": 3228,
+   "claro": 0.8913,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "youtopia.png": {
+   "tinta": 8630,
+   "claro": 0.9652,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "zara-chile.oscuro.png": {
+   "tinta": 34599,
+   "claro": 0.0,
+   "oscuro": 0.9927,
+   "blanco": 1.0,
+   "noche": 0.9922
+  },
+  "zara-chile.png": {
+   "tinta": 34599,
+   "claro": 0.981,
+   "oscuro": 0.0,
+   "blanco": 0.0,
+   "noche": 0.0
+  },
+  "zurich-chile.png": {
+   "tinta": 16926,
+   "claro": 0.981,
+   "oscuro": 0.925,
+   "blanco": 0.0,
+   "noche": 0.9316
+  }
+ },
+ "fijados": {
+  "acuenta.png": "claro",
+  "afp-capital.png": "claro",
+  "afp-cuprum.png": "claro",
+  "agrosuper.png": "claro",
+  "banco-falabella.png": "claro",
+  "colun.png": "claro",
+  "escondida.png": "claro",
+  "falabella.png": "claro",
+  "nestle-chile.png": "claro",
+  "paris.png": "claro",
+  "uandes.png": "claro",
+  "uc-christus.png": "claro",
+  "uc.png": "claro",
+  "udec.png": "claro",
+  "universidad-de-chile.png": "claro",
+  "usach.png": "claro"
+ }
+}

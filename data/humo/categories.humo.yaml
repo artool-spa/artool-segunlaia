@@ -1,0 +1,17 @@
+# Subconjunto para la EJECUCIÓN DE HUMO de la captura (no es universo de medición):
+# copia de la entrada de afp en data/categories.alpha.yaml. Se usa con
+# BRANDS_PATH/CATEGORIES_PATH (alpha_job). tests/test_humo_subconjunto.py exige que
+# siga siendo idéntica a la del universo.
+categories:
+- category_id: afp
+  name: AFP
+  tipo_consumo: afiliacion-obligatoria
+  sujeto: persona
+  verbo_consumo: afiliarme a
+  clausula_comparacion: Para alguien que debe elegir dónde afiliarse
+  regulador: la Superintendencia de Pensiones
+  phrase_plural_art: las principales AFP
+  phrase_singular_indef: una AFP
+  phrase_singular_def: la AFP
+  phrase_plural_simple: AFP
+  reactivos_omitidos: []

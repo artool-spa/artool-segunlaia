@@ -1,0 +1,127 @@
+{
+  "tableId": "juez_menciones",
+  "schema": {
+    "fields": [
+      {
+        "name": "veredicto_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Identidad de la fila: sha256(mencion_id|juez_version). juez_version esta ADENTRO del hash, asi que dos versiones del juez conviven en vez de pisarse — misma convencion que `menciones`."
+      },
+      {
+        "name": "mencion_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "FK a menciones.mencion_id. La mencion exacta que se juzgo, con su matcher_version adentro: un veredicto no se puede trasladar a otra version del matcher."
+      },
+      {
+        "name": "response_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "FK a raw_responses.response_id."
+      },
+      {
+        "name": "run_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "PREDICADO OBLIGATORIO en cualquier agregacion, junto con matcher_version y juez_version."
+      },
+      {
+        "name": "matcher_version",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "PREDICADO OBLIGATORIO. Denormalizado desde menciones para poder agregar sin el join."
+      },
+      {
+        "name": "brand_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Marca del universo Alpha que el matcher asigno a la mencion."
+      },
+      {
+        "name": "categoria_respuesta",
+        "type": "STRING",
+        "description": "category_id de la respuesta (raw_responses). Denormalizado para el analisis. OJO: el juez NO lo ve — se le oculta a proposito para que no acierte por atajo en vez de por el texto."
+      },
+      {
+        "name": "platform",
+        "type": "STRING",
+        "description": "Superficie que genero la respuesta. Esta aca para el chequeo de sesgo por superficie: gpt-6-luna es de la misma familia que chatgpt y copilot, y la tasa de aceptacion hay que leerla abierta por este campo."
+      },
+      {
+        "name": "mencion",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "La forma literal juzgada, tal cual en answer_text."
+      },
+      {
+        "name": "pos_char",
+        "type": "INTEGER",
+        "mode": "REQUIRED",
+        "description": "Offset 1-based de la aparicion juzgada sobre answer_text. Junto con `mencion` define el span exacto que vio el juez."
+      },
+      {
+        "name": "es_la_marca",
+        "type": "BOOLEAN",
+        "mode": "REQUIRED",
+        "description": "Pregunta (a): la aparicion se refiere a la marca de brand_id. Leer SIEMPRE junto con `confianza`: un false con confianza 'baja' no es lo mismo que uno con 'alta'."
+      },
+      {
+        "name": "confianza",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "'baja' | 'media' | 'alta', declarada por el juez."
+      },
+      {
+        "name": "modo",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Pregunta (b): 'afirmacion' = el texto habla DE la entidad; 'cita' = la invoca como fuente de un dato sobre otra cosa. Reemplaza al tramo «En las referencias» del scoring previsto, que NO existe en el corpus: 0 de 1.842 respuestas traen encabezado de Fuentes (medido el 2026-10-01 sobre el corpus de la vista `fuentes`; el corpus crece, así que la cifra envejece)."
+      },
+      {
+        "name": "juez_version",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "PREDICADO OBLIGATORIO. Formato compuesto '<juez>+p-<sha>': la segunda mitad es la huella del prompt exacto que produjo la fila."
+      },
+      {
+        "name": "modelo",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Alias del modelo que se pidio."
+      },
+      {
+        "name": "modelo_efectivo",
+        "type": "STRING",
+        "description": "Modelo que el proveedor dice haber corrido. Puede diferir del alias pedido: un proveedor reapunta un alias sin avisar."
+      },
+      {
+        "name": "prompt_sha",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "sha256 del prompt de sistema, 16 hex."
+      },
+      {
+        "name": "batch_id",
+        "type": "STRING",
+        "description": "Id del batch del proveedor que produjo la fila. NULL si la fila vino de una llamada sincronica (humo)."
+      },
+      {
+        "name": "etiqueta",
+        "type": "STRING",
+        "description": "Lote logico: 'smoke', 'piloto-<fecha>', etc."
+      },
+      {
+        "name": "creado_en",
+        "type": "TIMESTAMP",
+        "description": "Momento de la escritura."
+      }
+    ]
+  },
+  "clustering": {
+    "fields": [
+      "run_id",
+      "brand_id"
+    ]
+  }
+}

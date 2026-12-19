@@ -1,0 +1,143 @@
+{
+  "tableId": "extraccion_respuestas",
+  "description": "Una fila por respuesta y versión del extractor cualitativo",
+  "schema": {
+    "fields": [
+      {
+        "name": "response_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Respuesta de raw_responses"
+      },
+      {
+        "name": "run_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Corrida; filtrar siempre"
+      },
+      {
+        "name": "extractor_version",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Rótulo derivado del prompt, el esquema, las taxonomías, el modelo y los parámetros; filtrar siempre"
+      },
+      {
+        "name": "brand_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "De `raw_responses`"
+      },
+      {
+        "name": "platform",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "De `raw_responses`"
+      },
+      {
+        "name": "reactivo_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "De `raw_responses`"
+      },
+      {
+        "name": "registro",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "De `raw_responses`"
+      },
+      {
+        "name": "web_search",
+        "type": "BOOLEAN",
+        "mode": "REQUIRED",
+        "description": "De `raw_responses`: si la respuesta se obtuvo con búsqueda web"
+      },
+      {
+        "name": "estado",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "ok | invalida | rechazada | truncada | error"
+      },
+      {
+        "name": "modelo",
+        "type": "STRING",
+        "description": "Modelo que respondió"
+      },
+      {
+        "name": "lote_id",
+        "type": "STRING",
+        "description": "Id del batch de Anthropic"
+      },
+      {
+        "name": "salida_cruda",
+        "type": "STRING",
+        "description": "JSON tal como lo devolvió el modelo"
+      },
+      {
+        "name": "detalle_error",
+        "type": "STRING",
+        "description": "Motivo de invalida o error; ítems descartados"
+      },
+      {
+        "name": "tokens_entrada",
+        "type": "INTEGER",
+        "description": "Entrada sin caché"
+      },
+      {
+        "name": "tokens_cache_escritura",
+        "type": "INTEGER",
+        "description": "Entrada escrita en caché"
+      },
+      {
+        "name": "tokens_cache_lectura",
+        "type": "INTEGER",
+        "description": "Entrada leída de caché"
+      },
+      {
+        "name": "tokens_salida",
+        "type": "INTEGER",
+        "description": "Salida"
+      },
+      {
+        "name": "costo_usd",
+        "type": "FLOAT",
+        "description": "Tarifa batch con los tokens de esta fila"
+      },
+      {
+        "name": "n_items",
+        "type": "INTEGER",
+        "mode": "REQUIRED",
+        "description": "Filas escritas en extraccion_items"
+      },
+      {
+        "name": "n_items_descartados",
+        "type": "INTEGER",
+        "mode": "REQUIRED",
+        "description": "Ítems que violaban una regla de su sección"
+      },
+      {
+        "name": "n_citas_no_encontradas",
+        "type": "INTEGER",
+        "mode": "REQUIRED",
+        "description": "Ítems cuya cita no aparece en el texto"
+      },
+      {
+        "name": "con_fuente",
+        "type": "BOOLEAN",
+        "mode": "REQUIRED",
+        "description": "La respuesta tiene al menos una fila en la vista fuentes"
+      },
+      {
+        "name": "extraido_en",
+        "type": "TIMESTAMP",
+        "mode": "REQUIRED",
+        "description": "Cuándo se escribió"
+      }
+    ]
+  },
+  "clustering": {
+    "fields": [
+      "brand_id",
+      "reactivo_id"
+    ]
+  }
+}

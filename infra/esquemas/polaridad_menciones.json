@@ -1,0 +1,161 @@
+{
+  "tableId": "polaridad_menciones",
+  "schema": {
+    "fields": [
+      {
+        "name": "veredicto_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Identidad de la fila: sha256(ancla_id|juez_version). El juez esta ADENTRO del hash, asi que dos jueces conviven en vez de pisarse — sin eso el desacuerdo seria inmedible."
+      },
+      {
+        "name": "ancla_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "sha256(run_id|response_id|brand_id|pos_char). ES LA CLAVE ESTABLE: sobrevive a un repoblado de alias. NO usar mencion_id para colgar etiquetas — lleva matcher_version adentro y se regenera entero con cada version de alias."
+      },
+      {
+        "name": "run_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "PREDICADO OBLIGATORIO en toda agregacion, junto con politica_version y juez_version."
+      },
+      {
+        "name": "response_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "FK a raw_responses.response_id."
+      },
+      {
+        "name": "brand_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Marca del universo Alpha."
+      },
+      {
+        "name": "pos_char",
+        "type": "INTEGER",
+        "mode": "REQUIRED",
+        "description": "Offset 1-based de la aparicion sobre answer_text. Junto con response_id y brand_id forma el ancla."
+      },
+      {
+        "name": "mencion",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Forma literal con que se etiquetó. Si en un repoblado cambia para el MISMO ancla, la etiqueta se conserva y la fila se REPORTA para revision: no se descarta ni se acepta callando."
+      },
+      {
+        "name": "matcher_version",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Version de alias vigente cuando se etiquetó. Informativa: la etiqueta NO depende de ella."
+      },
+      {
+        "name": "reactivo_id",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "PREDICADO OBLIGATORIO. El desacuerdo se lee POR REACTIVO."
+      },
+      {
+        "name": "platform",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Superficie que genero la respuesta. Determina que jueces son elegibles (regla de familia) y es obligatoria para leer el sesgo de familia."
+      },
+      {
+        "name": "categoria",
+        "type": "STRING",
+        "description": "category_id de la respuesta. El juez SI la ve."
+      },
+      {
+        "name": "polaridad",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "'positivo' | 'neutral' | 'negativo' | 'mixto'. NUNCA NULL. 'pendiente' NO aparece aca: es un estado del CONSENSO, no de un juez. Ver la vista polaridad_consenso."
+      },
+      {
+        "name": "rol",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "'base' = juez de fuera de familia, entra al consenso. 'sonda' = cuarto juez, de la MISMA familia que la superficie, NO entra al consenso: existe solo para medir el sesgo de casa. Agregar sin filtrar por rol mezcla la medicion con su control."
+      },
+      {
+        "name": "regla_corte",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Lo que dijo la regla determinista para esta mencion: afirma_positivo | afirma_negativo | abstiene. Es VERIFICACION INDEPENDIENTE, no la etiqueta."
+      },
+      {
+        "name": "juez_version",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "PREDICADO OBLIGATORIO. 'pol-<modelo>@<pensamiento>-v1+p-<sha del prompt>'."
+      },
+      {
+        "name": "modelo",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Model ID pedido."
+      },
+      {
+        "name": "modelo_efectivo",
+        "type": "STRING",
+        "description": "Model ID que el proveedor dice haber corrido. Puede diferir del alias pedido."
+      },
+      {
+        "name": "familia_juez",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Familia del juez. Es lo que la regla de familia mira — NO el modelo: dos modelos del mismo proveedor son la misma familia."
+      },
+      {
+        "name": "politica_version",
+        "type": "STRING",
+        "mode": "NULLABLE",
+        "description": "INFORMATIVA, NO IDENTIDAD: la politica bajo la que se pidio este veredicto por primera vez. NO es predicado de agregacion y NO entra en veredicto_id. Un veredicto es funcion de (ancla, juez, prompt) y juez_version ya lleva las tres cosas adentro: con quien mas se reporte no cambia lo que el juez dijo. El conjunto de jueces es una LENTE DE LECTURA — ver la columna `jueces` de polaridad_consenso."
+      },
+      {
+        "name": "prompt_sha",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "sha256 del prompt de sistema, 16 hex."
+      },
+      {
+        "name": "corte_sha",
+        "type": "STRING",
+        "mode": "REQUIRED",
+        "description": "Huella del lexico y los patrones de la regla determinista."
+      },
+      {
+        "name": "batch_id",
+        "type": "STRING",
+        "description": "Id del batch del proveedor. NULL si la fila vino de una llamada sincronica (humo)."
+      },
+      {
+        "name": "etiqueta",
+        "type": "STRING",
+        "description": "Lote logico: 'humo', 'piloto-<fecha>', 'corpus-<fecha>'."
+      },
+      {
+        "name": "creado_en",
+        "type": "TIMESTAMP",
+        "mode": "REQUIRED",
+        "description": "Momento de la escritura. REQUIRED a proposito: las 416 filas del piloto de D52 entraron con este campo NULL porque era NULLABLE y nada se quejo."
+      },
+      {
+        "name": "no_es_la_marca",
+        "type": "BOOLEAN",
+        "mode": "NULLABLE",
+        "description": "Pregunta APARTE de la polaridad, no un quinto valor suyo: el juez dice que esta aparicion no nombra a la marca de brand_id sino otra cosa que comparte el nombre ('Banco Ripley' por Ripley, 'Grupo Copesa' por La Tercera). Las dos preguntas se responden siempre y son independientes: una mencion puede ser falso positivo Y estar rodeada de texto negativo. NULL solo en filas anteriores al 2026-10-03, escritas con el prompt que no preguntaba esto. ES UNA SOSPECHA, NO UNA RESOLUCION: no se aplica sola — ver la tabla polaridad_revision. Un no_es_la_marca CONFIRMADO elimina la mencion de toda formula, incluida la PRESENCIA, que esta publicada."
+      }
+    ]
+  },
+  "clustering": {
+    "fields": [
+      "run_id",
+      "reactivo_id",
+      "platform",
+      "brand_id"
+    ]
+  }
+}

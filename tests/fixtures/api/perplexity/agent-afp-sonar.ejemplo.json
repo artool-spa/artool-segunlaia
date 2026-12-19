@@ -1,0 +1,66 @@
+{
+  "_nota": "Respuesta de ejemplo escrita a mano para los tests; no es una respuesta de una IA. Conserva la forma del payload de la Agent API de Perplexity (POST /v1/agent).",
+  "id": "resp_ejemplo_perplexity_afp",
+  "object": "response",
+  "model": "perplexity/sonar",
+  "status": "completed",
+  "created_at": 1794980000,
+  "completed_at": 1794980004,
+  "output": [
+    {
+      "type": "search_results",
+      "queries": [
+        "principales AFP en Chile"
+      ],
+      "results": [
+        {
+          "id": 1,
+          "title": "Administradoras de fondos de pensiones vigentes",
+          "url": "https://www.spensiones.cl/portal/institucional/594/w3-channel.html",
+          "snippet": "Listado de las AFP que operan en el país.",
+          "source": "web"
+        },
+        {
+          "id": 2,
+          "title": "Cómo comparar AFP",
+          "url": "https://www.ejemplo.org/comparar-afp",
+          "snippet": "Qué mirar al comparar comisiones y rentabilidad.",
+          "source": "web"
+        }
+      ]
+    },
+    {
+      "type": "message",
+      "role": "assistant",
+      "status": "completed",
+      "id": "msg_ejemplo_afp",
+      "content": [
+        {
+          "type": "output_text",
+          "annotations": [],
+          "text": "En Chile hay varias AFP. Entre las que suelen nombrarse están **AFP Habitat**, **AFP Provida** y **AFP Modelo** [1].\n\nPara elegir conviene comparar la comisión y la rentabilidad de cada fondo [2]."
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "type": "web_search",
+      "user_location": {
+        "country": "CL"
+      }
+    }
+  ],
+  "usage": {
+    "input_tokens": 120,
+    "output_tokens": 45,
+    "total_tokens": 165,
+    "cost": {
+      "input_cost": 0.0001,
+      "output_cost": 0.0004,
+      "tool_calls_cost": 0.0025,
+      "total_cost": 0.003,
+      "currency": "USD"
+    }
+  }
+}

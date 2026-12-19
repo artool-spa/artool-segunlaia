@@ -1,0 +1,47 @@
+{
+  "_nota": "Respuesta de ejemplo escrita a mano para los tests; no es una respuesta de una IA. Conserva la forma del ítem del actor de Apify apify/perplexity-search-scraper.",
+  "text": "Los **principales bancos en Chile** suelen agruparse entre bancos privados y el banco estatal [1]. Entre los que se nombran con frecuencia están **Banco de Chile**, **Banco Santander Chile**, **BancoEstado** y **Bci** [1][2].\n\nPara elegir conviene comparar comisiones y requisitos [3][4].",
+  "sources": [
+    {
+      "title": "Bancos supervisados | CMF",
+      "url": "https://www.cmfchile.cl/portal/principal/613/w3-channel.html",
+      "snippet": "Listado de los bancos que supervisa la CMF.",
+      "date": "2026-01-15",
+      "lastUpdated": "2026-01-20",
+      "source": "web"
+    },
+    {
+      "title": "Cómo elegir un banco",
+      "url": "https://www.ejemplo.org/elegir-banco",
+      "snippet": "Qué mirar al comparar cuentas y comisiones.",
+      "date": "2026-01-15",
+      "lastUpdated": "2026-01-20",
+      "source": "web"
+    },
+    {
+      "title": "Glosario financiero",
+      "url": "https://www.ejemplo.org/glosario",
+      "snippet": "Términos bancarios frecuentes.",
+      "date": "2026-01-15",
+      "lastUpdated": "2026-01-20",
+      "source": "web"
+    },
+    {
+      "title": "Preguntas frecuentes sobre cuentas",
+      "url": "https://www.ejemplo.org/cuentas",
+      "snippet": "Requisitos habituales para abrir una cuenta.",
+      "date": "2026-01-15",
+      "lastUpdated": "2026-01-20",
+      "source": "web"
+    }
+  ],
+  "citationUrls": [
+    "https://www.cmfchile.cl/portal/principal/613/w3-channel.html",
+    "https://www.ejemplo.org/elegir-banco",
+    "https://www.ejemplo.org/glosario",
+    "https://www.ejemplo.org/cuentas"
+  ],
+  "relatedQuestions": [],
+  "images": [],
+  "query": "¿Cuáles son los principales bancos en Chile?"
+}

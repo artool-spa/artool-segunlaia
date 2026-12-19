@@ -1,0 +1,192 @@
+{
+  "tableId": "raw_responses",
+  "schema": {
+    "fields": [
+      {
+        "name": "response_id",
+        "type": "STRING",
+        "mode": "REQUIRED"
+      },
+      {
+        "name": "run_id",
+        "type": "STRING",
+        "mode": "REQUIRED"
+      },
+      {
+        "name": "captured_at",
+        "type": "TIMESTAMP",
+        "mode": "REQUIRED"
+      },
+      {
+        "name": "method",
+        "type": "STRING",
+        "mode": "REQUIRED"
+      },
+      {
+        "name": "platform",
+        "type": "STRING",
+        "mode": "REQUIRED"
+      },
+      {
+        "name": "platform_detail",
+        "type": "STRING",
+        "mode": "REQUIRED"
+      },
+      {
+        "name": "locale",
+        "type": "STRING",
+        "mode": "REQUIRED"
+      },
+      {
+        "name": "level",
+        "type": "STRING",
+        "mode": "REQUIRED"
+      },
+      {
+        "name": "brand_id",
+        "type": "STRING",
+        "mode": "NULLABLE"
+      },
+      {
+        "name": "category_id",
+        "type": "STRING",
+        "mode": "NULLABLE"
+      },
+      {
+        "name": "prompt_id",
+        "type": "STRING",
+        "mode": "REQUIRED"
+      },
+      {
+        "name": "prompt_text",
+        "type": "STRING",
+        "mode": "REQUIRED"
+      },
+      {
+        "name": "run_index",
+        "type": "INTEGER",
+        "mode": "REQUIRED"
+      },
+      {
+        "name": "answer_text",
+        "type": "STRING",
+        "mode": "REQUIRED"
+      },
+      {
+        "name": "sources",
+        "type": "RECORD",
+        "mode": "REPEATED",
+        "fields": [
+          {
+            "name": "title",
+            "type": "STRING",
+            "mode": "NULLABLE"
+          },
+          {
+            "name": "url",
+            "type": "STRING",
+            "mode": "NULLABLE"
+          },
+          {
+            "name": "domain",
+            "type": "STRING",
+            "mode": "NULLABLE"
+          },
+          {
+            "name": "position",
+            "type": "INTEGER",
+            "mode": "NULLABLE"
+          }
+        ]
+      },
+      {
+        "name": "query_fan_out",
+        "type": "STRING",
+        "mode": "REPEATED"
+      },
+      {
+        "name": "status",
+        "type": "STRING",
+        "mode": "REQUIRED"
+      },
+      {
+        "name": "error_message",
+        "type": "STRING",
+        "mode": "NULLABLE"
+      },
+      {
+        "name": "provider_run_id",
+        "type": "STRING",
+        "mode": "NULLABLE"
+      },
+      {
+        "name": "latency_ms",
+        "type": "INTEGER",
+        "mode": "NULLABLE"
+      },
+      {
+        "name": "raw_item",
+        "type": "STRING",
+        "mode": "NULLABLE"
+      },
+      {
+        "name": "arm",
+        "type": "STRING"
+      },
+      {
+        "name": "audience",
+        "type": "STRING"
+      },
+      {
+        "name": "induction_mode",
+        "type": "STRING"
+      },
+      {
+        "name": "preamble_id",
+        "type": "STRING"
+      },
+      {
+        "name": "turn_count",
+        "type": "INTEGER"
+      },
+      {
+        "name": "turn_index",
+        "type": "INTEGER"
+      },
+      {
+        "name": "conversation_id",
+        "type": "STRING"
+      },
+      {
+        "name": "variant_of",
+        "type": "STRING"
+      },
+      {
+        "name": "reactivo_id",
+        "type": "STRING"
+      },
+      {
+        "name": "dimension",
+        "type": "INTEGER"
+      },
+      {
+        "name": "registro",
+        "type": "STRING"
+      },
+      {
+        "name": "web_search",
+        "type": "BOOLEAN"
+      }
+    ]
+  },
+  "timePartitioning": {
+    "type": "DAY",
+    "field": "captured_at"
+  },
+  "clustering": {
+    "fields": [
+      "platform",
+      "brand_id"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "tableId": "urls_resueltas",
+  "description": "Destino final de las URLs redirectoras de grounding. Los redirectores de Gemini son efimeros: esta tabla los resuelve antes de que caduquen. Se une a raw_responses por url_redirectora.",
+  "schema": {
+    "fields": [
+      {
+        "name": "url_redirectora",
+        "type": "STRING",
+        "mode": "REQUIRED"
+      },
+      {
+        "name": "url_final",
+        "type": "STRING"
+      },
+      {
+        "name": "estado",
+        "type": "STRING",
+        "mode": "REQUIRED"
+      },
+      {
+        "name": "resuelto_en",
+        "type": "TIMESTAMP",
+        "mode": "REQUIRED"
+      }
+    ]
+  }
+}

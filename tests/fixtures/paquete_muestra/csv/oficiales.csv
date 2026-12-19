@@ -1,0 +1,5 @@
+brand_id,tipo,clave
+alfa-ficticia,red,red-ficticia:alfa
+alfa-ficticia,sitio,alfa-ficticia.example
+beta-ficticia,sitio,beta-ficticia.example
+omega-ficticia,sitio,omega-ficticia.example

@@ -1,0 +1,133 @@
+{
+  "tableId": "feedback_panel",
+  "description": "El buzón del panel · Feedback del panel. Solo-append, lo escribe segunlaia/api/panel/feedback.py. El autor, la corrida, el matcher, el escenario y la marca los DERIVA el servidor: nada de eso se acepta del cliente. `imagen_objeto` apunta a gs://mi-proyecto-feedback.",
+  "schema": {
+    "fields": [
+      {
+        "name": "feedback_id",
+        "type": "STRING",
+        "mode": "REQUIRED"
+      },
+      {
+        "name": "creado_at",
+        "type": "TIMESTAMP",
+        "mode": "REQUIRED"
+      },
+      {
+        "name": "tipo",
+        "type": "STRING",
+        "mode": "REQUIRED"
+      },
+      {
+        "name": "comentario",
+        "type": "STRING",
+        "mode": "REQUIRED"
+      },
+      {
+        "name": "cita",
+        "type": "STRING",
+        "mode": "NULLABLE"
+      },
+      {
+        "name": "ruta",
+        "type": "STRING",
+        "mode": "REQUIRED"
+      },
+      {
+        "name": "ruta_reconocida",
+        "type": "BOOLEAN",
+        "mode": "REQUIRED"
+      },
+      {
+        "name": "vista",
+        "type": "STRING",
+        "mode": "NULLABLE"
+      },
+      {
+        "name": "brand_id",
+        "type": "STRING",
+        "mode": "NULLABLE"
+      },
+      {
+        "name": "category_id",
+        "type": "STRING",
+        "mode": "NULLABLE"
+      },
+      {
+        "name": "plataforma",
+        "type": "STRING",
+        "mode": "NULLABLE"
+      },
+      {
+        "name": "autor_email",
+        "type": "STRING",
+        "mode": "REQUIRED"
+      },
+      {
+        "name": "autor_es_invitado",
+        "type": "BOOLEAN",
+        "mode": "REQUIRED"
+      },
+      {
+        "name": "run_id",
+        "type": "STRING",
+        "mode": "NULLABLE"
+      },
+      {
+        "name": "matcher_version",
+        "type": "STRING",
+        "mode": "NULLABLE"
+      },
+      {
+        "name": "escenario_pesos",
+        "type": "STRING",
+        "mode": "NULLABLE"
+      },
+      {
+        "name": "viewport",
+        "type": "STRING",
+        "mode": "NULLABLE"
+      },
+      {
+        "name": "user_agent",
+        "type": "STRING",
+        "mode": "NULLABLE"
+      },
+      {
+        "name": "imagen_objeto",
+        "type": "STRING",
+        "mode": "NULLABLE"
+      },
+      {
+        "name": "imagen_bytes",
+        "type": "INTEGER",
+        "mode": "NULLABLE"
+      },
+      {
+        "name": "imagen_fallo",
+        "type": "STRING",
+        "mode": "NULLABLE"
+      },
+      {
+        "name": "ancla_id",
+        "type": "STRING",
+        "description": "sha256(run_id|response_id|brand_id|pos_char). La clave de la mencion que SOBREVIVE a un repoblado del matcher; mencion_id no, porque lleva matcher_version adentro. Nula cuando el reporte no es sobre una mencion."
+      },
+      {
+        "name": "ancla_fallo",
+        "type": "STRING",
+        "description": "Por que no se pudo calcular el ancla cuando el reporte SI era sobre una mencion. Distingue «no era sobre una mencion» (ancla_id y ancla_fallo nulos) de «era y no se pudo confirmar cual» (ancla_fallo con motivo)."
+      }
+    ]
+  },
+  "timePartitioning": {
+    "type": "DAY",
+    "field": "creado_at"
+  },
+  "clustering": {
+    "fields": [
+      "tipo",
+      "autor_es_invitado"
+    ]
+  }
+}

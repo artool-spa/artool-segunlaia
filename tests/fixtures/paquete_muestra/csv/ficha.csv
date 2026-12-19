@@ -1,0 +1,26 @@
+brand_id,origen,campo,plataforma,valor
+alfa-ficticia,matriz,fundacion,chatgpt,1990
+alfa-ficticia,matriz,fundacion,claude,1990
+alfa-ficticia,matriz,fundacion,gemini,1990
+alfa-ficticia,matriz,fundacion,google_ai_mode,1990
+alfa-ficticia,matriz,controlador,chatgpt,Grupo Ficticio Omega
+alfa-ficticia,matriz,controlador,claude,Grupo Ficticio Omega
+alfa-ficticia,matriz,controlador,gemini,Grupo Ficticio Omega
+alfa-ficticia,matriz,controlador,google_ai_mode,Grupo Ficticio Omega
+alfa-ficticia,matriz,gerente_general,chatgpt,Persona Ficticia Uno
+alfa-ficticia,matriz,gerente_general,claude,Persona Ficticia Uno
+alfa-ficticia,matriz,gerente_general,gemini,Persona Ficticia Uno
+alfa-ficticia,matriz,gerente_general,google_ai_mode,Persona Ficticia Uno
+alfa-ficticia,matriz,sitio_web,chatgpt,alfa-ficticia.example
+alfa-ficticia,matriz,sitio_web,claude,alfa-ficticia.example
+alfa-ficticia,matriz,sitio_web,gemini,alfa-ficticia.example
+alfa-ficticia,matriz,sitio_web,google_ai_mode,alfa-ficticia.example
+alfa-ficticia,canal,sitio_web,chatgpt,alfa-ficticia.example
+alfa-ficticia,canal,otro_canal,chatgpt,Aplicación móvil
+alfa-ficticia,canal,sitio_web,claude,alfa-ficticia.example
+alfa-ficticia,canal,otro_canal,claude,Aplicación móvil
+alfa-ficticia,canal,sitio_web,gemini,alfa-ficticia.example
+alfa-ficticia,canal,otro_canal,gemini,Aplicación móvil
+alfa-ficticia,canal,sitio_web,google_ai_mode,alfa-ficticia.example
+alfa-ficticia,canal,otro_canal,google_ai_mode,Aplicación móvil
+beta-ficticia,matriz,fundacion,gemini,2005

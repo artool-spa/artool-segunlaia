@@ -1,0 +1,199 @@
+{
+ "_": "URL de imágenes que se miraron y no son el logo de la marca. descargar_catalogo.py no las descarga ni las propone otra vez. Se agregan a mano, después de mirar la imagen: por marca, una lista de {url, motivo}.",
+ "marcas": {
+  "aramco-chile": [
+   {
+    "url": "https://www.esmax.cl/wp-content/uploads/logo-esmax-color-horizontal.svg",
+    "motivo": "logo de Esmax, la marca anterior de la red en Chile; la ficha es de Aramco"
+   }
+  ],
+  "acuenta": [
+   {
+    "url": "https://corporate.walmart.com/content/dam/corporate/site-images/footer-logos/Walmart-International-Text-Logo-Black.png",
+    "motivo": "logo de Walmart International (matriz), no de aCuenta"
+   },
+   {
+    "url": "https://corporate.walmart.com/content/dam/corporate/site-images/footer-logos/Walmart-US-Text-Logo-Black.png",
+    "motivo": "logo de Walmart U.S. (matriz), no de aCuenta"
+   },
+   {
+    "url": "https://corporate.walmart.com/content/dam/corporate/site-images/WMT-Wordmark-New-Small-Black_RGB.svg",
+    "motivo": "logo de Walmart (matriz), no de aCuenta"
+   }
+  ],
+  "aguas-andinas": [
+   {
+    "url": "https://www.aguasandinasinversionistas.cl/documents/d/inversionistas/logo-biogenera?imagePreview=1",
+    "motivo": "logo de Biogenera, filial"
+   },
+   {
+    "url": "https://www.aguasandinasinversionistas.cl/documents/d/inversionistas/logo-aguas-cordillera?imagePreview=1",
+    "motivo": "logo de Aguas Cordillera, otra empresa del grupo"
+   }
+  ],
+  "aguas-cordillera": [
+   {
+    "url": "https://grupoaguas.ines.cl/v2/images/default/logo_ines.svg",
+    "motivo": "logo de Ines, la plataforma de atención, no de Aguas Cordillera"
+   }
+  ],
+  "aguas-manquehue": [
+   {
+    "url": "https://grupoaguas.ines.cl/v2/images/default/logo_ines.svg",
+    "motivo": "logo de Ines, la plataforma de atención, no de Aguas Manquehue"
+   }
+  ],
+  "bice": [
+   {
+    "url": "https://bice.modyocdn.com/uploads/9d3aff29-4382-421c-a5ca-57c27f5ba067/original/Logo-entrepensionados.svg",
+    "motivo": "logo de un programa, no de BICE"
+   }
+  ],
+  "british-airways": [
+   {
+    "url": "https://www.iairgroup.com/media/winduxbh/newlogo.svg",
+    "motivo": "logo de IAG (grupo), no de British Airways"
+   },
+   {
+    "url": "https://www.iairgroup.com/media/u1hp3ndi/iag_logo_black.svg",
+    "motivo": "logo de IAG (grupo), no de British Airways"
+   }
+  ],
+  "central-mayorista": [
+   {
+    "url": "https://corporate.walmart.com/content/dam/corporate/images/newsroom/2026/11/kalyan-krishnamurthy/Flipkart_logo_lead_card.webp",
+    "motivo": "logo de Flipkart, otra empresa"
+   },
+   {
+    "url": "https://corporate.walmart.com/content/dam/corporate/site-images/footer-logos/Walmart-US-Text-Logo-Black.png",
+    "motivo": "logo de Walmart U.S. (matriz), no de Central Mayorista"
+   },
+   {
+    "url": "https://corporate.walmart.com/content/dam/corporate/site-images/footer-logos/Walmart-International-Text-Logo-Black.png",
+    "motivo": "logo de Walmart International (matriz), no de Central Mayorista"
+   }
+  ],
+  "clinica-sanatorio-aleman": [
+   {
+    "url": "https://www.sanatorioaleman.cl/csa/site/artic/20231213/imag/foto_0000000120231213112057/logo-acreditado.png",
+    "motivo": "sello de acreditación, no es el logo"
+   }
+  ],
+  "cmp": [
+   {
+    "url": "https://www.cap.cl/app/uploads/2026/10/LOGOTIPO-PLL-INVERTIDO-NARANJO-2.png",
+    "motivo": "logo de Puerto Las Losas, otra empresa del grupo"
+   },
+   {
+    "url": "https://www.cap.cl/app/uploads/2025/11/Logo-1.png",
+    "motivo": "logo de Aguas CAP, otra empresa del grupo"
+   }
+  ],
+  "collahuasi": [
+   {
+    "url": "https://www.fundacioncollahuasi.cl/cms/wp-content/themes/fec-wireframe/assets/logo_footer.png",
+    "motivo": "logo de Fundación Collahuasi, no de la minera"
+   },
+   {
+    "url": "https://www.fundacioncollahuasi.cl/cms/wp-content/themes/fec-wireframe/assets/logo_header.png",
+    "motivo": "logo de Fundación Collahuasi, no de la minera"
+   }
+  ],
+  "consorcio-seguros": [
+   {
+    "url": "https://consorcio.cdn.modyo.com/uploads/ca683cd0-8f71-42ab-8a3b-9816db4fbfdf/original/image_76.webp",
+    "motivo": "logo de otra marca que aparece en el sitio"
+   }
+  ],
+  "escondida": [
+   {
+    "url": "https://fme.cl/wp-content/uploads/2024/11/Logo-Somos-home.webp",
+    "motivo": "logo de un programa de la fundación de la minera"
+   },
+   {
+    "url": "https://fme.cl/wp-content/uploads/2024/11/Logo-C_C3_B3digo-Futuro-Web.webp",
+    "motivo": "logo de un programa de la fundación de la minera"
+   },
+   {
+    "url": "https://fme.cl/wp-content/uploads/2024/11/LogoInfancia-Digital-300x225-1-e1738160242977.webp",
+    "motivo": "logo de un programa de la fundación de la minera"
+   }
+  ],
+  "hospital-del-trabajador": [
+   {
+    "url": "https://hospitaldeltrabajador.cl/ResourcePackages/HospitalDelTrabajador/assets/dist/images/logo-inclusivo.svg",
+    "motivo": "sello Chile Inclusivo, no es el logo"
+   },
+   {
+    "url": "https://hospitaldeltrabajador.cl/images/librariesprovider4/default-album/logo-dark.svg?sfvrsn=925a902_2",
+    "motivo": "logo combinado con ACHS, no el del hospital solo"
+   }
+  ],
+  "iberia": [
+   {
+    "url": "https://www.iairgroup.com/media/winduxbh/newlogo.svg",
+    "motivo": "logo de IAG (grupo), no de Iberia"
+   },
+   {
+    "url": "https://www.iairgroup.com/media/u1hp3ndi/iag_logo_black.svg",
+    "motivo": "logo de IAG (grupo), no de Iberia"
+   }
+  ],
+  "isapre-banmedica": [
+   {
+    "url": "https://www.tuplanbanmedica.cl/wp-content/uploads/2022/10/logo-clinica-davila-1.jpg",
+    "motivo": "logo de Clínica Dávila, otra empresa del grupo"
+   }
+  ],
+  "maicao": [
+   {
+    "url": "https://www.femsa.com/wp-content/uploads/2026/12/FEMSA_RGB.png",
+    "motivo": "logo de FEMSA (matriz), no de Maicao"
+   },
+   {
+    "url": "https://www.femsa.com/wp-content/uploads/2019/07/femsa.png",
+    "motivo": "logo de FEMSA (matriz), no de Maicao"
+   }
+  ],
+  "mundo": [
+   {
+    "url": "https://www.mundotelecomunicaciones.cl/wp-content/uploads/2025/11/procalidad-logo.svg",
+    "motivo": "logo de Procalidad (premio), no de Mundo"
+   }
+  ],
+  "novandino": [
+   {
+    "url": "https://novandino.com/wp-content/uploads/2025/10/Logo-ISO-14001.svg",
+    "motivo": "sello ISO 14001, no es el logo"
+   }
+  ],
+  "southbridge": [
+   {
+    "url": "https://www.southbridge.cl/assets/ibg-logo.png",
+    "motivo": "logo de IBG Global (grupo), no de Southbridge"
+   }
+  ],
+  "sura-chile": [
+   {
+    "url": "https://seguros.sura.cl/docs/default-source/banners-landings-abril-26/logo-empresas-sura-2026.svg",
+    "motivo": "ilustración de un banner, no es el logo"
+   }
+  ],
+  "suralis": [
+   {
+    "url": "https://suralis.cl/_astro/logoandes.CEW1vrKj_Z1bLqTz.webp",
+    "motivo": "logo de Andess (gremio), no de Suralis"
+   }
+  ],
+  "virgin-mobile": [
+   {
+    "url": "https://www.virginmobile.cl/sites/all/themes/virgin2017/assets/images/svg/logo_webpay_plus.svg",
+    "motivo": "logo de Webpay, el medio de pago"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Virgin_Media.svg",
+    "motivo": "logo de Virgin Media, otra empresa"
+   }
+  ]
+ }
+}

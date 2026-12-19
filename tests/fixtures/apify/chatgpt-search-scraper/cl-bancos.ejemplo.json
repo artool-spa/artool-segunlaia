@@ -1,0 +1,21 @@
+{
+  "_nota": "Respuesta de ejemplo escrita a mano para los tests; no es una respuesta de una IA. Conserva la forma del ítem del actor de Apify apify/chatgpt-search-scraper.",
+  "text": "*   Entre los bancos que suelen nombrarse en Chile están **Banco de Chile**, **Banco Santander Chile**, **BancoEstado** y **Bci**.\n*   La Comisión para el Mercado Financiero (CMF) publica información periódica sobre los bancos que supervisa.\n\nSi buscas un banco para abrir una cuenta, conviene comparar comisiones, canales de atención y requisitos.",
+  "queryFanOut": [],
+  "widgets": [],
+  "sources": [
+    {
+      "id": "1",
+      "title": "Información financiera de bancos",
+      "url": "https://www.cmfchile.cl/portal/estadisticas/617/w3-channel.html?utm_source=chatgpt.com",
+      "section": "citations"
+    },
+    {
+      "id": "2",
+      "title": "Cómo elegir un banco",
+      "url": "https://www.ejemplo.org/elegir-banco?utm_source=chatgpt.com",
+      "section": "citations"
+    }
+  ],
+  "query": "¿Cuáles son los principales bancos en Chile?"
+}

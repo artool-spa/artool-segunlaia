@@ -1,0 +1,29 @@
+{
+  "_nota": "Respuesta de ejemplo escrita a mano para los tests; no es una respuesta de una IA. Conserva la forma del ítem del actor de Apify apify/perplexity-search-scraper.",
+  "text": "Depende de lo que priorices: **precio**, **cercanía** o **variedad** [1]. Si estás en Chile, entre las cadenas que suelen nombrarse están Líder, Jumbo, Santa Isabel, Tottus y Unimarc.\n\nPlanificar la compra de la semana ayuda a elegir mejor [2].",
+  "sources": [
+    {
+      "title": "Cómo comparar supermercados",
+      "url": "https://www.ejemplo.org/comparar-supermercados",
+      "snippet": "Precio, cercanía y variedad son los criterios más comunes.",
+      "date": "2026-01-15",
+      "lastUpdated": "2026-01-20",
+      "source": "web"
+    },
+    {
+      "title": "Guía de compras del hogar",
+      "url": "https://www.ejemplo.org/guia-compras",
+      "snippet": "Consejos para planificar las compras de la semana.",
+      "date": "2026-01-15",
+      "lastUpdated": "2026-01-20",
+      "source": "web"
+    }
+  ],
+  "citationUrls": [
+    "https://www.ejemplo.org/comparar-supermercados",
+    "https://www.ejemplo.org/guia-compras"
+  ],
+  "relatedQuestions": [],
+  "images": [],
+  "query": "¿Qué supermercados me recomiendas?"
+}

@@ -1,0 +1,167 @@
+{
+ "conteo_confiabilidad": {
+  "alfa-ficticia|rubro-ficticio": {
+   "a_favor": 9,
+   "en_contra": 1,
+   "mixtas": 2,
+   "neutras": 3,
+   "pendientes": 0
+  },
+  "beta-ficticia|rubro-ficticio": {
+   "a_favor": 2,
+   "en_contra": 5,
+   "mixtas": 1,
+   "neutras": 4,
+   "pendientes": 1
+  }
+ },
+ "puntajes": [
+  {
+   "brand_id": "alfa-ficticia",
+   "calculado_at": "2026-01-15T12:00:00+00:00",
+   "categoria_marcas": 2,
+   "category_id": "rubro-ficticio",
+   "dimension": "confiabilidad",
+   "dimensiones_del_indice": 7,
+   "empatada_con": [],
+   "nombre": "Alfa Ficticia",
+   "percentil_en_categoria": 75.0,
+   "posicion_categoria": 1,
+   "presencia": 50.0,
+   "prominencia": 80.0,
+   "puntaje": 40.0,
+   "respuestas": 36
+  },
+  {
+   "brand_id": "beta-ficticia",
+   "calculado_at": "2026-01-15T12:00:00+00:00",
+   "categoria_marcas": 2,
+   "category_id": "rubro-ficticio",
+   "dimension": "confiabilidad",
+   "dimensiones_del_indice": 7,
+   "empatada_con": [],
+   "nombre": "Beta Ficticia",
+   "percentil_en_categoria": 25.0,
+   "posicion_categoria": 2,
+   "presencia": 50.0,
+   "prominencia": -25.0,
+   "puntaje": -12.5,
+   "respuestas": 36
+  }
+ ],
+ "sin_menciones": [],
+ "superficies": {
+  "alfa-ficticia|rubro-ficticio": [
+   {
+    "peso": 0.3,
+    "peso_es_juicio": false,
+    "plataforma": "chatgpt",
+    "presencia": 45.0,
+    "prominencia": 40.0,
+    "puntaje": 40.0,
+    "respuestas": 6
+   },
+   {
+    "peso": 0.2,
+    "peso_es_juicio": false,
+    "plataforma": "google_ai_mode",
+    "presencia": 33.0,
+    "prominencia": 28.0,
+    "puntaje": 28.0,
+    "respuestas": 6
+   },
+   {
+    "peso": 0.15,
+    "peso_es_juicio": false,
+    "plataforma": "copilot",
+    "presencia": 25.0,
+    "prominencia": 20.0,
+    "puntaje": 20.0,
+    "respuestas": 6
+   },
+   {
+    "peso": 0.15,
+    "peso_es_juicio": false,
+    "plataforma": "gemini",
+    "presencia": 37.0,
+    "prominencia": 32.0,
+    "puntaje": 32.0,
+    "respuestas": 6
+   },
+   {
+    "peso": 0.1,
+    "peso_es_juicio": false,
+    "plataforma": "claude",
+    "presencia": 41.0,
+    "prominencia": 36.0,
+    "puntaje": 36.0,
+    "respuestas": 6
+   },
+   {
+    "peso": 0.1,
+    "peso_es_juicio": false,
+    "plataforma": "perplexity",
+    "presencia": 29.0,
+    "prominencia": 24.0,
+    "puntaje": 24.0,
+    "respuestas": 6
+   }
+  ],
+  "beta-ficticia|rubro-ficticio": [
+   {
+    "peso": 0.3,
+    "peso_es_juicio": false,
+    "plataforma": "chatgpt",
+    "presencia": 17.5,
+    "prominencia": 12.5,
+    "puntaje": -12.5,
+    "respuestas": 6
+   },
+   {
+    "peso": 0.2,
+    "peso_es_juicio": false,
+    "plataforma": "google_ai_mode",
+    "presencia": 13.75,
+    "prominencia": 8.75,
+    "puntaje": -8.75,
+    "respuestas": 6
+   },
+   {
+    "peso": 0.15,
+    "peso_es_juicio": false,
+    "plataforma": "copilot",
+    "presencia": null,
+    "prominencia": null,
+    "puntaje": null,
+    "respuestas": 6
+   },
+   {
+    "peso": 0.15,
+    "peso_es_juicio": false,
+    "plataforma": "gemini",
+    "presencia": 15.0,
+    "prominencia": 10.0,
+    "puntaje": -10.0,
+    "respuestas": 6
+   },
+   {
+    "peso": 0.1,
+    "peso_es_juicio": false,
+    "plataforma": "claude",
+    "presencia": 16.25,
+    "prominencia": 11.25,
+    "puntaje": -11.25,
+    "respuestas": 6
+   },
+   {
+    "peso": 0.1,
+    "peso_es_juicio": false,
+    "plataforma": "perplexity",
+    "presencia": 12.5,
+    "prominencia": 7.5,
+    "puntaje": -7.5,
+    "respuestas": 6
+   }
+  ]
+ }
+}

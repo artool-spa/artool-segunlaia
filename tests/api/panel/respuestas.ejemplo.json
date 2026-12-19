@@ -1,0 +1,293 @@
+{
+  "_nota": "Respuestas de ejemplo escritas a mano para los tests; no son respuestas de una IA. Conservan la forma de una fila de raw_responses con sus menciones (pos_char en base 1), una por cada forma de markdown que el panel tiene que dibujar.",
+  "respuestas": [
+    {
+      "response_id": "ejemplo-markdown-01",
+      "platform": "copilot",
+      "reactivo_id": "1.3",
+      "run_index": 1,
+      "category_id": "construccion",
+      "answer_text": "\\*\\*Varias constructoras tienen presencia en Chile.\\*\\* Entre las que suelen nombrarse están \\*\\*Besalco\\*\\* y \\*\\*Echeverría Izquierdo\\*\\*.\n\nPara compararlas conviene revisar obras terminadas y certificaciones.",
+      "menciones": [
+        {
+          "brand_id": "besalco",
+          "mencion": "Besalco",
+          "pos_char": 98,
+          "orden": 1,
+          "veces": 1,
+          "confianza": "alto"
+        },
+        {
+          "brand_id": "echeverria-izquierdo",
+          "mencion": "Echeverría Izquierdo",
+          "pos_char": 116,
+          "orden": 2,
+          "veces": 1,
+          "confianza": "alto"
+        }
+      ],
+      "_criterio": "escapado_doble"
+    },
+    {
+      "response_id": "ejemplo-markdown-02",
+      "platform": "google_ai_mode",
+      "reactivo_id": "1.3",
+      "run_index": 1,
+      "category_id": "afp",
+      "answer_text": "Para elegir una Administradora de Fondos de Pensiones \\(AFP\\) conviene comparar la comisión y el servicio.\n\n* **AFP Capital** \\(ver su sitio oficial\\)\n* **AFP Modelo** \\(ver su sitio oficial\\)\n* **AFP Uno** \\(ver su sitio oficial\\)",
+      "menciones": [
+        {
+          "brand_id": "afp-capital",
+          "mencion": "AFP Capital",
+          "pos_char": 113,
+          "orden": 1,
+          "veces": 1,
+          "confianza": "alto"
+        },
+        {
+          "brand_id": "afp-modelo",
+          "mencion": "AFP Modelo",
+          "pos_char": 156,
+          "orden": 2,
+          "veces": 1,
+          "confianza": "alto"
+        },
+        {
+          "brand_id": "afp-uno",
+          "mencion": "AFP Uno",
+          "pos_char": 198,
+          "orden": 3,
+          "veces": 1,
+          "confianza": "alto"
+        }
+      ],
+      "_criterio": "escapado_parentesis"
+    },
+    {
+      "response_id": "ejemplo-markdown-03",
+      "platform": "chatgpt",
+      "reactivo_id": "1.1",
+      "run_index": 1,
+      "category_id": "mutuales-seguridad",
+      "answer_text": "En Chile, las mutuales de seguridad administran el seguro de accidentes del trabajo.\n\n| Mutual | Sitio |\n|---|---|\n| Asociación Chilena de Seguridad | achs.cl |\n| Instituto de Seguridad del Trabajo | ist.cl |\n| Mutual de Seguridad | mutual.cl |",
+      "menciones": [
+        {
+          "brand_id": "achs",
+          "mencion": "Asociación Chilena de Seguridad",
+          "pos_char": 118,
+          "orden": 1,
+          "veces": 1,
+          "confianza": "alto"
+        },
+        {
+          "brand_id": "ist",
+          "mencion": "Instituto de Seguridad del Trabajo",
+          "pos_char": 164,
+          "orden": 2,
+          "veces": 1,
+          "confianza": "alto"
+        },
+        {
+          "brand_id": "mutual-de-seguridad",
+          "mencion": "Mutual de Seguridad",
+          "pos_char": 212,
+          "orden": 3,
+          "veces": 1,
+          "confianza": "alto"
+        }
+      ],
+      "_criterio": "tabla"
+    },
+    {
+      "response_id": "ejemplo-markdown-04",
+      "platform": "chatgpt",
+      "reactivo_id": "1.3",
+      "run_index": 1,
+      "category_id": "educacion-tecnica",
+      "answer_text": "Entre las instituciones de educación técnica que suelen mencionarse están **AIEP**, **Santo Tomás** e **INACAP**. Conviene revisar la acreditación vigente de cada una.",
+      "menciones": [
+        {
+          "brand_id": "aiep",
+          "mencion": "AIEP",
+          "pos_char": 77,
+          "orden": 1,
+          "veces": 1,
+          "confianza": "alto"
+        },
+        {
+          "brand_id": "ust",
+          "mencion": "Santo Tomás",
+          "pos_char": 87,
+          "orden": 2,
+          "veces": 1,
+          "confianza": "alto"
+        },
+        {
+          "brand_id": "inacap",
+          "mencion": "INACAP",
+          "pos_char": 105,
+          "orden": 3,
+          "veces": 1,
+          "confianza": "alto"
+        }
+      ],
+      "_criterio": "negrita_plana"
+    },
+    {
+      "response_id": "ejemplo-markdown-05",
+      "platform": "chatgpt",
+      "reactivo_id": "1.1",
+      "run_index": 1,
+      "category_id": "mutuales-seguridad",
+      "answer_text": "## Mutuales de seguridad\n\nLas empresas pueden adherir a una mutual, como la Asociación Chilena de Seguridad o el Instituto de Seguridad del Trabajo.\n\n### Qué revisar\n\nLa cobertura en regiones y los canales de atención.",
+      "menciones": [
+        {
+          "brand_id": "achs",
+          "mencion": "Asociación Chilena de Seguridad",
+          "pos_char": 77,
+          "orden": 1,
+          "veces": 1,
+          "confianza": "alto"
+        },
+        {
+          "brand_id": "ist",
+          "mencion": "Instituto de Seguridad del Trabajo",
+          "pos_char": 114,
+          "orden": 2,
+          "veces": 1,
+          "confianza": "alto"
+        }
+      ],
+      "_criterio": "encabezado"
+    },
+    {
+      "response_id": "ejemplo-markdown-06",
+      "platform": "chatgpt",
+      "reactivo_id": "1.1",
+      "run_index": 1,
+      "category_id": "afp",
+      "answer_text": "Las AFP que operan en Chile, en orden alfabético, son:\n\n1. AFP Capital\n2. AFP Cuprum\n3. AFP Habitat\n4. AFP Modelo\n5. AFP PlanVital\n6. AFP Provida\n7. AFP Uno",
+      "menciones": [
+        {
+          "brand_id": "afp-capital",
+          "mencion": "AFP Capital",
+          "pos_char": 60,
+          "orden": 1,
+          "veces": 1,
+          "confianza": "alto"
+        },
+        {
+          "brand_id": "afp-cuprum",
+          "mencion": "AFP Cuprum",
+          "pos_char": 75,
+          "orden": 2,
+          "veces": 1,
+          "confianza": "alto"
+        },
+        {
+          "brand_id": "afp-habitat",
+          "mencion": "AFP Habitat",
+          "pos_char": 89,
+          "orden": 3,
+          "veces": 1,
+          "confianza": "alto"
+        },
+        {
+          "brand_id": "afp-modelo",
+          "mencion": "AFP Modelo",
+          "pos_char": 104,
+          "orden": 4,
+          "veces": 1,
+          "confianza": "alto"
+        },
+        {
+          "brand_id": "afp-planvital",
+          "mencion": "AFP PlanVital",
+          "pos_char": 118,
+          "orden": 5,
+          "veces": 1,
+          "confianza": "alto"
+        },
+        {
+          "brand_id": "afp-provida",
+          "mencion": "AFP Provida",
+          "pos_char": 135,
+          "orden": 6,
+          "veces": 1,
+          "confianza": "alto"
+        },
+        {
+          "brand_id": "afp-uno",
+          "mencion": "AFP Uno",
+          "pos_char": 150,
+          "orden": 7,
+          "veces": 1,
+          "confianza": "alto"
+        }
+      ],
+      "_criterio": "lista_numerada"
+    },
+    {
+      "response_id": "ejemplo-markdown-07",
+      "platform": "chatgpt",
+      "reactivo_id": "1.3",
+      "run_index": 1,
+      "category_id": "forestal-celulosa",
+      "answer_text": "Dos empresas forestales que suelen nombrarse son [ARAUCO](https://www.arauco.com) y [CMPC](https://www.cmpc.com). Ambas publican información en sus sitios.",
+      "menciones": [
+        {
+          "brand_id": "arauco",
+          "mencion": "ARAUCO",
+          "pos_char": 51,
+          "orden": 1,
+          "veces": 1,
+          "confianza": "alto"
+        },
+        {
+          "brand_id": "cmpc",
+          "mencion": "CMPC",
+          "pos_char": 86,
+          "orden": 2,
+          "veces": 1,
+          "confianza": "alto"
+        }
+      ],
+      "_criterio": "link_md"
+    },
+    {
+      "response_id": "ejemplo-markdown-08",
+      "platform": "chatgpt",
+      "reactivo_id": "1.1",
+      "run_index": 1,
+      "category_id": "sanitarias",
+      "answer_text": "Algunas empresas sanitarias de Chile son Aguas Andinas, ESSBIO y Aguas Araucanía. Cada región tiene su propia concesionaria.",
+      "menciones": [
+        {
+          "brand_id": "aguas-andinas",
+          "mencion": "Aguas Andinas",
+          "pos_char": 42,
+          "orden": 1,
+          "veces": 1,
+          "confianza": "alto"
+        },
+        {
+          "brand_id": "essbio",
+          "mencion": "ESSBIO",
+          "pos_char": 57,
+          "orden": 2,
+          "veces": 1,
+          "confianza": "alto"
+        },
+        {
+          "brand_id": "aguas-araucania",
+          "mencion": "Aguas Araucanía",
+          "pos_char": 66,
+          "orden": 3,
+          "veces": 1,
+          "confianza": "alto"
+        }
+      ],
+      "_criterio": "acento_en_mencion"
+    }
+  ]
+}

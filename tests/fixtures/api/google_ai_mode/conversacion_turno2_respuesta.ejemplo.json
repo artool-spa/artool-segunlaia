@@ -1,0 +1,77 @@
+{
+  "_nota": "Respuesta de ejemplo escrita a mano para los tests; no es una respuesta de una IA. Conserva la forma del payload de SerpApi (google_ai_mode).",
+  "search_metadata": {
+    "id": "ejemplo0000000000000000000003",
+    "status": "Success",
+    "created_at": "2026-01-01 00:00:00 UTC",
+    "processed_at": "2026-01-01 00:00:00 UTC",
+    "total_time_taken": 1.0
+  },
+  "search_parameters": {
+    "engine": "google_ai_mode",
+    "hl": "es-419",
+    "gl": "cl",
+    "location_requested": "Santiago, Santiago Metropolitan Region, Chile",
+    "location_used": "Santiago,Santiago Metropolitan Region,Chile",
+    "device": "desktop",
+    "continuable": true,
+    "q": "¿Qué es Sodimac? Descríbela.",
+    "subsequent_request_token": "FICTICIO-TOKEN-TURNO-1"
+  },
+  "subsequent_request_token": "FICTICIO-TOKEN-TURNO-2",
+  "text_blocks": [
+    {
+      "type": "paragraph",
+      "snippet": "Sodimac es una cadena de tiendas de mejoramiento del hogar que vende materiales de construcción, herramientas y artículos para la casa.",
+      "reference_indexes": [
+        0
+      ]
+    },
+    {
+      "type": "heading",
+      "snippet": "Aspectos clave"
+    },
+    {
+      "type": "list",
+      "list": [
+        {
+          "snippet": "Rubro: venta de materiales de construcción y artículos para el hogar."
+        },
+        {
+          "snippet": "Formatos de tienda:",
+          "list": [
+            {
+              "snippet": "Homecenter: tiendas pensadas para clientes particulares."
+            },
+            {
+              "snippet": "Sodimac Constructor: tiendas pensadas para profesionales de la construcción."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "snippet": "¿Quieres saber algo más de la empresa para preparar la entrevista?"
+    }
+  ],
+  "references": [
+    {
+      "index": 0,
+      "title": "Sodimac Chile",
+      "source": "Sodimac",
+      "link": "https://www.sodimac.cl/sodimac-cl/",
+      "snippet": "Sitio de Sodimac en Chile.",
+      "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.sodimac.cl&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    },
+    {
+      "index": 1,
+      "title": "Guía de tiendas de mejoramiento del hogar",
+      "source": "ejemplo.org",
+      "link": "https://www.ejemplo.org/mejoramiento-del-hogar",
+      "snippet": "Página de ejemplo.",
+      "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.ejemplo.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    }
+  ],
+  "reconstructed_markdown": "Sodimac es una cadena de tiendas de mejoramiento del hogar que vende materiales de construcción, herramientas y artículos para la casa. [0]\n\n### Aspectos clave\n\n- Rubro: venta de materiales de construcción y artículos para el hogar.\n- Formatos de tienda:\n  - Homecenter: tiendas pensadas para clientes particulares.\n  - Sodimac Constructor: tiendas pensadas para profesionales de la construcción.\n\n¿Quieres saber algo más de la empresa para preparar la entrevista?\n\n\n### References\n\n[0] [Sodimac Chile](https://www.sodimac.cl/sodimac-cl/) — Sitio de Sodimac en Chile.\n\n[1] [Guía de tiendas de mejoramiento del hogar](https://www.ejemplo.org/mejoramiento-del-hogar) — Página de ejemplo.\n"
+}

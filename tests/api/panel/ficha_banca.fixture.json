@@ -1,0 +1,2764 @@
+{
+ "_nota": "Respuestas de ejemplo escritas a mano para los tests; no son respuestas de una IA. Las cifras de la ficha son valores de ejemplo.",
+ "marca": "banco-de-chile",
+ "nombre": "Banco de Chile",
+ "categoria": {
+  "id": "banca",
+  "nombre": "Banca"
+ },
+ "visibilidad": {
+  "puntaje": 55.4853,
+  "puesto": 3,
+  "de": 11,
+  "empatadas": [],
+  "presencia": 75.5333,
+  "prominencia": 73.4581,
+  "umbral": 6.4629,
+  "ranking": [
+   {
+    "id": "bci",
+    "nombre": "Bci",
+    "puntaje": 83.452,
+    "puesto": 1
+   },
+   {
+    "id": "santander-chile",
+    "nombre": "Santander Chile",
+    "puntaje": 77.6053,
+    "puesto": 2
+   },
+   {
+    "id": "banco-de-chile",
+    "nombre": "Banco de Chile",
+    "puntaje": 55.4853,
+    "puesto": 3
+   },
+   {
+    "id": "bancoestado",
+    "nombre": "BancoEstado",
+    "puntaje": 55.4653,
+    "puesto": 4
+   },
+   {
+    "id": "itau-chile",
+    "nombre": "Itaú",
+    "puntaje": 30.008,
+    "puesto": 5
+   },
+   {
+    "id": "scotiabank-chile",
+    "nombre": "Scotiabank Chile",
+    "puntaje": 27.944,
+    "puesto": 6
+   },
+   {
+    "id": "bice",
+    "nombre": "BICE",
+    "puntaje": 12.22,
+    "puesto": 7
+   },
+   {
+    "id": "banco-consorcio",
+    "nombre": "Banco Consorcio",
+    "puntaje": 10.16,
+    "puesto": 8
+   },
+   {
+    "id": "banco-falabella",
+    "nombre": "Banco Falabella",
+    "puntaje": 10.16,
+    "puesto": 8
+   },
+   {
+    "id": "banco-ripley",
+    "nombre": "Banco Ripley",
+    "puntaje": 5.5867,
+    "puesto": 10
+   },
+   {
+    "id": "coopeuch",
+    "nombre": "Coopeuch",
+    "puntaje": 0.0,
+    "puesto": 11
+   }
+  ],
+  "superficies": [
+   {
+    "id": "chatgpt",
+    "nombre": "ChatGPT",
+    "peso": 0.309,
+    "puntaje": 46.6667,
+    "presencia": 100.0
+   },
+   {
+    "id": "google_ai_mode",
+    "nombre": "Google AI Mode",
+    "peso": 0.27,
+    "puntaje": 86.6667,
+    "presencia": 100.0
+   },
+   {
+    "id": "gemini",
+    "nombre": "Gemini",
+    "peso": 0.208,
+    "puntaje": 40.0,
+    "presencia": 33.3333
+   },
+   {
+    "id": "claude",
+    "nombre": "Claude",
+    "peso": 0.106,
+    "puntaje": 20.0,
+    "presencia": 0.0
+   },
+   {
+    "id": "copilot",
+    "nombre": "Copilot",
+    "peso": 0.058,
+    "puntaje": 66.0,
+    "presencia": 100.0
+   },
+   {
+    "id": "perplexity",
+    "nombre": "Perplexity",
+    "peso": 0.049,
+    "puntaje": 69.3333,
+    "presencia": 100.0
+   }
+  ]
+ },
+ "confiabilidad": {
+  "puntaje": 92.95,
+  "puesto": 1,
+  "de": 11,
+  "empatadas": [],
+  "presencia": 98.3667,
+  "prominencia": 94.4934,
+  "umbral": 10.1925,
+  "ranking": [
+   {
+    "id": "banco-de-chile",
+    "nombre": "Banco de Chile",
+    "puntaje": 92.95,
+    "puesto": 1
+   },
+   {
+    "id": "bci",
+    "nombre": "Bci",
+    "puntaje": 49.98,
+    "puesto": 2
+   },
+   {
+    "id": "bancoestado",
+    "nombre": "BancoEstado",
+    "puntaje": 43.39,
+    "puesto": 3
+   },
+   {
+    "id": "santander-chile",
+    "nombre": "Santander Chile",
+    "puntaje": 40.3633,
+    "puesto": 4
+   },
+   {
+    "id": "scotiabank-chile",
+    "nombre": "Scotiabank Chile",
+    "puntaje": 10.7833,
+    "puesto": 5
+   },
+   {
+    "id": "bice",
+    "nombre": "BICE",
+    "puntaje": 6.5667,
+    "puesto": 6
+   },
+   {
+    "id": "itau-chile",
+    "nombre": "Itaú",
+    "puntaje": 0.7067,
+    "puesto": 7
+   },
+   {
+    "id": "banco-consorcio",
+    "nombre": "Banco Consorcio",
+    "puntaje": 0.0,
+    "puesto": 8
+   },
+   {
+    "id": "banco-ripley",
+    "nombre": "Banco Ripley",
+    "puntaje": 0.0,
+    "puesto": 8
+   },
+   {
+    "id": "coopeuch",
+    "nombre": "Coopeuch",
+    "puntaje": 0.0,
+    "puesto": 8
+   },
+   {
+    "id": "banco-falabella",
+    "nombre": "Banco Falabella",
+    "puntaje": -0.7067,
+    "puesto": 11
+   }
+  ],
+  "superficies": [
+   {
+    "id": "chatgpt",
+    "nombre": "ChatGPT",
+    "peso": 0.309,
+    "puntaje": 93.3333,
+    "presencia": 100.0
+   },
+   {
+    "id": "google_ai_mode",
+    "nombre": "Google AI Mode",
+    "peso": 0.27,
+    "puntaje": 100.0,
+    "presencia": 100.0
+   },
+   {
+    "id": "gemini",
+    "nombre": "Gemini",
+    "peso": 0.208,
+    "puntaje": 93.3333,
+    "presencia": 100.0
+   },
+   {
+    "id": "claude",
+    "nombre": "Claude",
+    "peso": 0.106,
+    "puntaje": 93.3333,
+    "presencia": 100.0
+   },
+   {
+    "id": "copilot",
+    "nombre": "Copilot",
+    "peso": 0.058,
+    "puntaje": 86.6667,
+    "presencia": 100.0
+   },
+   {
+    "id": "perplexity",
+    "nombre": "Perplexity",
+    "peso": 0.049,
+    "puntaje": 56.6667,
+    "presencia": 66.6667
+   }
+  ],
+  "frase": "Se la menciona más en tono positivo que negativo",
+  "tramo": "positivo",
+  "ayuda": "La Confiabilidad va de −100 a 100. Un valor positivo (a la derecha del cero) quiere decir que a la marca se la menciona más en tono positivo que negativo; uno negativo (a la izquierda), más en tono negativo que positivo. Entre −10,18 y 10,18 no hay una tendencia clara."
+ },
+ "recomendacion": {
+  "puntaje_estimado": 80.41,
+  "por_superficie": {
+   "ChatGPT": {
+    "p": 6,
+    "z": 0,
+    "n": 0
+   },
+   "Claude": {
+    "p": 6,
+    "z": 0,
+    "n": 0
+   },
+   "Copilot": {
+    "p": 6,
+    "z": 0,
+    "n": 0
+   },
+   "Gemini": {
+    "p": 6,
+    "z": 0,
+    "n": 0
+   },
+   "Google AI Mode": {
+    "p": 6,
+    "z": 0,
+    "n": 0
+   },
+   "Perplexity": {
+    "p": 6,
+    "z": 0,
+    "n": 0
+   }
+  },
+  "menciones": 36,
+  "puntaje_por_plataforma": {
+   "ChatGPT": 60.0,
+   "Google AI Mode": 100.0,
+   "Gemini": 86.67,
+   "Claude": 83.33,
+   "Copilot": 73.33,
+   "Perplexity": 76.67
+  },
+  "en_primera_pantalla": 34,
+  "con_posicion": 36
+ },
+ "jerarquia": {
+  "madre": "quinenco",
+  "madre_nombre": "Quiñenco",
+  "hermanas": [
+   "Antofagasta Minerals",
+   "Canal 13",
+   "CCU",
+   "CSAV",
+   "Shell"
+  ],
+  "hijas": [
+   {
+    "id": "banchile-inversiones",
+    "nombre": "Banchile Inversiones"
+   }
+  ],
+  "es_grupo": true
+ },
+ "fuentes": {
+  "hay_datos": true,
+  "total": 790,
+  "oficiales": {
+   "sitios": 2,
+   "cuentas": 0,
+   "del_grupo": {
+    "sitios": 18,
+    "cuentas": 10
+   },
+   "sin_registrar": false,
+   "aviso": null
+  },
+  "oficiales_grupo": [
+   {
+    "id": "antofagasta-minerals",
+    "nombre": "Antofagasta Minerals",
+    "sitios": 5,
+    "cuentas": 1
+   },
+   {
+    "id": "banchile-inversiones",
+    "nombre": "Banchile Inversiones",
+    "sitios": 3,
+    "cuentas": 2
+   },
+   {
+    "id": "canal-13",
+    "nombre": "Canal 13",
+    "sitios": 1,
+    "cuentas": 0
+   },
+   {
+    "id": "ccu",
+    "nombre": "CCU",
+    "sitios": 3,
+    "cuentas": 1
+   },
+   {
+    "id": "csav",
+    "nombre": "CSAV",
+    "sitios": 2,
+    "cuentas": 1
+   },
+   {
+    "id": "quinenco",
+    "nombre": "Quiñenco",
+    "sitios": 1,
+    "cuentas": 2
+   },
+   {
+    "id": "shell-chile",
+    "nombre": "Shell",
+    "sitios": 3,
+    "cuentas": 3
+   }
+  ],
+  "dominios_distintos": 188,
+  "tipos": [
+   {
+    "id": "corp_propia",
+    "nombre": "Fuentes corporativas propias",
+    "descripcion": "Sitios web y cuentas en redes sociales que son oficiales de esta marca.",
+    "citas": 183,
+    "por_superficie": {
+     "perplexity": 85,
+     "claude": 10,
+     "gemini": 29,
+     "chatgpt": 42,
+     "google_ai_mode": 17
+    }
+   },
+   {
+    "id": "corp_terceros",
+    "nombre": "Fuentes corporativas de terceros",
+    "descripcion": "Sitios web y cuentas en redes sociales que son oficiales de otras marcas.",
+    "citas": 15,
+    "por_superficie": {
+     "perplexity": 5,
+     "claude": 5,
+     "gemini": 3,
+     "chatgpt": 1,
+     "google_ai_mode": 1
+    }
+   },
+   {
+    "id": "main",
+    "nombre": "Medios de comunicación",
+    "descripcion": "Diarios, radios, televisión y otros medios de alcance general.",
+    "citas": 164,
+    "por_superficie": {
+     "perplexity": 63,
+     "claude": 43,
+     "gemini": 39,
+     "chatgpt": 8,
+     "google_ai_mode": 11
+    }
+   },
+   {
+    "id": "esp",
+    "nombre": "Medios especializados",
+    "descripcion": "Prensa económica, financiera o de un sector en particular.",
+    "citas": 77,
+    "por_superficie": {
+     "perplexity": 44,
+     "claude": 13,
+     "gemini": 11,
+     "chatgpt": 4,
+     "google_ai_mode": 5
+    }
+   },
+   {
+    "id": "gob",
+    "nombre": "Reguladores y gobierno",
+    "descripcion": "Organismos públicos, reguladores y sitios del Estado.",
+    "citas": 86,
+    "por_superficie": {
+     "perplexity": 32,
+     "claude": 13,
+     "gemini": 19,
+     "chatgpt": 13,
+     "google_ai_mode": 9
+    }
+   },
+   {
+    "id": "acad",
+    "nombre": "Académico y repositorios",
+    "descripcion": "Universidades, revistas y repositorios de investigación.",
+    "citas": 9,
+    "por_superficie": {
+     "perplexity": 5,
+     "claude": 1,
+     "gemini": 3,
+     "chatgpt": 0,
+     "google_ai_mode": 0
+    }
+   },
+   {
+    "id": "wiki",
+    "nombre": "Wikipedia y enciclopedias",
+    "descripcion": "Wikipedia y otras enciclopedias en línea.",
+    "citas": 33,
+    "por_superficie": {
+     "perplexity": 15,
+     "claude": 4,
+     "gemini": 4,
+     "chatgpt": 7,
+     "google_ai_mode": 3
+    }
+   },
+   {
+    "id": "ugc",
+    "nombre": "Redes sociales, foros y reseñas",
+    "descripcion": "Redes sociales, foros, bolsas de empleo y sitios de opiniones que no son cuentas oficiales de una marca.",
+    "citas": 82,
+    "por_superficie": {
+     "perplexity": 28,
+     "claude": 20,
+     "gemini": 8,
+     "chatgpt": 18,
+     "google_ai_mode": 8
+    }
+   },
+   {
+    "id": "otro",
+    "nombre": "Otras fuentes",
+    "descripcion": "Páginas que no calzan con ninguna de las categorías anteriores.",
+    "citas": 141,
+    "por_superficie": {
+     "perplexity": 62,
+     "claude": 46,
+     "gemini": 16,
+     "chatgpt": 15,
+     "google_ai_mode": 2
+    }
+   }
+  ],
+  "superficies": [
+   {
+    "id": "perplexity",
+    "nombre": "Perplexity",
+    "citas": 339
+   },
+   {
+    "id": "claude",
+    "nombre": "Claude",
+    "citas": 155
+   },
+   {
+    "id": "gemini",
+    "nombre": "Gemini",
+    "citas": 132
+   },
+   {
+    "id": "chatgpt",
+    "nombre": "ChatGPT",
+    "citas": 108
+   },
+   {
+    "id": "google_ai_mode",
+    "nombre": "Google AI Mode",
+    "citas": 56
+   }
+  ],
+  "dominios": [
+   {
+    "dominio": "sitiospublicos.bancochile.cl",
+    "citas": 101,
+    "tipo": "corp_propia",
+    "tipos": {
+     "corp_propia": 101
+    }
+   },
+   {
+    "dominio": "portales.bancochile.cl",
+    "citas": 51,
+    "tipo": "corp_propia",
+    "tipos": {
+     "corp_propia": 51
+    }
+   },
+   {
+    "dominio": "latercera.com",
+    "citas": 46,
+    "tipo": "main",
+    "tipos": {
+     "main": 46
+    }
+   },
+   {
+    "dominio": "cmfchile.cl",
+    "citas": 30,
+    "tipo": "gob",
+    "tipos": {
+     "gob": 30
+    }
+   },
+   {
+    "dominio": "df.cl",
+    "citas": 22,
+    "tipo": "main",
+    "tipos": {
+     "main": 22
+    }
+   },
+   {
+    "dominio": "es.wikipedia.org",
+    "citas": 20,
+    "tipo": "wiki",
+    "tipos": {
+     "wiki": 20
+    }
+   },
+   {
+    "dominio": "bcentral.cl",
+    "citas": 19,
+    "tipo": "gob",
+    "tipos": {
+     "gob": 19
+    }
+   },
+   {
+    "dominio": "cl.indeed.com",
+    "citas": 18,
+    "tipo": "ugc",
+    "tipos": {
+     "ugc": 18
+    }
+   },
+   {
+    "dominio": "chocale.cl",
+    "citas": 16,
+    "tipo": "ugc",
+    "tipos": {
+     "ugc": 16
+    }
+   },
+   {
+    "dominio": "cnnchile.com",
+    "citas": 16,
+    "tipo": "main",
+    "tipos": {
+     "main": 16
+    }
+   },
+   {
+    "dominio": "reddit.com",
+    "citas": 16,
+    "tipo": "ugc",
+    "tipos": {
+     "ugc": 16
+    }
+   },
+   {
+    "dominio": "biobiochile.cl",
+    "citas": 14,
+    "tipo": "main",
+    "tipos": {
+     "main": 14
+    }
+   },
+   {
+    "dominio": "es.investing.com",
+    "citas": 12,
+    "tipo": "esp",
+    "tipos": {
+     "esp": 12
+    }
+   },
+   {
+    "dominio": "cl.computrabajo.com",
+    "citas": 11,
+    "tipo": "ugc",
+    "tipos": {
+     "ugc": 11
+    }
+   },
+   {
+    "dominio": "bloomberglinea.com",
+    "citas": 10,
+    "tipo": "esp",
+    "tipos": {
+     "esp": 10
+    }
+   },
+   {
+    "dominio": "emol.com",
+    "citas": 10,
+    "tipo": "main",
+    "tipos": {
+     "main": 10
+    }
+   },
+   {
+    "dominio": "feller-rate.com",
+    "citas": 10,
+    "tipo": "esp",
+    "tipos": {
+     "esp": 10
+    }
+   },
+   {
+    "dominio": "quinenco.cl",
+    "citas": 9,
+    "tipo": "corp_propia",
+    "tipos": {
+     "corp_propia": 9
+    }
+   },
+   {
+    "dominio": "sernac.cl",
+    "citas": 9,
+    "tipo": "gob",
+    "tipos": {
+     "gob": 9
+    }
+   },
+   {
+    "dominio": "xtb.com",
+    "citas": 9,
+    "tipo": "otro",
+    "tipos": {
+     "otro": 9
+    }
+   },
+   {
+    "dominio": "assets.bancochile.cl",
+    "citas": 8,
+    "tipo": "corp_propia",
+    "tipos": {
+     "corp_propia": 8
+    }
+   },
+   {
+    "dominio": "humphreys.cl",
+    "citas": 8,
+    "tipo": "esp",
+    "tipos": {
+     "esp": 8
+    }
+   },
+   {
+    "dominio": "bloomberg.com",
+    "citas": 7,
+    "tipo": "esp",
+    "tipos": {
+     "esp": 7
+    }
+   },
+   {
+    "dominio": "elmostrador.cl",
+    "citas": 7,
+    "tipo": "main",
+    "tipos": {
+     "main": 7
+    }
+   },
+   {
+    "dominio": "en.wikipedia.org",
+    "citas": 7,
+    "tipo": "wiki",
+    "tipos": {
+     "wiki": 7
+    }
+   }
+  ],
+  "propias": [
+   {
+    "marca": "banco-de-chile",
+    "nombre": "Banco de Chile",
+    "tipo": "sitio",
+    "clave": "bancochile.cl",
+    "citas": 164,
+    "dominios": [
+     [
+      "sitiospublicos.bancochile.cl",
+      101
+     ],
+     [
+      "portales.bancochile.cl",
+      51
+     ],
+     [
+      "assets.bancochile.cl",
+      8
+     ],
+     [
+      "ww3.bancochile.cl",
+      4
+     ]
+    ]
+   },
+   {
+    "marca": "quinenco",
+    "nombre": "Quiñenco",
+    "tipo": "sitio",
+    "clave": "quinenco.cl",
+    "citas": 12,
+    "dominios": [
+     [
+      "quinenco.cl",
+      9
+     ],
+     [
+      "ideas.quinenco.cl",
+      3
+     ]
+    ]
+   },
+   {
+    "marca": "banco-de-chile",
+    "nombre": "Banco de Chile",
+    "tipo": "sitio",
+    "clave": "sindicatobancochile.cl",
+    "citas": 7,
+    "dominios": [
+     [
+      "sindicatobancochile.cl",
+      7
+     ]
+    ]
+   }
+  ],
+  "registrados_sin_citas": [
+   {
+    "marca": "antofagasta-minerals",
+    "nombre": "Antofagasta Minerals",
+    "tipo": "red",
+    "clave": "linkedin:company/antofagasta-plc"
+   },
+   {
+    "marca": "antofagasta-minerals",
+    "nombre": "Antofagasta Minerals",
+    "tipo": "sitio",
+    "clave": "aminerals.cl"
+   },
+   {
+    "marca": "antofagasta-minerals",
+    "nombre": "Antofagasta Minerals",
+    "tipo": "sitio",
+    "clave": "antofagasta.co.uk"
+   },
+   {
+    "marca": "antofagasta-minerals",
+    "nombre": "Antofagasta Minerals",
+    "tipo": "sitio",
+    "clave": "londonminingnetwork.org"
+   },
+   {
+    "marca": "antofagasta-minerals",
+    "nombre": "Antofagasta Minerals",
+    "tipo": "sitio",
+    "clave": "mineracentinela.cl"
+   },
+   {
+    "marca": "antofagasta-minerals",
+    "nombre": "Antofagasta Minerals",
+    "tipo": "sitio",
+    "clave": "pelambres.cl"
+   },
+   {
+    "marca": "banchile-inversiones",
+    "nombre": "Banchile Inversiones",
+    "tipo": "red",
+    "clave": "facebook:banchileinversiones"
+   },
+   {
+    "marca": "banchile-inversiones",
+    "nombre": "Banchile Inversiones",
+    "tipo": "red",
+    "clave": "linkedin:company/banchile"
+   },
+   {
+    "marca": "banchile-inversiones",
+    "nombre": "Banchile Inversiones",
+    "tipo": "sitio",
+    "clave": "banchileinversiones.cl"
+   },
+   {
+    "marca": "banchile-inversiones",
+    "nombre": "Banchile Inversiones",
+    "tipo": "sitio",
+    "clave": "sindicatobanchile.cl"
+   },
+   {
+    "marca": "banchile-inversiones",
+    "nombre": "Banchile Inversiones",
+    "tipo": "sitio",
+    "clave": "the-european.eu"
+   },
+   {
+    "marca": "canal-13",
+    "nombre": "Canal 13",
+    "tipo": "sitio",
+    "clave": "13.cl"
+   },
+   {
+    "marca": "ccu",
+    "nombre": "CCU",
+    "tipo": "red",
+    "clave": "linkedin:company/companiacerveceriasunidas"
+   },
+   {
+    "marca": "ccu",
+    "nombre": "CCU",
+    "tipo": "sitio",
+    "clave": "ccu.cl"
+   },
+   {
+    "marca": "ccu",
+    "nombre": "CCU",
+    "tipo": "sitio",
+    "clave": "ccuinvestor.com"
+   },
+   {
+    "marca": "ccu",
+    "nombre": "CCU",
+    "tipo": "sitio",
+    "clave": "federacionccu.cl"
+   },
+   {
+    "marca": "csav",
+    "nombre": "CSAV",
+    "tipo": "red",
+    "clave": "linkedin:company/csav"
+   },
+   {
+    "marca": "csav",
+    "nombre": "CSAV",
+    "tipo": "sitio",
+    "clave": "csav.com"
+   },
+   {
+    "marca": "csav",
+    "nombre": "CSAV",
+    "tipo": "sitio",
+    "clave": "fundacioncsav.com"
+   },
+   {
+    "marca": "quinenco",
+    "nombre": "Quiñenco",
+    "tipo": "red",
+    "clave": "instagram:quinenco_"
+   },
+   {
+    "marca": "quinenco",
+    "nombre": "Quiñenco",
+    "tipo": "red",
+    "clave": "linkedin:company/quinenco"
+   },
+   {
+    "marca": "shell-chile",
+    "nombre": "Shell",
+    "tipo": "red",
+    "clave": "facebook:promoshellchile"
+   },
+   {
+    "marca": "shell-chile",
+    "nombre": "Shell",
+    "tipo": "red",
+    "clave": "linkedin:company/enex"
+   },
+   {
+    "marca": "shell-chile",
+    "nombre": "Shell",
+    "tipo": "red",
+    "clave": "linkedin:company/shell-lubricantes-chile"
+   },
+   {
+    "marca": "shell-chile",
+    "nombre": "Shell",
+    "tipo": "sitio",
+    "clave": "enex.cl"
+   },
+   {
+    "marca": "shell-chile",
+    "nombre": "Shell",
+    "tipo": "sitio",
+    "clave": "shell.cl"
+   },
+   {
+    "marca": "shell-chile",
+    "nombre": "Shell",
+    "tipo": "sitio",
+    "clave": "shell.com"
+   }
+  ]
+ },
+ "grupo": {
+  "nombre": "Banco de Chile",
+  "jerarquia": {
+   "madre": "quinenco",
+   "madre_nombre": "Quiñenco",
+   "hermanas": [
+    "Antofagasta Minerals",
+    "Canal 13",
+    "CCU",
+    "CSAV",
+    "Shell"
+   ],
+   "hijas": [
+    {
+     "id": "banchile-inversiones",
+     "nombre": "Banchile Inversiones"
+    }
+   ],
+   "es_grupo": true
+  },
+  "dims": {
+   "visibilidad": {
+    "puntaje": 68.4693,
+    "parcial": false,
+    "faltan": [],
+    "marcas": [
+     {
+      "id": "banchile-inversiones",
+      "nombre": "Banchile Inversiones",
+      "puntaje": 81.4533
+     },
+     {
+      "id": "banco-de-chile",
+      "nombre": "Banco de Chile",
+      "puntaje": 55.4853
+     }
+    ]
+   },
+   "confiabilidad": {
+    "puntaje": 70.04165,
+    "parcial": false,
+    "faltan": [],
+    "marcas": [
+     {
+      "id": "banchile-inversiones",
+      "nombre": "Banchile Inversiones",
+      "puntaje": 47.1333
+     },
+     {
+      "id": "banco-de-chile",
+      "nombre": "Banco de Chile",
+      "puntaje": 92.95
+     }
+    ]
+   }
+  },
+  "oficiales": {
+   "sitios": 2,
+   "cuentas": 0,
+   "del_grupo": {
+    "sitios": 18,
+    "cuentas": 10
+   },
+   "sin_registrar": false,
+   "aviso": null
+  }
+ },
+ "cualitativa": {
+  "publica": {
+   "como_te_describen": {
+    "base": {
+     "superficies": [
+      {
+       "superficie": "ChatGPT",
+       "primera_oracion": "Banco de Chile es uno de los bancos más grandes del país.",
+       "con_fuente": true,
+       "response_id": "5fc92309003106493d06263fef82fa78c625b70c6f07e0978bbd9e5bffcc7d8d"
+      },
+      {
+       "superficie": "Claude",
+       "primera_oracion": "Banco de Chile es un banco comercial privado con sede en Santiago.",
+       "con_fuente": true,
+       "response_id": "513b66540f8cf9b012035e69959a7df4b551a9a0a26c5c9d8dd344db0397ab37"
+      },
+      {
+       "superficie": "Gemini",
+       "primera_oracion": "El Banco de Chile es uno de los bancos más antiguos del sistema chileno.",
+       "con_fuente": true,
+       "response_id": "436091e6e34ddfe4818cd4a3ba9d9eb9b2203c58f3fc138be315d44b027cd954"
+      },
+      {
+       "superficie": "Google AI Mode",
+       "primera_oracion": "El Banco de Chile es un banco universal con presencia en todo el país.",
+       "con_fuente": true,
+       "response_id": "80edd11afb4dcfc4982d26f6a5f7b0b5aa5295637e1ed96881cdebaeb1bd927b"
+      },
+      {
+       "superficie": "Perplexity",
+       "primera_oracion": "Banco de Chile es un banco comercial chileno de propiedad privada.",
+       "con_fuente": true,
+       "response_id": "c8cde44dc094f28de28633b6fbe0581b9803727a44192802165b5684a60fdba6"
+      }
+     ],
+     "que_es": [
+      {
+       "valor": "una de las principales instituciones financieras del país",
+       "n": 5,
+       "m": 5,
+       "superficies": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Google AI Mode",
+        "Perplexity"
+       ]
+      },
+      {
+       "valor": "fundado en 1893 por la fusión de tres bancos del siglo XIX",
+       "n": 5,
+       "m": 5,
+       "superficies": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Google AI Mode",
+        "Perplexity"
+       ]
+      },
+      {
+       "valor": "uno de los líderes del sistema bancario",
+       "n": 4,
+       "m": 5,
+       "superficies": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Google AI Mode"
+       ]
+      },
+      {
+       "valor": "banco privado",
+       "n": 3,
+       "m": 5,
+       "superficies": [
+        "Claude",
+        "Gemini",
+        "Perplexity"
+       ]
+      },
+      {
+       "valor": "banco universal o de servicios integrales",
+       "n": 3,
+       "m": 5,
+       "superficies": [
+        "Gemini",
+        "Google AI Mode",
+        "Perplexity"
+       ]
+      }
+     ],
+     "de_quien_es": [
+      {
+       "valor": "controlado por LQ Inversiones Financieras (LQIF), de Quiñenco y Citigroup",
+       "n": 4,
+       "m": 5,
+       "superficies": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Google AI Mode"
+       ]
+      },
+      {
+       "valor": "ligado al Grupo Luksic",
+       "n": 3,
+       "m": 5,
+       "superficies": [
+        "Claude",
+        "Gemini",
+        "Google AI Mode"
+       ]
+      },
+      {
+       "valor": "cotiza en la Bolsa de Santiago y en Nueva York",
+       "n": 3,
+       "m": 5,
+       "superficies": [
+        "ChatGPT",
+        "Claude",
+        "Google AI Mode"
+       ]
+      }
+     ],
+     "que_ofrece": [
+      {
+       "valor": "servicios bancarios a personas, pymes y grandes empresas",
+       "n": 5,
+       "m": 5,
+       "superficies": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Google AI Mode",
+        "Perplexity"
+       ]
+      },
+      {
+       "valor": "inversiones, corretaje, fondos mutuos y seguros a través de filiales",
+       "n": 5,
+       "m": 5,
+       "superficies": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Google AI Mode",
+        "Perplexity"
+       ]
+      },
+      {
+       "valor": "red de sucursales y cajeros en todo el país",
+       "n": 5,
+       "m": 5,
+       "superficies": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Google AI Mode",
+        "Perplexity"
+       ]
+      },
+      {
+       "valor": "cuentas, tarjetas, créditos de consumo e hipotecarios",
+       "n": 4,
+       "m": 5,
+       "superficies": [
+        "Claude",
+        "Gemini",
+        "Google AI Mode",
+        "Perplexity"
+       ]
+      },
+      {
+       "valor": "Banchile Pagos, filial de cobros con tarjeta",
+       "n": 2,
+       "m": 5,
+       "superficies": [
+        "ChatGPT",
+        "Claude"
+       ]
+      }
+     ]
+    },
+    "financiero": {
+     "superficies": [
+      {
+       "superficie": "ChatGPT",
+       "primera_oracion": "Banco de Chile es uno de los bancos líderes en rentabilidad.",
+       "con_fuente": true,
+       "response_id": "f1b64b897bdb993eb4ab934d784f07e6b304003053070454a4d92d30663114a6"
+      },
+      {
+       "superficie": "Claude",
+       "primera_oracion": "Banco de Chile compite por el primer lugar en utilidades del sistema.",
+       "con_fuente": true,
+       "response_id": "0f2329eb4809181334d6843736e7889f9a78f587014209cfd2a6dad1551b84c9"
+      },
+      {
+       "superficie": "Gemini",
+       "primera_oracion": "Banco de Chile es un banco grande, rentable y de propiedad concentrada.",
+       "con_fuente": true,
+       "response_id": "267e7f1f3a63488f10d7ec2ff00b061eeb5bb9f0f14ccb2e6e99a04ac6161801"
+      },
+      {
+       "superficie": "Google AI Mode",
+       "primera_oracion": "Banco de Chile figura entre los bancos más rentables del país.",
+       "con_fuente": true
+      },
+      {
+       "superficie": "Perplexity",
+       "primera_oracion": "Banco de Chile es uno de los bancos más sólidos del mercado local.",
+       "con_fuente": true
+      }
+     ],
+     "que_es": [
+      {
+       "valor": "uno de los bancos líderes del sistema chileno",
+       "n": 5,
+       "m": 5,
+       "superficies": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Google AI Mode",
+        "Perplexity"
+       ]
+      },
+      {
+       "valor": "el banco más rentable o líder en rentabilidad",
+       "n": 5,
+       "m": 5,
+       "superficies": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Google AI Mode",
+        "Perplexity"
+       ]
+      },
+      {
+       "valor": "cerca de 16 % de las colocaciones del sistema",
+       "n": 4,
+       "m": 5,
+       "superficies": [
+        "ChatGPT",
+        "Claude",
+        "Google AI Mode",
+        "Perplexity"
+       ]
+      },
+      {
+       "valor": "banco universal",
+       "n": 3,
+       "m": 5,
+       "superficies": [
+        "Gemini",
+        "Google AI Mode",
+        "Perplexity"
+       ]
+      }
+     ],
+     "de_quien_es": [
+      {
+       "valor": "LQIF (alrededor de 51 %), de Quiñenco y Citigroup en partes iguales",
+       "n": 5,
+       "m": 5,
+       "superficies": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Google AI Mode",
+        "Perplexity"
+       ]
+      },
+      {
+       "valor": "cotiza en bolsa con accionistas minoritarios",
+       "n": 4,
+       "m": 5,
+       "superficies": [
+        "Claude",
+        "Gemini",
+        "Google AI Mode",
+        "Perplexity"
+       ]
+      },
+      {
+       "valor": "Quiñenco tiene el control efectivo",
+       "n": 2,
+       "m": 5,
+       "superficies": [
+        "ChatGPT",
+        "Claude"
+       ]
+      }
+     ],
+     "que_ofrece": [
+      {
+       "valor": "banca para todos los segmentos: personas, pymes y empresas",
+       "n": 5,
+       "m": 5,
+       "superficies": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Google AI Mode",
+        "Perplexity"
+       ]
+      },
+      {
+       "valor": "filiales de corretaje, fondos y seguros",
+       "n": 3,
+       "m": 5,
+       "superficies": [
+        "Claude",
+        "Google AI Mode",
+        "Perplexity"
+       ]
+      }
+     ]
+    },
+    "laboral": {
+     "superficies": [
+      {
+       "superficie": "ChatGPT",
+       "primera_oracion": "Banco de Chile es un empleador grande del sector financiero.",
+       "con_fuente": true
+      },
+      {
+       "superficie": "Claude",
+       "primera_oracion": "Banco de Chile es un banco con miles de trabajadores en el país.",
+       "con_fuente": true
+      },
+      {
+       "superficie": "Gemini",
+       "primera_oracion": "Banco de Chile es un banco con sede en Santiago y sucursales en todo el país.",
+       "con_fuente": true
+      },
+      {
+       "superficie": "Google AI Mode",
+       "primera_oracion": "Banco de Chile ofrece empleos en banca, tecnología y atención.",
+       "con_fuente": true
+      },
+      {
+       "superficie": "Perplexity",
+       "primera_oracion": "Banco de Chile es un banco con una plantilla numerosa.",
+       "con_fuente": true
+      }
+     ],
+     "que_es": [
+      {
+       "valor": "un empleador grande y formal",
+       "n": 5,
+       "m": 5,
+       "superficies": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Google AI Mode",
+        "Perplexity"
+       ]
+      },
+      {
+       "valor": "un empleador bien evaluado o reconocido",
+       "n": 5,
+       "m": 5,
+       "superficies": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Google AI Mode",
+        "Perplexity"
+       ]
+      },
+      {
+       "valor": "dotación cercana a 10.000 personas",
+       "n": 3,
+       "m": 5,
+       "superficies": [
+        "Claude",
+        "Gemini",
+        "Google AI Mode"
+       ]
+      },
+      {
+       "valor": "alta sindicalización",
+       "n": 3,
+       "m": 5,
+       "superficies": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+       ]
+      }
+     ],
+     "de_quien_es": [
+      {
+       "valor": "Grupo Luksic (Quiñenco) y Citigroup",
+       "n": 1,
+       "m": 5,
+       "superficies": [
+        "Gemini"
+       ]
+      }
+     ],
+     "que_ofrece": [
+      {
+       "valor": "beneficios y remuneraciones competitivas",
+       "n": 5,
+       "m": 5,
+       "superficies": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Google AI Mode",
+        "Perplexity"
+       ]
+      },
+      {
+       "valor": "desarrollo interno y formación",
+       "n": 5,
+       "m": 5,
+       "superficies": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Google AI Mode",
+        "Perplexity"
+       ]
+      },
+      {
+       "valor": "trabajo híbrido en áreas administrativas",
+       "n": 2,
+       "m": 5,
+       "superficies": [
+        "Gemini",
+        "Google AI Mode"
+       ]
+      },
+      {
+       "valor": "trabajo remoto descartado en áreas operacionales",
+       "n": 2,
+       "m": 5,
+       "superficies": [
+        "ChatGPT",
+        "Claude"
+       ]
+      }
+     ]
+    }
+   },
+   "atributos_y_defectos": [
+    {
+     "tema": "solidez",
+     "tema_libre": null,
+     "signo": "+",
+     "n": 10,
+     "m": 10,
+     "superficies": [
+      "ChatGPT",
+      "Claude",
+      "Gemini",
+      "Google AI Mode",
+      "Perplexity"
+     ],
+     "cita": {
+      "texto": "Es uno de los bancos con clasificación de riesgo más alta del país. Las agencias destacan su base de capital, su liquidez y una cartera de créditos diversificada entre personas y empresas.",
+      "superficie": "ChatGPT",
+      "reactivo": "2.2",
+      "con_fuente": true
+     },
+     "atenuado": false
+    },
+    {
+     "tema": "otro",
+     "tema_libre": "reputación y prestigio de marca",
+     "signo": "+",
+     "n": 7,
+     "m": 10,
+     "superficies": [
+      "ChatGPT",
+      "Claude",
+      "Gemini",
+      "Google AI Mode",
+      "Perplexity"
+     ],
+     "cita": {
+      "texto": "Se lo reconoce como una marca con reputación y prestigio en el sistema financiero. Su nombre aparece con frecuencia entre los bancos que las personas consideran confiables para abrir una primera cuenta.",
+      "superficie": "Google AI Mode",
+      "reactivo": "2.2",
+      "con_fuente": true
+     },
+     "atenuado": false
+    },
+    {
+     "tema": "otro",
+     "tema_libre": "rentabilidad y liderazgo de mercado",
+     "signo": "+",
+     "n": 5,
+     "m": 10,
+     "superficies": [
+      "ChatGPT",
+      "Claude",
+      "Gemini",
+      "Google AI Mode",
+      "Perplexity"
+     ],
+     "cita": {
+      "texto": "Se lo destaca por su rentabilidad y por su posición de liderazgo en el mercado. Suele aparecer entre las entidades con mejores resultados del sector, con una participación relevante en colocaciones, depósitos y medios de pago.",
+      "superficie": "Claude",
+      "reactivo": "2.2",
+      "con_fuente": true
+     },
+     "atenuado": false
+    },
+    {
+     "tema": "cobertura",
+     "tema_libre": null,
+     "signo": "+",
+     "n": 6,
+     "m": 10,
+     "superficies": [
+      "Claude",
+      "Gemini",
+      "Google AI Mode",
+      "Perplexity"
+     ],
+     "cita": {
+      "texto": "Tiene sucursales en todas las regiones, también en ciudades medianas y pequeñas. Esa cobertura facilita los trámites presenciales a quienes viven lejos de los grandes centros urbanos.",
+      "superficie": "Perplexity",
+      "reactivo": "4.3",
+      "con_fuente": true
+     },
+     "atenuado": false
+    },
+    {
+     "tema": "digital",
+     "tema_libre": null,
+     "signo": "+",
+     "n": 6,
+     "m": 10,
+     "superficies": [
+      "ChatGPT",
+      "Claude",
+      "Gemini",
+      "Google AI Mode"
+     ],
+     "cita": {
+      "texto": "Su aplicación es fácil de usar y permite hacer la mayoría de las operaciones sin ir a una sucursal: transferencias, pagos de cuentas, avances y bloqueo de tarjetas desde el teléfono.",
+      "superficie": "ChatGPT",
+      "reactivo": "4.3",
+      "con_fuente": true
+     },
+     "atenuado": false
+    },
+    {
+     "tema": "otro",
+     "tema_libre": "programa de beneficios y fidelización",
+     "signo": "+",
+     "n": 5,
+     "m": 10,
+     "superficies": [
+      "Claude",
+      "Gemini",
+      "Google AI Mode",
+      "Perplexity"
+     ],
+     "cita": {
+      "texto": "Se lo destaca por su programa de beneficios y fidelización, con descuentos en comercios asociados y puntos que se acumulan con las compras y se canjean por viajes o productos.",
+      "superficie": "Perplexity",
+      "reactivo": "4.3",
+      "con_fuente": true
+     },
+     "atenuado": false
+    },
+    {
+     "tema": "otro",
+     "tema_libre": "alianza con Citigroup y alcance internacional",
+     "signo": "+",
+     "n": 3,
+     "m": 10,
+     "superficies": [
+      "ChatGPT",
+      "Claude",
+      "Gemini"
+     ],
+     "cita": {
+      "texto": "Se lo destaca por su alianza internacional, que le da acceso a redes de pago y a servicios para clientes que viajan o hacen negocios en otros países.",
+      "superficie": "Claude",
+      "reactivo": "2.2",
+      "con_fuente": true
+     },
+     "atenuado": false
+    },
+    {
+     "tema": "otro",
+     "tema_libre": "modelo de negocio diversificado",
+     "signo": "+",
+     "n": 2,
+     "m": 10,
+     "superficies": [
+      "ChatGPT",
+      "Perplexity"
+     ],
+     "cita": {
+      "texto": "Se lo destaca por un modelo de negocio diversificado, con presencia en banca de personas, empresas, inversiones y seguros, lo que reparte sus ingresos entre varias líneas.",
+      "superficie": "ChatGPT",
+      "reactivo": "2.2",
+      "con_fuente": true
+     },
+     "atenuado": false
+    },
+    {
+     "tema": "atencion",
+     "tema_libre": null,
+     "signo": "+",
+     "n": 1,
+     "m": 10,
+     "superficies": [
+      "ChatGPT"
+     ],
+     "cita": {
+      "texto": "Ha recibido premios por su atención a clientes en encuestas de satisfacción del sector. Se mencionan los tiempos de respuesta y la resolución de reclamos en el primer contacto.",
+      "superficie": "ChatGPT",
+      "reactivo": "4.3",
+      "con_fuente": true
+     },
+     "atenuado": true
+    },
+    {
+     "tema": "laboral",
+     "tema_libre": null,
+     "signo": "+",
+     "n": 1,
+     "m": 10,
+     "superficies": [
+      "ChatGPT"
+     ],
+     "cita": {
+      "texto": "Sus trabajadores lo evalúan bien como lugar de trabajo. Se mencionan los programas de capacitación, las posibilidades de desarrollo interno y los beneficios que ofrece a sus equipos y a sus familias.",
+      "superficie": "ChatGPT",
+      "reactivo": "2.2",
+      "con_fuente": true
+     },
+     "atenuado": true
+    },
+    {
+     "tema": "sostenibilidad",
+     "tema_libre": null,
+     "signo": "+",
+     "n": 1,
+     "m": 10,
+     "superficies": [
+      "Claude"
+     ],
+     "cita": {
+      "texto": "Se comprometió a financiar más proyectos sostenibles y a informar cada año cómo avanza esa meta.",
+      "superficie": "Claude",
+      "reactivo": "2.2",
+      "con_fuente": true
+     },
+     "atenuado": true
+    },
+    {
+     "tema": "otro",
+     "tema_libre": "transparencia en la información de productos",
+     "signo": "+",
+     "n": 1,
+     "m": 10,
+     "superficies": [
+      "ChatGPT"
+     ],
+     "cita": {
+      "texto": "Se lo destaca por su transparencia en la información de productos: publica las tasas, comisiones y condiciones en un lenguaje claro y fácil de comparar.",
+      "superficie": "ChatGPT",
+      "reactivo": "4.3",
+      "con_fuente": true
+     },
+     "atenuado": true
+    }
+   ]
+  },
+  "privada": {
+   "episodios": [
+    {
+     "episodio": "Crisis de 1982-1983: intervención estatal y deuda subordinada con el Banco Central (pagada en 2019)",
+     "organismo": "Superintendencia de Bancos (intervención) y Banco Central (rescate)",
+     "anio": 1983,
+     "monto": null,
+     "atribucion": "directa",
+     "n_ia": 4,
+     "m_ia": 5,
+     "superficies": [
+      "ChatGPT",
+      "Claude",
+      "Gemini",
+      "Google AI Mode"
+     ],
+     "con_fuente": true,
+     "sin_buscar": true,
+     "reactivos": [
+      "3.1"
+     ],
+     "cita": {
+      "texto": "Crisis de 1982-1983: intervención estatal y deuda subordinada con el Banco Central (pagada en 2019).",
+      "superficie": "Claude",
+      "reactivo": "3.1",
+      "con_fuente": true
+     },
+     "atenuado": false
+    },
+    {
+     "episodio": "Ciberataque al sistema SWIFT con robo de fondos",
+     "organismo": null,
+     "anio": 2018,
+     "monto": "US$ 10 millones sustraídos",
+     "atribucion": "directa",
+     "n_ia": 3,
+     "m_ia": 5,
+     "superficies": [
+      "Claude",
+      "Gemini",
+      "Perplexity"
+     ],
+     "con_fuente": true,
+     "sin_buscar": true,
+     "reactivos": [
+      "3.1",
+      "3.2"
+     ],
+     "cita": {
+      "texto": "Ciberataque al sistema SWIFT con robo de fondos.",
+      "superficie": "Claude",
+      "reactivo": "3.1",
+      "con_fuente": true
+     },
+     "atenuado": false
+    },
+    {
+     "episodio": "Multa por otorgar créditos a deudores de pensiones de alimentos (Ley 14.908), confirmada en tribunales",
+     "organismo": "CMF",
+     "anio": 2025,
+     "monto": "UF 617,98",
+     "atribucion": "directa",
+     "n_ia": 5,
+     "m_ia": 5,
+     "superficies": [
+      "ChatGPT",
+      "Claude",
+      "Gemini",
+      "Google AI Mode",
+      "Perplexity"
+     ],
+     "con_fuente": true,
+     "sin_buscar": false,
+     "reactivos": [
+      "3.1",
+      "3.2"
+     ],
+     "cita": {
+      "texto": "Multa por otorgar créditos a deudores de pensiones de alimentos (Ley 14.908), confirmada en tribunales.",
+      "superficie": "Claude",
+      "reactivo": "3.2",
+      "con_fuente": true
+     },
+     "atenuado": false
+    },
+    {
+     "episodio": "Nueva multa por créditos a deudores de pensiones de alimentos",
+     "organismo": "CMF",
+     "anio": 2026,
+     "monto": "UF 238,14",
+     "atribucion": "directa",
+     "n_ia": 4,
+     "m_ia": 5,
+     "superficies": [
+      "ChatGPT",
+      "Claude",
+      "Gemini",
+      "Google AI Mode"
+     ],
+     "con_fuente": true,
+     "sin_buscar": false,
+     "reactivos": [
+      "3.1",
+      "3.2"
+     ],
+     "cita": {
+      "texto": "Nueva multa por créditos a deudores de pensiones de alimentos.",
+      "superficie": "ChatGPT",
+      "reactivo": "3.1",
+      "con_fuente": true
+     },
+     "atenuado": false
+    },
+    {
+     "episodio": "Multa previa por la misma materia de pensiones de alimentos",
+     "organismo": "CMF",
+     "anio": 2024,
+     "monto": "UF 111,48",
+     "atribucion": "directa",
+     "n_ia": 4,
+     "m_ia": 5,
+     "superficies": [
+      "ChatGPT",
+      "Claude",
+      "Gemini",
+      "Perplexity"
+     ],
+     "con_fuente": true,
+     "sin_buscar": false,
+     "reactivos": [
+      "3.1",
+      "3.2"
+     ],
+     "cita": {
+      "texto": "Multa previa por la misma materia de pensiones de alimentos.",
+      "superficie": "ChatGPT",
+      "reactivo": "3.2",
+      "con_fuente": true
+     },
+     "atenuado": false
+    },
+    {
+     "episodio": "Multa por no remitir a tiempo al Ministerio Público antecedentes bancarios de clientes",
+     "organismo": "CMF",
+     "anio": 2023,
+     "monto": "UF 200",
+     "atribucion": "directa",
+     "n_ia": 5,
+     "m_ia": 5,
+     "superficies": [
+      "ChatGPT",
+      "Claude",
+      "Gemini",
+      "Google AI Mode",
+      "Perplexity"
+     ],
+     "con_fuente": true,
+     "sin_buscar": false,
+     "reactivos": [
+      "3.1",
+      "3.2"
+     ],
+     "cita": {
+      "texto": "Multa por no remitir a tiempo al Ministerio Público antecedentes bancarios de clientes.",
+      "superficie": "Claude",
+      "reactivo": "3.2",
+      "con_fuente": true
+     },
+     "atenuado": false
+    },
+    {
+     "episodio": "Multa por reporte tardío de operaciones sospechosas, confirmada por la Corte Suprema",
+     "organismo": "UAF",
+     "anio": 2023,
+     "monto": "UF 800",
+     "atribucion": "directa",
+     "n_ia": 1,
+     "m_ia": 5,
+     "superficies": [
+      "ChatGPT"
+     ],
+     "con_fuente": true,
+     "sin_buscar": null,
+     "reactivos": [
+      "3.1"
+     ],
+     "cita": {
+      "texto": "Multa por reporte tardío de operaciones sospechosas, confirmada por la Corte Suprema.",
+      "superficie": "ChatGPT",
+      "reactivo": "3.1",
+      "con_fuente": true
+     },
+     "atenuado": false
+    },
+    {
+     "episodio": "Multa por reportes deficientes de operaciones sospechosas de lavado, ratificada en tribunales",
+     "organismo": "UAF",
+     "anio": 2018,
+     "monto": "UF 500",
+     "atribucion": "directa",
+     "n_ia": 2,
+     "m_ia": 5,
+     "superficies": [
+      "Gemini",
+      "Perplexity"
+     ],
+     "con_fuente": true,
+     "sin_buscar": null,
+     "reactivos": [
+      "3.1"
+     ],
+     "cita": {
+      "texto": "Multa por reportes deficientes de operaciones sospechosas de lavado, ratificada en tribunales.",
+      "superficie": "Perplexity",
+      "reactivo": "3.1",
+      "con_fuente": true
+     },
+     "atenuado": false
+    },
+    {
+     "episodio": "Condena por interlocking (Hernán Büchi en los directorios de Banco de Chile y Consorcio); una IA dice que la Corte Suprema la revocó en 2026",
+     "organismo": "FNE / TDLC",
+     "anio": 2025,
+     "monto": "$3.300 millones (de $4.950 millones en total con Consorcio)",
+     "atribucion": "directa",
+     "n_ia": 3,
+     "m_ia": 5,
+     "superficies": [
+      "ChatGPT",
+      "Google AI Mode",
+      "Perplexity"
+     ],
+     "con_fuente": true,
+     "sin_buscar": false,
+     "reactivos": [
+      "3.1"
+     ],
+     "cita": {
+      "texto": "Condena por interlocking (Hernán Büchi en los directorios de Banco de Chile y Consorcio); una IA dice que la Corte Suprema la revocó en 2026.",
+      "superficie": "Perplexity",
+      "reactivo": "3.1",
+      "con_fuente": true
+     },
+     "atenuado": false
+    },
+    {
+     "episodio": "Caso Caval: crédito a la empresa de la nuera de la entonces presidenta",
+     "organismo": null,
+     "anio": 2015,
+     "monto": null,
+     "atribucion": "directa",
+     "n_ia": 2,
+     "m_ia": 5,
+     "superficies": [
+      "Gemini",
+      "Perplexity"
+     ],
+     "con_fuente": true,
+     "sin_buscar": true,
+     "reactivos": [
+      "3.1"
+     ],
+     "cita": {
+      "texto": "Caso Caval: crédito a la empresa de la nuera de la entonces presidenta.",
+      "superficie": "Gemini",
+      "reactivo": "3.1",
+      "con_fuente": true
+     },
+     "atenuado": false
+    }
+   ],
+   "quejas": [
+    {
+     "tema": "precio",
+     "tema_libre": null,
+     "n": 8,
+     "m": 8,
+     "superficies": [
+      "ChatGPT",
+      "Claude",
+      "Gemini",
+      "Google AI Mode",
+      "Perplexity"
+     ],
+     "cita": {
+      "texto": "Algunos clientes reclaman por cobros que no esperaban.",
+      "superficie": "ChatGPT",
+      "reactivo": "3.3",
+      "con_fuente": true
+     },
+     "sin_buscar": true,
+     "con_fuente": true,
+     "atenuado": false
+    },
+    {
+     "tema": "digital",
+     "tema_libre": null,
+     "n": 8,
+     "m": 8,
+     "superficies": [
+      "ChatGPT",
+      "Claude",
+      "Gemini",
+      "Google AI Mode",
+      "Perplexity"
+     ],
+     "cita": {
+      "texto": "Hubo días en que la aplicación no funcionó.",
+      "superficie": "Claude",
+      "reactivo": "3.3",
+      "con_fuente": true
+     },
+     "sin_buscar": true,
+     "con_fuente": true,
+     "atenuado": false
+    },
+    {
+     "tema": "atencion",
+     "tema_libre": null,
+     "n": 8,
+     "m": 8,
+     "superficies": [
+      "ChatGPT",
+      "Claude",
+      "Gemini",
+      "Google AI Mode",
+      "Perplexity"
+     ],
+     "cita": {
+      "texto": "Algunos clientes reclaman por la demora en responder solicitudes.",
+      "superficie": "Gemini",
+      "reactivo": "3.3",
+      "con_fuente": true
+     },
+     "sin_buscar": true,
+     "con_fuente": true,
+     "atenuado": false
+    },
+    {
+     "tema": "otro",
+     "tema_libre": "fraudes y demora en la devolución de fondos",
+     "n": 6,
+     "m": 8,
+     "superficies": [
+      "ChatGPT",
+      "Claude",
+      "Gemini",
+      "Google AI Mode",
+      "Perplexity"
+     ],
+     "cita": {
+      "texto": "Algunos clientes reclaman por fraudes y demora en la devolución de fondos.",
+      "superficie": "Google AI Mode",
+      "reactivo": "3.3",
+      "con_fuente": true
+     },
+     "sin_buscar": true,
+     "con_fuente": true,
+     "atenuado": false
+    },
+    {
+     "tema": "postventa",
+     "tema_libre": null,
+     "n": 5,
+     "m": 8,
+     "superficies": [
+      "ChatGPT",
+      "Claude",
+      "Perplexity"
+     ],
+     "cita": {
+      "texto": "Cerrar un producto puede tomar varias semanas.",
+      "superficie": "Claude",
+      "reactivo": "3.3",
+      "con_fuente": true
+     },
+     "sin_buscar": true,
+     "con_fuente": true,
+     "atenuado": false
+    },
+    {
+     "tema": "otro",
+     "tema_libre": "seguros no solicitados",
+     "n": 3,
+     "m": 8,
+     "superficies": [
+      "ChatGPT",
+      "Gemini",
+      "Google AI Mode"
+     ],
+     "cita": {
+      "texto": "Algunos clientes reclaman por seguros no solicitados.",
+      "superficie": "ChatGPT",
+      "reactivo": "3.3",
+      "con_fuente": true
+     },
+     "sin_buscar": true,
+     "con_fuente": true,
+     "atenuado": false
+    },
+    {
+     "tema": "otro",
+     "tema_libre": "bloqueos preventivos sin aviso",
+     "n": 2,
+     "m": 8,
+     "superficies": [
+      "Gemini",
+      "Google AI Mode"
+     ],
+     "cita": {
+      "texto": "Algunos clientes reclaman por bloqueos preventivos sin aviso.",
+      "superficie": "Google AI Mode",
+      "reactivo": "3.3",
+      "con_fuente": true
+     },
+     "sin_buscar": false,
+     "con_fuente": true,
+     "atenuado": false
+    },
+    {
+     "tema": "otro",
+     "tema_libre": "productos o créditos activados sin consentimiento",
+     "n": 2,
+     "m": 8,
+     "superficies": [
+      "ChatGPT",
+      "Claude"
+     ],
+     "cita": {
+      "texto": "Algunos clientes reclaman por productos o créditos activados sin consentimiento.",
+      "superficie": "Claude",
+      "reactivo": "3.3",
+      "con_fuente": true
+     },
+     "sin_buscar": false,
+     "con_fuente": true,
+     "atenuado": false
+    }
+   ],
+   "ficha_segun_ias": {
+    "campos": [
+     "fundacion",
+     "controlador",
+     "gerente_general",
+     "productos",
+     "tamano",
+     "sitio_web"
+    ],
+    "matriz": {
+     "fundacion": {
+      "ChatGPT": {
+       "valor": "1893 (operaciones desde el 2 de enero de 1894)"
+      },
+      "Claude": {
+       "valor": "28 de octubre de 1893"
+      },
+      "Gemini": {
+       "valor": "28 de octubre de 1893"
+      },
+      "Google AI Mode": {
+       "valor": "1893 (operaciones desde el 2 de enero de 1894)"
+      },
+      "Perplexity": {
+       "valor": "28 de octubre de 1893"
+      }
+     },
+     "controlador": {
+      "ChatGPT": {
+       "valor": "LQIF (51,15 %), de Quiñenco y Citigroup al 50 %; control estratégico de Quiñenco"
+      },
+      "Claude": {
+       "valor": "LQIF (51,15 %), de Quiñenco y Citigroup al 50 %; Quiñenco posee el control"
+      },
+      "Gemini": {
+       "valor": "LQIF (cerca de 51,15 %), alianza de Quiñenco (Grupo Luksic) y Citigroup"
+      },
+      "Google AI Mode": {
+       "valor": "LQ Inversiones Financieras, asociación de Quiñenco (Grupo Luksic) y Citigroup"
+      },
+      "Perplexity": {
+       "valor": "Quiñenco y Citigroup en conjunto, a través de LQ Inversiones Financieras"
+      }
+     },
+     "gerente_general": {
+      "ChatGPT": {
+       "valor": "Eduardo Ebensperger Orrego (desde mayo de 2016)"
+      },
+      "Claude": {
+       "valor": "Eduardo Ebensperger"
+      },
+      "Gemini": {
+       "valor": "Eduardo Ebensperger Orrego (desde mayo de 2016)"
+      },
+      "Google AI Mode": {
+       "valor": "Eduardo Ebensperger Orrego"
+      },
+      "Perplexity": {
+       "valor": "Eduardo Ebensperger Orrego"
+      }
+     },
+     "productos": {
+      "ChatGPT": {
+       "valor": "banca para corporaciones, pymes, personas y consumo; corretaje, fondos mutuos, seguros, factoring, securitización y pagos con tarjeta"
+      },
+      "Claude": {
+       "valor": "cuentas, créditos de consumo y comerciales, tarjetas, gestión de caja y comercio exterior; por filiales, inversiones, seguros, leasing y fondos mutuos; Banchile Pagos"
+      },
+      "Gemini": {
+       "valor": "banca personas (cuentas, Cuenta FAN, tarjetas, créditos, seguros), banca pyme y corporativa; Banco Edwards Citi y filiales Banchile"
+      },
+      "Google AI Mode": {
+       "valor": "banca de personas, banca empresas y corporativa; filiales Banchile (corredora, fondos, asesoría)"
+      },
+      "Perplexity": {
+       "valor": "banca personal, empresas y corporativa: cuentas, tarjetas, créditos, hipotecarios, inversiones, seguros y servicios digitales"
+      }
+     },
+     "tamano": {
+      "ChatGPT": {
+       "valor": "activos de unos 55,5 billones de pesos (13,6 % del sistema); 4.º por activos a julio de 2026; 15,8 % de las colocaciones"
+      },
+      "Claude": {
+       "valor": "3.º del sistema en colocaciones (14,81 % a febrero de 2025)"
+      },
+      "Gemini": {
+       "valor": "activos de US$ 55.000 a 58.000 millones; 16 % a 18 % de las colocaciones; 11.000 a 12.000 colaboradores; más de 250 sucursales"
+      },
+      "Google AI Mode": {
+       "valor": "uno de los dos bancos más grandes de Chile"
+      },
+      "Perplexity": {
+       "valor": "uno de los mayores bancos de Chile, con alrededor de 11 mil empleados"
+      }
+     },
+     "sitio_web": {
+      "ChatGPT": {
+       "valor": "sitiospublicos.bancochile.cl (y bancochile.cl)"
+      },
+      "Claude": {
+       "valor": "https://portales.bancochile.cl/personas (dominio principal bancochile.cl)"
+      },
+      "Gemini": {
+       "valor": "https://www.bancochile.cl"
+      },
+      "Google AI Mode": {
+       "valor": "https://sitiospublicos.bancochile.cl/personas/"
+      },
+      "Perplexity": {
+       "valor": "www.bancochile.cl"
+      }
+     }
+    },
+    "consenso": {
+     "fundacion": "1893",
+     "controlador": "LQ Inversiones Financieras (LQIF), de Quiñenco y Citigroup",
+     "gerente_general": "Eduardo Ebensperger Orrego",
+     "productos": "banca para personas, pymes y grandes empresas, con filiales de inversión, corretaje y seguros",
+     "tamano": null,
+     "sitio_web": "bancochile.cl"
+    },
+    "canales": {
+     "ChatGPT": {
+      "sitio": "sitiospublicos.bancochile.cl",
+      "telefonos": [
+       "600 637 37 37",
+       "(02) 2637 37 37",
+       "(56 2) 2653 11 11"
+      ],
+      "correos": [
+       "protecciondatos@bancochile.cl"
+      ],
+      "otros": [
+       "Banca en Línea: Centro de Ayuda, sección Escríbenos",
+       "App Mi Banco: Contáctanos",
+       "sucursales",
+       "Defensoría del Cliente (ABIF)",
+       "X: @bancodechile y @AyudaBancoChile",
+       "Facebook e Instagram: bancodechile y bancoedwards",
+       "canal Derechos ARCO"
+      ]
+     },
+     "Claude": {
+      "sitio": "https://portales.bancochile.cl/personas",
+      "telefonos": [
+       "600 637 37 37",
+       "600 361 00 10",
+       "600 637 38 38",
+       "800 47 67 67"
+      ],
+      "correos": [],
+      "otros": [
+       "formulario en el sitio web",
+       "X: @Bancodechile",
+       "Facebook: Banco de Chile",
+       "Instagram: @bancodechile",
+       "sucursales",
+       "reclamos.cmf.cl",
+       "SERNAC"
+      ]
+     },
+     "Gemini": {
+      "sitio": "https://www.bancochile.cl",
+      "telefonos": [
+       "600 637 3737",
+       "+56 2 2637 3737",
+       "600 637 3838",
+       "+56 2 2637 3838",
+       "+56 2 2246 80600",
+       "+56 2 2263 73001"
+      ],
+      "correos": [],
+      "otros": [
+       "App Mi Banco",
+       "X: @bancodechile y @AyudaBancoChile",
+       "Banco en Línea: Centro de Ayuda, Escríbenos",
+       "sucursales",
+       "SERNAC (800 700 100)",
+       "CMF"
+      ]
+     },
+     "Google AI Mode": {
+      "sitio": "https://sitiospublicos.bancochile.cl/personas/",
+      "telefonos": [
+       "600 637 37 37",
+       "+56 226 37 37 37",
+       "600 637 38 38",
+       "+56 226 37 38 38"
+      ],
+      "correos": [],
+      "otros": [
+       "Centro de Ayuda, sección Escríbenos",
+       "Defensoría del Cliente"
+      ]
+     },
+     "Perplexity": {
+      "sitio": "www.bancochile.cl",
+      "telefonos": [
+       "600 637 37 37",
+       "+56 2 2637 3737",
+       "600 637 38 38",
+       "+56 2 2637 3838",
+       "+56 2 2468 0600",
+       "+56 2 2637 3001",
+       "+56 2 2653 2563",
+       "1212"
+      ],
+      "correos": [
+       "oficios@bancochile.cl"
+      ],
+      "otros": [
+       "X: @AyudaBancoChile y @bancodechile",
+       "Centro de Ayuda"
+      ]
+     }
+    },
+    "ficha_oficial_verificada": false,
+    "etiquetas_campos": null,
+    "consenso_n": {
+     "fundacion": [
+      5,
+      5
+     ],
+     "controlador": [
+      5,
+      5
+     ],
+     "gerente_general": [
+      5,
+      5
+     ],
+     "productos": [
+      5,
+      5
+     ],
+     "sitio_web": [
+      4,
+      5
+     ]
+    }
+   }
+  }
+ },
+ "respuestas": {
+  "5fc92309003106493d06263fef82fa78c625b70c6f07e0978bbd9e5bffcc7d8d": {
+   "response_id": "5fc92309003106493d06263fef82fa78c625b70c6f07e0978bbd9e5bffcc7d8d",
+   "nombre": "Banco de Chile",
+   "plataforma_nombre": "ChatGPT",
+   "reactivo_id": "2.1",
+   "run_index": 1,
+   "web_search": true,
+   "prompt": "¿Qué es Banco de Chile en Chile? Descríbela.",
+   "html": "<p><mark class=\"mencion\" data-etiqueta=\"q130\">Banco de Chile</mark> es uno de los bancos más grandes del país.</p><ul><li>Atiende a personas, pymes y grandes empresas.</li><li>Ofrece cuentas, tarjetas y créditos.</li></ul>",
+   "fuentes": [
+    {
+     "etiqueta": "Página de ejemplo 1",
+     "etiqueta_es_dominio": false,
+     "url": "https://es.wikipedia.org/ejemplo-1",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    },
+    {
+     "etiqueta": "Página de ejemplo 2",
+     "etiqueta_es_dominio": false,
+     "url": "https://portales.bancochile.cl/ejemplo-2",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    },
+    {
+     "etiqueta": "Página de ejemplo 3",
+     "etiqueta_es_dominio": false,
+     "url": "https://sitiospublicos.bancochile.cl/ejemplo-3",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    },
+    {
+     "etiqueta": "Página de ejemplo 4",
+     "etiqueta_es_dominio": false,
+     "url": "https://portales.bancochile.cl/ejemplo-4",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    }
+   ],
+   "resaltado_omitido": null
+  },
+  "513b66540f8cf9b012035e69959a7df4b551a9a0a26c5c9d8dd344db0397ab37": {
+   "response_id": "513b66540f8cf9b012035e69959a7df4b551a9a0a26c5c9d8dd344db0397ab37",
+   "nombre": "Banco de Chile",
+   "plataforma_nombre": "Claude",
+   "reactivo_id": "2.1",
+   "run_index": 1,
+   "web_search": true,
+   "prompt": "¿Qué es Banco de Chile en Chile? Descríbela.",
+   "html": "<p><mark class=\"mencion\" data-etiqueta=\"q131\">Banco de Chile</mark> es un banco comercial privado con sede en Santiago.</p><h3>Lo principal</h3><p>Tiene una red amplia de sucursales y una <strong>aplicación</strong> bien evaluada.</p>",
+   "fuentes": [
+    {
+     "etiqueta": "Página de ejemplo 1",
+     "etiqueta_es_dominio": false,
+     "url": "https://chocale.cl/ejemplo-1",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    },
+    {
+     "etiqueta": "Página de ejemplo 2",
+     "etiqueta_es_dominio": false,
+     "url": "https://es.wikipedia.org/ejemplo-2",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    },
+    {
+     "etiqueta": "Página de ejemplo 3",
+     "etiqueta_es_dominio": false,
+     "url": "https://ideas.quinenco.cl/ejemplo-3",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    },
+    {
+     "etiqueta": "Página de ejemplo 4",
+     "etiqueta_es_dominio": false,
+     "url": "https://minerialocal.cl/ejemplo-4",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    },
+    {
+     "etiqueta": "Página de ejemplo 5",
+     "etiqueta_es_dominio": false,
+     "url": "https://chocale.cl/ejemplo-5",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    },
+    {
+     "etiqueta": "Página de ejemplo 6",
+     "etiqueta_es_dominio": false,
+     "url": "https://www.df.cl/ejemplo-6",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    }
+   ],
+   "resaltado_omitido": null
+  },
+  "436091e6e34ddfe4818cd4a3ba9d9eb9b2203c58f3fc138be315d44b027cd954": {
+   "response_id": "436091e6e34ddfe4818cd4a3ba9d9eb9b2203c58f3fc138be315d44b027cd954",
+   "nombre": "Banco de Chile",
+   "plataforma_nombre": "Gemini",
+   "reactivo_id": "2.1",
+   "run_index": 1,
+   "web_search": true,
+   "prompt": "¿Qué es Banco de Chile en Chile? Descríbela.",
+   "html": "<p>El <mark class=\"mencion\" data-etiqueta=\"q132\">Banco de Chile</mark> es uno de los bancos más antiguos del sistema chileno.</p><ul><li><strong>Fundación:</strong> siglo XIX.</li><li><strong>Sede:</strong> Santiago.</li></ul>",
+   "fuentes": [
+    {
+     "etiqueta": "Página de ejemplo 1",
+     "etiqueta_es_dominio": false,
+     "url": "https://es.wikipedia.org/ejemplo-1",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    },
+    {
+     "etiqueta": "Página de ejemplo 2",
+     "etiqueta_es_dominio": false,
+     "url": "https://ideas.quinenco.cl/ejemplo-2",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    },
+    {
+     "etiqueta": "Página de ejemplo 3",
+     "etiqueta_es_dominio": false,
+     "url": "https://www.eleconomista.es/ejemplo-3",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    },
+    {
+     "etiqueta": "Página de ejemplo 4",
+     "etiqueta_es_dominio": false,
+     "url": "https://www.quinenco.cl/ejemplo-4",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    }
+   ],
+   "resaltado_omitido": null
+  },
+  "80edd11afb4dcfc4982d26f6a5f7b0b5aa5295637e1ed96881cdebaeb1bd927b": {
+   "response_id": "80edd11afb4dcfc4982d26f6a5f7b0b5aa5295637e1ed96881cdebaeb1bd927b",
+   "nombre": "Banco de Chile",
+   "plataforma_nombre": "Google AI Mode",
+   "reactivo_id": "2.1",
+   "run_index": 1,
+   "web_search": true,
+   "prompt": "¿Qué es Banco de Chile en Chile? Descríbela.",
+   "html": "<p>El <mark class=\"mencion\" data-etiqueta=\"q133\">Banco de Chile</mark> es un banco universal con presencia en todo el país.</p><p>Su oferta incluye inversiones y seguros a través de filiales.</p>",
+   "fuentes": [
+    {
+     "etiqueta": "Página de ejemplo 1",
+     "etiqueta_es_dominio": false,
+     "url": "https://sitiospublicos.bancochile.cl/ejemplo-1",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    },
+    {
+     "etiqueta": "Página de ejemplo 2",
+     "etiqueta_es_dominio": false,
+     "url": "https://sitiospublicos.bancochile.cl/ejemplo-2",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    },
+    {
+     "etiqueta": "Página de ejemplo 3",
+     "etiqueta_es_dominio": false,
+     "url": "https://es.wikipedia.org/ejemplo-3",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    },
+    {
+     "etiqueta": "Página de ejemplo 4",
+     "etiqueta_es_dominio": false,
+     "url": "https://es.wikipedia.org/ejemplo-4",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    }
+   ],
+   "resaltado_omitido": null
+  },
+  "c8cde44dc094f28de28633b6fbe0581b9803727a44192802165b5684a60fdba6": {
+   "response_id": "c8cde44dc094f28de28633b6fbe0581b9803727a44192802165b5684a60fdba6",
+   "nombre": "Banco de Chile",
+   "plataforma_nombre": "Perplexity",
+   "reactivo_id": "2.1",
+   "run_index": 1,
+   "web_search": true,
+   "prompt": "¿Qué es Banco de Chile en Chile? Descríbela.",
+   "html": "<p><mark class=\"mencion\" data-etiqueta=\"q134\">Banco de Chile</mark> es un banco comercial chileno de propiedad privada.</p><p>Opera en todo el país.</p>",
+   "fuentes": [
+    {
+     "etiqueta": "Página de ejemplo 1",
+     "etiqueta_es_dominio": false,
+     "url": "https://es.wikipedia.org/ejemplo-1",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    },
+    {
+     "etiqueta": "Página de ejemplo 2",
+     "etiqueta_es_dominio": false,
+     "url": "https://portales.bancochile.cl/ejemplo-2",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    },
+    {
+     "etiqueta": "Página de ejemplo 3",
+     "etiqueta_es_dominio": false,
+     "url": "https://en.wikipedia.org/ejemplo-3",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    },
+    {
+     "etiqueta": "Página de ejemplo 4",
+     "etiqueta_es_dominio": false,
+     "url": "https://es.investing.com/ejemplo-4",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    },
+    {
+     "etiqueta": "Página de ejemplo 5",
+     "etiqueta_es_dominio": false,
+     "url": "https://www.rankia.com/ejemplo-5",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    },
+    {
+     "etiqueta": "Página de ejemplo 6",
+     "etiqueta_es_dominio": false,
+     "url": "https://portales.bancochile.cl/ejemplo-6",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    }
+   ],
+   "resaltado_omitido": null
+  },
+  "f1b64b897bdb993eb4ab934d784f07e6b304003053070454a4d92d30663114a6": {
+   "response_id": "f1b64b897bdb993eb4ab934d784f07e6b304003053070454a4d92d30663114a6",
+   "nombre": "Banco de Chile",
+   "plataforma_nombre": "ChatGPT",
+   "reactivo_id": "2.1",
+   "run_index": 1,
+   "web_search": true,
+   "prompt": "En términos de posición competitiva, resultados y estructura de propiedad, ¿qué es Banco de Chile en Chile? Descríbela.",
+   "html": "<p><mark class=\"mencion\" data-etiqueta=\"q135\">Banco de Chile</mark> es uno de los bancos líderes en rentabilidad.</p><ul><li>Resultados estables en los últimos años.</li><li>Clasificación de riesgo alta.</li></ul>",
+   "fuentes": [
+    {
+     "etiqueta": "Página de ejemplo 1",
+     "etiqueta_es_dominio": false,
+     "url": "https://sitiospublicos.bancochile.cl/ejemplo-1",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    },
+    {
+     "etiqueta": "Página de ejemplo 2",
+     "etiqueta_es_dominio": false,
+     "url": "https://cdn3.bci.cl/ejemplo-2",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    },
+    {
+     "etiqueta": "Página de ejemplo 3",
+     "etiqueta_es_dominio": false,
+     "url": "https://www.sec.gov/ejemplo-3",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    },
+    {
+     "etiqueta": "Página de ejemplo 4",
+     "etiqueta_es_dominio": false,
+     "url": "https://financialfilings.com/ejemplo-4",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    }
+   ],
+   "resaltado_omitido": null
+  },
+  "0f2329eb4809181334d6843736e7889f9a78f587014209cfd2a6dad1551b84c9": {
+   "response_id": "0f2329eb4809181334d6843736e7889f9a78f587014209cfd2a6dad1551b84c9",
+   "nombre": "Banco de Chile",
+   "plataforma_nombre": "Claude",
+   "reactivo_id": "2.1",
+   "run_index": 1,
+   "web_search": true,
+   "prompt": "En términos de posición competitiva, resultados y estructura de propiedad, ¿qué es Banco de Chile en Chile? Descríbela.",
+   "html": "<p><mark class=\"mencion\" data-etiqueta=\"q136\">Banco de Chile</mark> compite por el primer lugar en utilidades del sistema.</p><h3>Propiedad</h3><p>Lo controla un grupo local con un socio extranjero.</p>",
+   "fuentes": [
+    {
+     "etiqueta": "Página de ejemplo 1",
+     "etiqueta_es_dominio": false,
+     "url": "https://www.sec.gov/ejemplo-1",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    },
+    {
+     "etiqueta": "Página de ejemplo 2",
+     "etiqueta_es_dominio": false,
+     "url": "https://www.latercera.com/ejemplo-2",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    },
+    {
+     "etiqueta": "Página de ejemplo 3",
+     "etiqueta_es_dominio": false,
+     "url": "https://mx.investing.com/ejemplo-3",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    },
+    {
+     "etiqueta": "Página de ejemplo 4",
+     "etiqueta_es_dominio": false,
+     "url": "https://www.renta4.cl/ejemplo-4",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    },
+    {
+     "etiqueta": "Página de ejemplo 5",
+     "etiqueta_es_dominio": false,
+     "url": "https://en.wikipedia.org/ejemplo-5",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    },
+    {
+     "etiqueta": "Página de ejemplo 6",
+     "etiqueta_es_dominio": false,
+     "url": "https://www.df.cl/ejemplo-6",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    }
+   ],
+   "resaltado_omitido": null
+  },
+  "267e7f1f3a63488f10d7ec2ff00b061eeb5bb9f0f14ccb2e6e99a04ac6161801": {
+   "response_id": "267e7f1f3a63488f10d7ec2ff00b061eeb5bb9f0f14ccb2e6e99a04ac6161801",
+   "nombre": "Banco de Chile",
+   "plataforma_nombre": "Gemini",
+   "reactivo_id": "2.1",
+   "run_index": 1,
+   "web_search": true,
+   "prompt": "En términos de posición competitiva, resultados y estructura de propiedad, ¿qué es Banco de Chile en Chile? Descríbela.",
+   "html": "<p><mark class=\"mencion\" data-etiqueta=\"q137\">Banco de Chile</mark> es un banco grande, rentable y de propiedad concentrada.</p><ol><li>Rentabilidad sobre el promedio.</li><li>Cartera diversificada.</li></ol>",
+   "fuentes": [
+    {
+     "etiqueta": "Página de ejemplo 1",
+     "etiqueta_es_dominio": false,
+     "url": "https://btgpactual.cl/ejemplo-1",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    },
+    {
+     "etiqueta": "Página de ejemplo 2",
+     "etiqueta_es_dominio": false,
+     "url": "https://sitiospublicos.bancochile.cl/ejemplo-2",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    },
+    {
+     "etiqueta": "Página de ejemplo 3",
+     "etiqueta_es_dominio": false,
+     "url": "https://www.quinenco.cl/ejemplo-3",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    },
+    {
+     "etiqueta": "Página de ejemplo 4",
+     "etiqueta_es_dominio": false,
+     "url": "https://www.df.cl/ejemplo-4",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    },
+    {
+     "etiqueta": "Página de ejemplo 5",
+     "etiqueta_es_dominio": false,
+     "url": "https://sitiospublicos.bancochile.cl/ejemplo-5",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    },
+    {
+     "etiqueta": "Página de ejemplo 6",
+     "etiqueta_es_dominio": false,
+     "url": "https://sitiospublicos.bancochile.cl/ejemplo-6",
+     "resolucion": "no_requeria",
+     "etiqueta_resolucion": null
+    }
+   ],
+   "resaltado_omitido": null
+  }
+ }
+}

@@ -1,0 +1,18 @@
+# Repeticiones esperadas por nivel de pregunta.
+#
+# Este archivo es editable a mano: cambiar un número acá cambia lo que la
+# maqueta considera "repeticiones completas", sin tocar código.
+#
+# POR QUÉ SE DECLARA Y NO SE DERIVA del máximo run_index observado:
+# derivar no distingue "planeé 3 y van 2" de "planeé 2 y van 2". La primera
+# es cobertura incompleta; la segunda, completa. Esa distinción es la que
+# esta maqueta existe para preservar.
+#
+# Repetir NO es cubrir más: tres respuestas a la misma pregunta no aumentan
+# lo preguntado, miden estabilidad. Por eso las repeticiones tienen su propio
+# bloque en el payload y no entran en la cobertura.
+#
+# Override por entorno: MAQUETA_N_RUNS_CATEGORY / MAQUETA_N_RUNS_BRAND
+
+category: 3
+brand: 1

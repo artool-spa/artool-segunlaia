@@ -1,0 +1,64 @@
+{
+  "_nota": "Respuesta de ejemplo escrita a mano para los tests; no es una respuesta de una IA. Conserva la forma del payload de generate_content de la API de Gemini con la herramienta google_search.",
+  "model_version": "gemini-3.6-flash",
+  "response_id": "resp-ejemplo-gemini-bancos",
+  "candidates": [
+    {
+      "content": {
+        "role": "model",
+        "parts": [
+          {
+            "text": "En Chile el sistema bancario lo supervisa la Comisión para el Mercado Financiero (CMF). Entre los bancos que suelen nombrarse están Banco de Chile, BancoEstado y Santander."
+          }
+        ]
+      },
+      "finish_reason": "STOP",
+      "grounding_metadata": {
+        "web_search_queries": [
+          "principales bancos en chile cmf"
+        ],
+        "grounding_chunks": [
+          {
+            "web": {
+              "title": "cmfchile.cl",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/EJEMPLO-1"
+            }
+          },
+          {
+            "web": {
+              "title": "bancoestado.cl",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/EJEMPLO-2"
+            }
+          }
+        ],
+        "grounding_supports": [
+          {
+            "grounding_chunk_indices": [
+              0
+            ],
+            "segment": {
+              "end_index": 87,
+              "text": "En Chile el sistema bancario lo supervisa la Comisión para el Mercado Financiero (CMF)."
+            }
+          },
+          {
+            "grounding_chunk_indices": [
+              0,
+              1
+            ],
+            "segment": {
+              "start_index": 88,
+              "end_index": 172,
+              "text": "Entre los bancos que suelen nombrarse están Banco de Chile, BancoEstado y Santander."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage_metadata": {
+    "prompt_token_count": 12,
+    "candidates_token_count": 60,
+    "total_token_count": 72
+  }
+}

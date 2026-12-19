@@ -1,0 +1,71 @@
+# Corte de entrenamiento declarado por cada proveedor.
+#
+# ESTO NO ES UNA MEDICIÓN NUESTRA. Es lo que cada proveedor publica, citado
+# con su rótulo literal, su URL y la fecha en que se consultó. La maqueta lo
+# muestra como dato de proveedor y no como resultado del barrido.
+#
+# La clave es el MODELO (`platform_detail`), no la plataforma. Si mañana una
+# superficie responde con otro snapshot, su corte NO se hereda: el modelo
+# nuevo no está acá y la maqueta dice "no declarado" en vez de mostrar una
+# fecha que ya no le corresponde. Una fecha vieja arrastrada a un modelo
+# nuevo sería indistinguible de una correcta.
+#
+# `fecha_iso` existe SOLO para ordenar y calcular la distancia entre cortes.
+# Lo que se muestra es `valor`, que es el literal del proveedor.
+
+modelos:
+  gpt-4o-2024-08-06:
+    fuente: "https://developers.openai.com/api/docs/models/gpt-4o"
+    consultada: "2026-09-21"
+    literal: "Oct 01, 2023 knowledge cutoff"
+    fechas:
+      - etiqueta: "Corte de entrenamiento"
+        valor: "1 de octubre de 2023"
+        fecha_iso: "2023-10-01"
+        principal: true
+    salvedad: >-
+      La fecha está declarada para la familia `gpt-4o`, no para este snapshot:
+      OpenAI lista los tres snapshots sin desagregar el corte. Atribuirla a
+      este snapshot es una extensión razonable, no una afirmación de la
+      fuente. El hueco es del proveedor.
+
+  claude-sonnet-4-6:
+    fuente: "https://platform.claude.com/docs/en/models/sonnet-4-6/overview"
+    consultada: "2026-09-21"
+    literal: >-
+      Reliable knowledge cutoff: The date through which the model's knowledge
+      is most extensive and reliable. Training data cutoff is the broader
+      range of data used.
+    fechas:
+      - etiqueta: "Conocimiento confiable"
+        valor: "agosto 2025"
+        fecha_iso: "2025-08-01"
+        principal: true
+      - etiqueta: "Datos de entrenamiento"
+        valor: "enero 2026"
+        fecha_iso: "2026-01-01"
+        principal: false
+    salvedad: >-
+      Se muestran las dos porque mostrar solo la de datos de entrenamiento le
+      prometería al lector cinco meses de conocimiento confiable que el
+      proveedor explícitamente no garantiza. La que responde la pregunta del
+      panel —hasta dónde sabe el modelo por sí mismo— es la de conocimiento
+      confiable.
+
+  gemini-3.6-flash:
+    fuente: "https://deepmind.google/models/model-cards/gemini-3-6-flash/"
+    consultada: "2026-09-21"
+    literal: >-
+      The knowledge cutoff date for Gemini 3.6 Flash is March 2026 – users can
+      expect updated information for some domains while in others they may
+      experience the model's knowledge is limited to January 2025
+    fechas:
+      - etiqueta: "Corte de entrenamiento"
+        valor: "marzo 2026"
+        fecha_iso: "2026-03-01"
+        principal: true
+    salvedad: >-
+      El propio proveedor relativiza la fecha: según el dominio, el corte
+      efectivo puede ser enero de 2025. No confundir con el "Latest update:
+      July 2026" de la documentación de la API, que es fecha de lanzamiento y
+      no de corte.

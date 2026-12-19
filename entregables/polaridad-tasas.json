@@ -1,0 +1,58 @@
+{
+  "claude-haiku-4-5@default": {
+    "in_por_respuesta": 2430.7,
+    "out_por_respuesta": 96.6,
+    "medida": true,
+    "respuestas_medidas": 188,
+    "modelo_efectivo": "claude-haiku-4-5-20251001"
+  },
+  "claude-opus-5-5@default": {
+    "in_por_respuesta": 3502.8,
+    "out_por_respuesta": 361.3,
+    "medida": true,
+    "respuestas_medidas": 70,
+    "modelo_efectivo": "claude-opus-5-5"
+  },
+  "claude-sonnet-5-5@default": {
+    "in_por_respuesta": 3179.2,
+    "out_por_respuesta": 139.8,
+    "medida": true,
+    "respuestas_medidas": 124,
+    "modelo_efectivo": "claude-sonnet-5-5"
+  },
+  "gemini-3.1-pro-preview@low": {
+    "in_por_respuesta": 1663.0,
+    "out_por_respuesta": 390.0,
+    "medida": true,
+    "respuestas_medidas": 39,
+    "modelo_efectivo": "gemini-3.1-pro-preview"
+  },
+  "gemini-3.8-flash@low": {
+    "in_por_respuesta": 1801.0,
+    "out_por_respuesta": 164.0,
+    "medida": true,
+    "respuestas_medidas": 156,
+    "modelo_efectivo": "gemini-3.8-flash"
+  },
+  "gpt-6-luna@default": {
+    "in_por_respuesta": 1692.0,
+    "out_por_respuesta": 274.0,
+    "medida": true,
+    "respuestas_medidas": 164,
+    "modelo_efectivo": "gpt-6-luna"
+  },
+  "gpt-6-sol@default": {
+    "in_por_respuesta": 1824.9,
+    "out_por_respuesta": 199.2,
+    "medida": true,
+    "respuestas_medidas": 54,
+    "modelo_efectivo": "gpt-6-sol"
+  },
+  "sonar-pro@default": {
+    "in_por_respuesta": 1234.0,
+    "out_por_respuesta": 65.0,
+    "medida": true,
+    "respuestas_medidas": 19,
+    "modelo_efectivo": "sonar-pro"
+  }
+}

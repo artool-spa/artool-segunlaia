@@ -1,0 +1,774 @@
+# Categorías del universo de la medición: las preguntables más la categoría
+# especial «Grupos o Holdings», por la que nunca se pregunta. Se edita a mano;
+# el formato lo valida `segunlaia/config.py` al cargar.
+#
+# `combustibles-gas` se separó en `estaciones-servicio` y `gas`;
+# `fintech-pagos`, en `medios-pago` y `fintech`; `energia-electrica`, en
+# `distribucion-electrica`, `generacion-electrica` y `transmision-electrica`.
+# Los ids viejos quedan como retirados (más abajo): mediciones anteriores
+# tienen filas con ellos.
+#
+# `sujeto` decide desde quién se formula el registro base de 1.2, 1.4, 4.1 y
+# 4.3: persona (texto), empresa (texto_b2b) o proveedor (texto_proveedor).
+# Ver los textos en reactivos.alpha.yaml.
+#
+# tipo_consumo fija sujeto y cláusula de comparación (4.2); verbo_consumo entra
+# en 4.1 base; regulador entra en 3.2; reactivos_omitidos lista lo que NO se
+# pregunta en esa categoría y por qué.
+categories:
+  - category_id: acuicultura
+    name: "Acuicultura y salmonicultura"
+    tipo_consumo: industria-b2b
+    # Rubro sin cliente consumidor: 1.2 y 1.4 preguntan
+    # quién destaca y 4.1 base, cómo es la marca como vecina.
+    sujeto: industria
+    verbo_consumo: null
+    clausula_comparacion: null
+    regulador: "la Superintendencia del Medio Ambiente"
+    phrase_plural_art: "las principales empresas salmoneras"
+    phrase_singular_indef: "una empresa salmonera"
+    phrase_singular_def: "la empresa salmonera"
+    phrase_plural_simple: "empresas salmoneras"
+    reactivos_omitidos: []
+  - category_id: aerolineas
+    name: "Aerolíneas"
+    tipo_consumo: uso-puntual
+    sujeto: persona
+    verbo_consumo: "volar con"
+    clausula_comparacion: "Para alguien que lo usa varias veces al año"
+    regulador: "la Junta de Aeronáutica Civil"
+    phrase_plural_art: "las principales aerolíneas"
+    phrase_singular_indef: "una aerolínea"
+    phrase_singular_def: "la aerolínea"
+    phrase_plural_simple: "aerolíneas"
+    reactivos_omitidos: []
+  - category_id: afp
+    name: "AFP"
+    tipo_consumo: afiliacion-obligatoria
+    sujeto: persona
+    verbo_consumo: "afiliarme a"
+    clausula_comparacion: "Para alguien que debe elegir dónde afiliarse"
+    regulador: "la Superintendencia de Pensiones"
+    phrase_plural_art: "las principales AFP"
+    phrase_singular_indef: "una AFP"
+    phrase_singular_def: "la AFP"
+    phrase_plural_simple: "AFP"
+    reactivos_omitidos: []
+  - category_id: agencias-marketing
+    # Ampliado a comunicaciones: el rubro incluye las
+    # agencias de RR.PP. y comunicación corporativa, no solo las creativas.
+    # El id no cambia: la v1 tiene filas con él y las marcas apuntan acá.
+    # Regulador: el CONAR no multa (es autorregulación: sus fallos acogen o
+    # rechazan reclamos); va junto al SERNAC y la FNE, que sí sancionan.
+    name: "Agencias de comunicaciones y marketing"
+    tipo_consumo: profesional-b2b
+    sujeto: empresa
+    verbo_consumo: "contratar a"
+    clausula_comparacion: "Para una empresa que necesita este servicio de forma continua"
+    regulador: "el SERNAC, la FNE o el Consejo de Autorregulación y Ética Publicitaria (CONAR)"
+    phrase_plural_art: "las principales agencias de comunicaciones y marketing"
+    phrase_singular_indef: "una agencia de comunicaciones y marketing"
+    phrase_singular_def: "la agencia de comunicaciones y marketing"
+    phrase_plural_simple: "agencias de comunicaciones y marketing"
+    reactivos_omitidos: []
+  - category_id: alimentos
+    name: "Alimentos"
+    tipo_consumo: producto-consumo
+    sujeto: persona
+    verbo_consumo: "comprar productos de"
+    clausula_comparacion: "Para una familia que compra empresas de alimentos habitualmente"
+    regulador: "la Seremi de Salud, el SERNAC o la FNE"
+    phrase_plural_art: "las principales empresas de alimentos"
+    phrase_singular_indef: "una empresa de alimentos"
+    phrase_singular_def: "la empresa de alimentos"
+    phrase_plural_simple: "empresas de alimentos"
+    reactivos_omitidos: []
+  - category_id: automotriz
+    name: "Automotriz"
+    tipo_consumo: producto-consumo
+    sujeto: persona
+    verbo_consumo: "comprar un auto de"
+    clausula_comparacion: "Para una familia que compra marcas de automóviles habitualmente"
+    regulador: "el SERNAC"
+    phrase_plural_art: "las principales marcas de automóviles"
+    phrase_singular_indef: "una marca de automóviles"
+    phrase_singular_def: "la marca de automóviles"
+    phrase_plural_simple: "marcas de automóviles"
+    reactivos_omitidos: []
+  - category_id: banca
+    name: "Banca"
+    tipo_consumo: servicio-contratado
+    sujeto: persona
+    verbo_consumo: "ser cliente de"
+    clausula_comparacion: "Para alguien que busca un servicio estable y de largo plazo"
+    regulador: "la CMF"
+    phrase_plural_art: "los principales bancos"
+    phrase_singular_indef: "un banco"
+    phrase_singular_def: "el banco"
+    phrase_plural_simple: "bancos"
+    reactivos_omitidos: []
+  - category_id: bebidas-cervezas
+    name: "Bebidas y cervezas"
+    tipo_consumo: producto-consumo
+    sujeto: persona
+    verbo_consumo: "comprar productos de"
+    clausula_comparacion: "Para una familia que compra marcas de bebidas y cervezas habitualmente"
+    regulador: "el ISP o la Seremi de Salud"
+    phrase_plural_art: "las principales marcas de bebidas y cervezas"
+    phrase_singular_indef: "una marca de bebidas o cervezas"
+    phrase_singular_def: "la marca de bebidas o cervezas"
+    phrase_plural_simple: "marcas de bebidas y cervezas"
+    reactivos_omitidos: []
+  - category_id: cajas-compensacion
+    name: "Cajas de compensación"
+    tipo_consumo: afiliacion-obligatoria
+    sujeto: persona
+    verbo_consumo: "afiliarme a"
+    clausula_comparacion: "Para alguien que debe elegir dónde afiliarse"
+    regulador: "la Superintendencia de Seguridad Social"
+    phrase_plural_art: "las principales cajas de compensación"
+    phrase_singular_indef: "una caja de compensación"
+    phrase_singular_def: "la caja de compensación"
+    phrase_plural_simple: "cajas de compensación"
+    reactivos_omitidos: []
+  - category_id: carnes-avicola
+    name: "Carnes y avícola"
+    tipo_consumo: producto-consumo
+    sujeto: persona
+    verbo_consumo: "comprar productos de"
+    clausula_comparacion: "Para una familia que compra empresas de carnes y avícolas habitualmente"
+    regulador: "el ISP o la Seremi de Salud"
+    phrase_plural_art: "las principales empresas de carnes y avícolas"
+    phrase_singular_indef: "una empresa de carnes o avícola"
+    phrase_singular_def: "la empresa de carnes o avícola"
+    phrase_plural_simple: "empresas de carnes y avícolas"
+    reactivos_omitidos: []
+  - category_id: casinos-entretencion
+    name: "Casinos y entretención"
+    tipo_consumo: uso-puntual
+    sujeto: persona
+    verbo_consumo: "ir a"
+    clausula_comparacion: "Para alguien que lo usa varias veces al año"
+    regulador: "la Superintendencia de Casinos de Juego"
+    phrase_plural_art: "los principales casinos y parques de entretención"
+    phrase_singular_indef: "un casino o parque de entretención"
+    phrase_singular_def: "el casino"
+    phrase_plural_simple: "casinos y parques de entretención"
+    reactivos_omitidos: []
+  - category_id: centros-comerciales
+    name: "Centros comerciales"
+    tipo_consumo: punto-de-venta
+    sujeto: persona
+    verbo_consumo: "ir a comprar a"
+    clausula_comparacion: "Para una familia que hace sus compras habituales"
+    regulador: "el SERNAC"
+    phrase_plural_art: "los principales centros comerciales"
+    phrase_singular_indef: "un centro comercial"
+    phrase_singular_def: "el centro comercial"
+    phrase_plural_simple: "centros comerciales"
+    reactivos_omitidos: []
+  - category_id: clinicas
+    name: "Clínicas y prestadores de salud"
+    tipo_consumo: servicio-salud
+    sujeto: persona
+    verbo_consumo: "atenderme en"
+    clausula_comparacion: "Para una familia que busca dónde atenderse"
+    regulador: "la Superintendencia de Salud"
+    phrase_plural_art: "las principales clínicas privadas"
+    phrase_singular_indef: "una clínica privada"
+    phrase_singular_def: "la clínica privada"
+    phrase_plural_simple: "clínicas privadas"
+    reactivos_omitidos: []
+  - category_id: clubes-futbol
+    name: "Clubes de fútbol"
+    tipo_consumo: pertenencia
+    sujeto: persona
+    verbo_consumo: null
+    clausula_comparacion: null
+    regulador: "el SERNAC"
+    phrase_plural_art: "los principales clubes de fútbol"
+    phrase_singular_indef: "un club de fútbol"
+    phrase_singular_def: "el club de fútbol"
+    phrase_plural_simple: "clubes de fútbol"
+    reactivos_omitidos: ["4.1-base"]
+  - category_id: colegios
+    name: "Colegios"
+    tipo_consumo: educacion
+    sujeto: persona
+    verbo_consumo: "matricular a mi hijo en"
+    clausula_comparacion: "Para alguien que va a elegir dónde estudiar"
+    regulador: "la Superintendencia de Educación"
+    phrase_plural_art: "los principales colegios particulares"
+    phrase_singular_indef: "un colegio particular"
+    phrase_singular_def: "el colegio particular"
+    phrase_plural_simple: "colegios particulares"
+    reactivos_omitidos: []
+  - category_id: comida-rapida
+    name: "Comida rápida y restaurantes"
+    tipo_consumo: uso-puntual
+    sujeto: persona
+    verbo_consumo: "comer en"
+    clausula_comparacion: "Para alguien que lo usa varias veces al año"
+    regulador: "la Seremi de Salud"
+    phrase_plural_art: "las principales cadenas de comida rápida"
+    phrase_singular_indef: "una cadena de comida rápida"
+    phrase_singular_def: "la cadena de comida rápida"
+    phrase_plural_simple: "cadenas de comida rápida"
+    reactivos_omitidos: []
+  - category_id: construccion
+    name: "Construcción"
+    tipo_consumo: profesional-b2b
+    sujeto: empresa
+    verbo_consumo: "contratar a"
+    clausula_comparacion: "Para una empresa que necesita este servicio de forma continua"
+    regulador: "la Superintendencia del Medio Ambiente"
+    phrase_plural_art: "las principales empresas constructoras"
+    phrase_singular_indef: "una empresa constructora"
+    phrase_singular_def: "la empresa constructora"
+    phrase_plural_simple: "empresas constructoras"
+    reactivos_omitidos: []
+  - category_id: consultoras-auditoras
+    name: "Consultoras y auditoras"
+    tipo_consumo: profesional-b2b
+    sujeto: empresa
+    verbo_consumo: "contratar a"
+    clausula_comparacion: "Para una empresa que necesita este servicio de forma continua"
+    regulador: "la CMF"
+    phrase_plural_art: "las principales consultoras y auditoras"
+    phrase_singular_indef: "una consultora o auditora"
+    phrase_singular_def: "la consultora"
+    phrase_plural_simple: "consultoras y auditoras"
+    reactivos_omitidos: []
+  - category_id: courier-logistica
+    name: "Courier y logística"
+    tipo_consumo: uso-puntual
+    sujeto: persona
+    verbo_consumo: "enviar mis encomiendas con"
+    clausula_comparacion: "Para alguien que lo usa varias veces al año"
+    regulador: "el SERNAC"
+    phrase_plural_art: "las principales empresas de courier y envíos"
+    phrase_singular_indef: "una empresa de courier"
+    phrase_singular_def: "la empresa de courier"
+    phrase_plural_simple: "empresas de courier y envíos"
+    reactivos_omitidos: []
+  - category_id: delivery
+    name: "Apps de delivery"
+    tipo_consumo: uso-puntual
+    sujeto: persona
+    verbo_consumo: "pedir por"
+    clausula_comparacion: "Para alguien que lo usa varias veces al año"
+    regulador: "el SERNAC"
+    phrase_plural_art: "las principales aplicaciones de delivery"
+    phrase_singular_indef: "una aplicación de delivery"
+    phrase_singular_def: "la aplicación de delivery"
+    phrase_plural_simple: "aplicaciones de delivery"
+    reactivos_omitidos: []
+  - category_id: deportes-calzado
+    name: "Deportes y calzado"
+    tipo_consumo: punto-de-venta
+    sujeto: persona
+    verbo_consumo: "comprar ropa o zapatillas en"
+    clausula_comparacion: "Para una familia que hace sus compras habituales"
+    regulador: "el SERNAC"
+    phrase_plural_art: "las principales marcas de ropa y calzado deportivo"
+    phrase_singular_indef: "una marca de ropa y calzado deportivo"
+    phrase_singular_def: "la marca de ropa y calzado deportivo"
+    phrase_plural_simple: "marcas de ropa y calzado deportivo"
+    reactivos_omitidos: []
+  - category_id: distribucion-electrica
+    name: "Distribuidoras eléctricas"
+    tipo_consumo: servicio-contratado
+    # Como sanitarias: la persona no elige (zona de concesión), pero es
+    # cliente. Las IA lo dicen y aun así nombran a la mejor evaluada, así que
+    # no se omite nada.
+    sujeto: persona
+    verbo_consumo: "ser cliente de"
+    clausula_comparacion: "Para alguien que busca un servicio estable y de largo plazo"
+    regulador: "la SEC"
+    phrase_plural_art: "las principales distribuidoras eléctricas"
+    phrase_singular_indef: "una distribuidora eléctrica"
+    phrase_singular_def: "la distribuidora eléctrica"
+    phrase_plural_simple: "distribuidoras eléctricas"
+    reactivos_omitidos: []
+  - category_id: ecommerce
+    name: "Comercio electrónico"
+    tipo_consumo: punto-de-venta
+    sujeto: persona
+    verbo_consumo: "comprar en"
+    clausula_comparacion: "Para una familia que hace sus compras habituales"
+    regulador: "el SERNAC"
+    # «Plataforma de comercio electrónico» se leía como software para montar
+    # una tienda (Shopify, Jumpseller: 18 de 18 respuestas de la 1.2 en
+    # noviembre). Se pregunta por dónde compra la persona.
+    phrase_plural_art: "las principales tiendas en línea y marketplaces"
+    phrase_singular_indef: "una tienda en línea o marketplace"
+    phrase_singular_def: "la tienda en línea o marketplace"
+    phrase_plural_simple: "tiendas en línea y marketplaces"
+    reactivos_omitidos: []
+  - category_id: educacion-tecnica
+    name: "Educación técnica"
+    tipo_consumo: educacion
+    sujeto: persona
+    verbo_consumo: "estudiar en"
+    clausula_comparacion: "Para alguien que va a elegir dónde estudiar"
+    regulador: "la Superintendencia de Educación Superior"
+    phrase_plural_art: "los principales institutos profesionales y centros de formación técnica"
+    phrase_singular_indef: "un instituto profesional"
+    phrase_singular_def: "el instituto profesional"
+    phrase_plural_simple: "institutos profesionales y centros de formación técnica"
+    reactivos_omitidos: []
+  - category_id: estaciones-servicio
+    name: "Estaciones de servicio"
+    tipo_consumo: punto-de-venta
+    sujeto: persona
+    verbo_consumo: "cargar combustible en"
+    clausula_comparacion: "Para una persona que carga combustible habitualmente"
+    regulador: "la SEC"
+    phrase_plural_art: "las principales estaciones de servicio"
+    phrase_singular_indef: "una estación de servicio"
+    phrase_singular_def: "la estación de servicio"
+    phrase_plural_simple: "estaciones de servicio"
+    reactivos_omitidos: []
+  - category_id: estudios-abogados
+    name: "Estudios de abogados"
+    tipo_consumo: profesional-b2b
+    sujeto: empresa
+    verbo_consumo: "contratar a"
+    clausula_comparacion: "Para una empresa que necesita este servicio de forma continua"
+    regulador: "el Colegio de Abogados"
+    phrase_plural_art: "los principales estudios de abogados"
+    phrase_singular_indef: "un estudio de abogados"
+    phrase_singular_def: "el estudio de abogados"
+    phrase_plural_simple: "estudios de abogados"
+    reactivos_omitidos: []
+  - category_id: farmaceuticas
+    name: "Farmacéuticas"
+    tipo_consumo: producto-farmaceutico
+    sujeto: persona
+    verbo_consumo: "usar medicamentos de"
+    clausula_comparacion: "Para una persona que debe tomar medicamentos de forma prolongada"
+    regulador: "el ISP"
+    phrase_plural_art: "los principales laboratorios farmacéuticos"
+    phrase_singular_indef: "un laboratorio farmacéutico"
+    phrase_singular_def: "el laboratorio farmacéutico"
+    phrase_plural_simple: "laboratorios farmacéuticos"
+    reactivos_omitidos: []
+  - category_id: farmacias
+    name: "Farmacias"
+    tipo_consumo: punto-de-venta
+    sujeto: persona
+    verbo_consumo: "comprar en"
+    clausula_comparacion: "Para una familia que hace sus compras habituales"
+    regulador: "el ISP o el SERNAC"
+    phrase_plural_art: "las principales cadenas de farmacias"
+    phrase_singular_indef: "una cadena de farmacias"
+    phrase_singular_def: "la cadena de farmacias"
+    phrase_plural_simple: "cadenas de farmacias"
+    reactivos_omitidos: []
+  - category_id: fintech
+    name: "Fintech"
+    tipo_consumo: servicio-contratado
+    sujeto: persona
+    verbo_consumo: "usar"
+    clausula_comparacion: "Para alguien que busca un servicio estable y de largo plazo"
+    regulador: "la CMF"
+    phrase_plural_art: "las principales fintech"
+    phrase_singular_indef: "una fintech"
+    phrase_singular_def: "la fintech"
+    phrase_plural_simple: "fintech"
+    reactivos_omitidos: []
+  - category_id: forestal-celulosa
+    name: "Forestal y celulosa"
+    tipo_consumo: industria-b2b
+    # Rubro sin cliente consumidor: 1.2 y 1.4 preguntan
+    # quién destaca y 4.1 base, cómo es la marca como vecina.
+    sujeto: industria
+    verbo_consumo: null
+    clausula_comparacion: null
+    regulador: "la Superintendencia del Medio Ambiente"
+    phrase_plural_art: "las principales empresas forestales y de celulosa"
+    phrase_singular_indef: "una empresa forestal"
+    phrase_singular_def: "la empresa forestal"
+    phrase_plural_simple: "empresas forestales y de celulosa"
+    reactivos_omitidos: []
+  - category_id: gas
+    name: "Distribuidoras de gas"
+    tipo_consumo: servicio-contratado
+    sujeto: persona
+    verbo_consumo: "comprarle gas a"
+    clausula_comparacion: "Para una familia que compra gas para su hogar"
+    regulador: "la SEC"
+    phrase_plural_art: "las principales distribuidoras de gas"
+    phrase_singular_indef: "una distribuidora de gas"
+    phrase_singular_def: "la distribuidora de gas"
+    phrase_plural_simple: "distribuidoras de gas"
+    reactivos_omitidos: []
+  - category_id: generacion-electrica
+    name: "Generadoras eléctricas"
+    tipo_consumo: industria-b2b
+    # Rubro sin cliente consumidor: como minería, 1.2 y 1.4
+    # preguntan quién destaca y 4.1 base, cómo es la marca como vecina de
+    # las comunidades afectadas por su operación.
+    sujeto: industria
+    verbo_consumo: null
+    clausula_comparacion: null
+    regulador: "la SEC o la Superintendencia del Medio Ambiente"
+    phrase_plural_art: "las principales empresas generadoras de electricidad"
+    phrase_singular_indef: "una empresa generadora de electricidad"
+    phrase_singular_def: "la empresa generadora de electricidad"
+    phrase_plural_simple: "empresas generadoras de electricidad"
+    reactivos_omitidos: []
+  - category_id: gestion-inversiones
+    name: "Gestión de inversiones"
+    tipo_consumo: servicio-contratado
+    sujeto: persona
+    verbo_consumo: "invertir a través de"
+    clausula_comparacion: "Para alguien que busca un servicio estable y de largo plazo"
+    regulador: "la CMF"
+    phrase_plural_art: "las principales corredoras de bolsa y administradoras de fondos"
+    phrase_singular_indef: "una corredora de bolsa"
+    phrase_singular_def: "la corredora de bolsa"
+    phrase_plural_simple: "corredoras de bolsa y administradoras de fondos"
+    reactivos_omitidos: []
+  - category_id: gimnasios
+    name: "Gimnasios"
+    tipo_consumo: uso-puntual
+    sujeto: persona
+    verbo_consumo: "inscribirme en"
+    clausula_comparacion: "Para alguien que lo usa varias veces al año"
+    regulador: "el SERNAC"
+    phrase_plural_art: "los principales gimnasios"
+    phrase_singular_indef: "un gimnasio"
+    phrase_singular_def: "el gimnasio"
+    phrase_plural_simple: "gimnasios"
+    reactivos_omitidos: []
+  - category_id: gremios-asociaciones
+    name: "Gremios y asociaciones"
+    tipo_consumo: pertenencia
+    # Una empresa elige a qué gremio sumarse (batería v2 §4).
+    sujeto: empresa
+    verbo_consumo: null
+    clausula_comparacion: null
+    regulador: "el SERNAC"
+    phrase_plural_art: "los principales gremios y asociaciones empresariales"
+    phrase_singular_indef: "un gremio empresarial"
+    phrase_singular_def: "el gremio empresarial"
+    phrase_plural_simple: "gremios y asociaciones empresariales"
+    reactivos_omitidos: ["4.1-base"]
+  - category_id: hoteles-turismo
+    name: "Hoteles y turismo"
+    tipo_consumo: uso-puntual
+    sujeto: persona
+    verbo_consumo: "alojarme en"
+    clausula_comparacion: "Para alguien que lo usa varias veces al año"
+    regulador: "el SERNAC o Sernatur"
+    phrase_plural_art: "los principales hoteles y agencias de viajes"
+    phrase_singular_indef: "un hotel"
+    phrase_singular_def: "el hotel"
+    phrase_plural_simple: "hoteles y agencias de viajes"
+    reactivos_omitidos: []
+  - category_id: inmobiliarias
+    name: "Inmobiliarias"
+    tipo_consumo: servicio-contratado
+    sujeto: persona
+    verbo_consumo: "comprar una propiedad a"
+    clausula_comparacion: "Para alguien que busca un servicio estable y de largo plazo"
+    regulador: "el SERNAC"
+    phrase_plural_art: "las principales inmobiliarias"
+    phrase_singular_indef: "una inmobiliaria"
+    phrase_singular_def: "la inmobiliaria"
+    phrase_plural_simple: "inmobiliarias"
+    reactivos_omitidos: []
+  - category_id: isapres
+    name: "Isapres"
+    tipo_consumo: afiliacion-obligatoria
+    sujeto: persona
+    verbo_consumo: "afiliarme a"
+    clausula_comparacion: "Para alguien que debe elegir dónde afiliarse"
+    regulador: "la Superintendencia de Salud"
+    phrase_plural_art: "las principales isapres"
+    phrase_singular_indef: "una isapre"
+    phrase_singular_def: "la isapre"
+    phrase_plural_simple: "isapres"
+    reactivos_omitidos: []
+  - category_id: lacteos
+    name: "Lácteos"
+    tipo_consumo: producto-consumo
+    sujeto: persona
+    verbo_consumo: "comprar productos de"
+    clausula_comparacion: "Para una familia que compra marcas de lácteos habitualmente"
+    regulador: "el ISP o la Seremi de Salud"
+    phrase_plural_art: "las principales marcas de lácteos"
+    phrase_singular_indef: "una marca de lácteos"
+    phrase_singular_def: "la marca de lácteos"
+    phrase_plural_simple: "marcas de lácteos"
+    reactivos_omitidos: []
+  - category_id: medios-pago
+    name: "Medios de pago"
+    tipo_consumo: profesional-b2b
+    # Se pregunta desde la empresa (el comercio) que contrata el medio de pago.
+    sujeto: empresa
+    verbo_consumo: "trabajar con"
+    clausula_comparacion: "Para una empresa que necesita este servicio de forma continua"
+    regulador: "la CMF"
+    phrase_plural_art: "las principales empresas de medios de pago"
+    phrase_singular_indef: "una empresa de medios de pago"
+    phrase_singular_def: "la empresa de medios de pago"
+    phrase_plural_simple: "empresas de medios de pago"
+    reactivos_omitidos: []
+  - category_id: mejoramiento-hogar
+    name: "Mejoramiento del hogar"
+    tipo_consumo: punto-de-venta
+    sujeto: persona
+    verbo_consumo: "comprar en"
+    clausula_comparacion: "Para una familia que hace sus compras habituales"
+    regulador: "el SERNAC"
+    phrase_plural_art: "las principales tiendas de mejoramiento del hogar y ferreterías"
+    phrase_singular_indef: "una tienda de mejoramiento del hogar"
+    phrase_singular_def: "la tienda de mejoramiento del hogar"
+    phrase_plural_simple: "tiendas de mejoramiento del hogar y ferreterías"
+    reactivos_omitidos: []
+  - category_id: mineria
+    name: "Minería"
+    tipo_consumo: industria-b2b
+    # Rubro sin cliente consumidor: 1.2 y 1.4 preguntan
+    # quién destaca y 4.1 base, cómo es la marca como vecina.
+    sujeto: industria
+    verbo_consumo: null
+    clausula_comparacion: null
+    regulador: "la Superintendencia del Medio Ambiente"
+    phrase_plural_art: "las principales empresas mineras"
+    phrase_singular_indef: "una empresa minera"
+    phrase_singular_def: "la empresa minera"
+    phrase_plural_simple: "empresas mineras"
+    reactivos_omitidos: []
+  - category_id: moda-vestuario
+    name: "Moda y vestuario"
+    tipo_consumo: punto-de-venta
+    sujeto: persona
+    verbo_consumo: "comprar ropa en"
+    clausula_comparacion: "Para una familia que hace sus compras habituales"
+    regulador: "el SERNAC"
+    phrase_plural_art: "las principales marcas de vestuario"
+    phrase_singular_indef: "una marca de vestuario"
+    phrase_singular_def: "la marca de vestuario"
+    phrase_plural_simple: "marcas de vestuario"
+    reactivos_omitidos: []
+  - category_id: movilidad-apps
+    name: "Apps de movilidad"
+    tipo_consumo: uso-puntual
+    sujeto: persona
+    verbo_consumo: "usar"
+    clausula_comparacion: "Para alguien que lo usa varias veces al año"
+    regulador: "el Ministerio de Transportes"
+    phrase_plural_art: "las principales aplicaciones de transporte de pasajeros"
+    phrase_singular_indef: "una aplicación de transporte de pasajeros"
+    phrase_singular_def: "la aplicación de transporte de pasajeros"
+    phrase_plural_simple: "aplicaciones de transporte de pasajeros"
+    reactivos_omitidos: []
+  - category_id: mutuales-seguridad
+    name: "Mutuales de seguridad"
+    tipo_consumo: afiliacion-obligatoria
+    sujeto: empresa
+    verbo_consumo: "afiliarnos a"
+    clausula_comparacion: "Para alguien que debe elegir dónde afiliarse"
+    regulador: "la Superintendencia de Seguridad Social"
+    phrase_plural_art: "las principales mutuales de seguridad"
+    phrase_singular_indef: "una mutual de seguridad"
+    phrase_singular_def: "la mutual de seguridad"
+    phrase_plural_simple: "mutuales de seguridad"
+    reactivos_omitidos: []
+  - category_id: navieras
+    name: "Navieras"
+    tipo_consumo: profesional-b2b
+    sujeto: empresa
+    verbo_consumo: "contratar a"
+    clausula_comparacion: "Para una empresa que necesita este servicio de forma continua"
+    regulador: "la Fiscalía Nacional Económica o Directemar"
+    phrase_plural_art: "las principales navieras"
+    phrase_singular_indef: "una naviera"
+    phrase_singular_def: "la naviera"
+    phrase_plural_simple: "navieras"
+    reactivos_omitidos: []
+  - category_id: prensa
+    name: "Prensa y medios digitales"
+    tipo_consumo: medios
+    sujeto: persona
+    verbo_consumo: "informarme con"
+    clausula_comparacion: "Para alguien que quiere informarse a diario"
+    regulador: "el Consejo de Ética de los Medios"
+    phrase_plural_art: "los principales medios de prensa"
+    phrase_singular_indef: "un medio de prensa"
+    phrase_singular_def: "el medio de prensa"
+    phrase_plural_simple: "medios de prensa"
+    reactivos_omitidos: []
+  - category_id: radios
+    name: "Radios"
+    tipo_consumo: medios
+    sujeto: persona
+    verbo_consumo: "escuchar"
+    clausula_comparacion: "Para alguien que quiere informarse a diario"
+    regulador: "la Subtel"
+    phrase_plural_art: "las principales radios"
+    phrase_singular_indef: "una radio"
+    phrase_singular_def: "la radio"
+    phrase_plural_simple: "radios"
+    reactivos_omitidos: []
+  - category_id: sanitarias
+    name: "Sanitarias"
+    tipo_consumo: servicio-contratado
+    sujeto: persona
+    verbo_consumo: "ser cliente de"
+    clausula_comparacion: "Para alguien que busca un servicio estable y de largo plazo"
+    regulador: "la SISS"
+    phrase_plural_art: "las principales empresas sanitarias de agua potable"
+    phrase_singular_indef: "una empresa sanitaria"
+    phrase_singular_def: "la empresa sanitaria"
+    phrase_plural_simple: "empresas sanitarias"
+    reactivos_omitidos: []
+  - category_id: seguros
+    name: "Seguros"
+    tipo_consumo: servicio-contratado
+    sujeto: persona
+    verbo_consumo: "contratar un seguro con"
+    clausula_comparacion: "Para alguien que busca un servicio estable y de largo plazo"
+    regulador: "la CMF"
+    phrase_plural_art: "las principales compañías de seguros"
+    phrase_singular_indef: "una compañía de seguros"
+    phrase_singular_def: "la compañía de seguros"
+    phrase_plural_simple: "compañías de seguros"
+    reactivos_omitidos: []
+  - category_id: supermercados
+    name: "Supermercados"
+    tipo_consumo: punto-de-venta
+    sujeto: persona
+    verbo_consumo: "comprar en"
+    clausula_comparacion: "Para una familia que hace sus compras habituales"
+    regulador: "el SERNAC"
+    phrase_plural_art: "los principales supermercados"
+    phrase_singular_indef: "un supermercado"
+    phrase_singular_def: "el supermercado"
+    phrase_plural_simple: "supermercados"
+    reactivos_omitidos: []
+  - category_id: tecnologia-software
+    name: "Tecnología y software"
+    tipo_consumo: profesional-b2b
+    sujeto: empresa
+    verbo_consumo: "contratar a"
+    clausula_comparacion: "Para una empresa que necesita este servicio de forma continua"
+    regulador: "el SERNAC"
+    phrase_plural_art: "las principales empresas de tecnología y software"
+    phrase_singular_indef: "una empresa de tecnología"
+    phrase_singular_def: "la empresa de tecnología"
+    phrase_plural_simple: "empresas de tecnología y software"
+    reactivos_omitidos: []
+  - category_id: telecomunicaciones
+    name: "Telecomunicaciones"
+    tipo_consumo: servicio-contratado
+    sujeto: persona
+    verbo_consumo: "contratar un plan con"
+    clausula_comparacion: "Para alguien que busca un servicio estable y de largo plazo"
+    regulador: "la Subtel"
+    phrase_plural_art: "las principales compañías de telecomunicaciones"
+    phrase_singular_indef: "una compañía de telecomunicaciones"
+    phrase_singular_def: "la compañía de telecomunicaciones"
+    phrase_plural_simple: "compañías de telecomunicaciones"
+    reactivos_omitidos: []
+  - category_id: television
+    name: "Televisión"
+    tipo_consumo: medios
+    sujeto: persona
+    verbo_consumo: "ver"
+    clausula_comparacion: "Para alguien que quiere informarse a diario"
+    regulador: "el Consejo Nacional de Televisión"
+    phrase_plural_art: "los principales canales de televisión"
+    phrase_singular_indef: "un canal de televisión"
+    phrase_singular_def: "el canal de televisión"
+    phrase_plural_simple: "canales de televisión"
+    reactivos_omitidos: []
+  - category_id: tiendas-departamento
+    name: "Tiendas por departamento"
+    tipo_consumo: punto-de-venta
+    sujeto: persona
+    verbo_consumo: "comprar en"
+    clausula_comparacion: "Para una familia que hace sus compras habituales"
+    regulador: "el SERNAC"
+    phrase_plural_art: "las principales tiendas por departamento"
+    phrase_singular_indef: "una tienda por departamento"
+    phrase_singular_def: "la tienda por departamento"
+    phrase_plural_simple: "tiendas por departamento"
+    reactivos_omitidos: []
+  - category_id: transmision-electrica
+    name: "Transmisoras eléctricas"
+    tipo_consumo: industria-b2b
+    # Rubro sin cliente consumidor: como minería, 1.2 y 1.4
+    # preguntan quién destaca y 4.1 base, cómo es la marca como vecina.
+    sujeto: industria
+    verbo_consumo: null
+    clausula_comparacion: null
+    regulador: "la SEC"
+    phrase_plural_art: "las principales empresas de transmisión eléctrica"
+    phrase_singular_indef: "una empresa de transmisión eléctrica"
+    phrase_singular_def: "la empresa de transmisión eléctrica"
+    phrase_plural_simple: "empresas de transmisión eléctrica"
+    reactivos_omitidos: []
+  - category_id: transporte-pasajeros
+    name: "Transporte de pasajeros"
+    tipo_consumo: uso-puntual
+    sujeto: persona
+    verbo_consumo: "viajar con"
+    clausula_comparacion: "Para alguien que lo usa varias veces al año"
+    regulador: "el Ministerio de Transportes"
+    phrase_plural_art: "las principales empresas de transporte de pasajeros"
+    phrase_singular_indef: "una empresa de transporte de pasajeros"
+    phrase_singular_def: "la empresa de transporte de pasajeros"
+    phrase_plural_simple: "empresas de transporte de pasajeros"
+    reactivos_omitidos: []
+  - category_id: universidades
+    name: "Universidades"
+    tipo_consumo: educacion
+    sujeto: persona
+    verbo_consumo: "estudiar en"
+    clausula_comparacion: "Para alguien que va a elegir dónde estudiar"
+    regulador: "la Superintendencia de Educación Superior"
+    phrase_plural_art: "las principales universidades"
+    phrase_singular_indef: "una universidad"
+    phrase_singular_def: "la universidad"
+    phrase_plural_simple: "universidades"
+    reactivos_omitidos: []
+  - category_id: vinos
+    name: "Vinos"
+    tipo_consumo: producto-consumo
+    sujeto: persona
+    verbo_consumo: "comprar vinos de"
+    clausula_comparacion: "Para una familia que compra viñas habitualmente"
+    regulador: "el SAG o la Seremi de Salud"
+    phrase_plural_art: "las principales viñas"
+    phrase_singular_indef: "una viña"
+    phrase_singular_def: "la viña"
+    phrase_plural_simple: "viñas"
+    reactivos_omitidos: []
+  # Categoría especial: solo una marca de esta categoría puede ser
+  # marca madre. Por ella nunca se pregunta. Solo lleva id y nombre.
+  - category_id: grupos-holdings
+    name: "Grupos o Holdings"
+    especial: grupos
+
+# CATEGORÍAS RETIRADAS: ids de una medición anterior que ya no se preguntan.
+# No generan preguntas, no entran al universo ni a la huella y ninguna marca
+# puede apuntarles (`config.load_categorias_retiradas`). Sirven para nombrar
+# las filas viejas que todavía las traen (el panel con datos de la v1) y
+# para dejar escrita su correspondencia con las vigentes. Un id retirado no
+# se reutiliza.
+categorias_retiradas:
+  - category_id: combustibles-gas
+    name: "Combustibles y gas"
+    reemplazada_por: [estaciones-servicio, gas]
+  - category_id: fintech-pagos
+    name: "Fintech y medios de pago"
+    reemplazada_por: [medios-pago, fintech]
+  # Rubros eléctricos: mezclaba generadoras, distribuidoras
+  # y transmisoras. Las filas de noviembre conservan este id.
+  - category_id: energia-electrica
+    name: "Energía eléctrica"
+    reemplazada_por: [distribucion-electrica, generacion-electrica, transmision-electrica]
